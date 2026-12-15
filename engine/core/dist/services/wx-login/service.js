@@ -6,16 +6,35 @@ Object.defineProperty(exports, "__esModule", { value: true });
 exports.WxLoginService = void 0;
 const node_crypto_1 = __importDefault(require("node:crypto"));
 const native_protocol_1 = require("./native-protocol");
+const device_identity_1 = require("./device-identity");
+const ws_keepalive_1 = require("./ws-keepalive");
 const QR_CONNECT_URL = 'https://open.weixin.qq.com/connect/qrconnect';
 const QR_IMAGE_BASE = 'https://open.weixin.qq.com/connect/qrcode/';
-const QR_POLL_URL = 'https://long.open.weixin.qq.com/connect/l/qrconnect';
+// long.open.weixin.qq.com 已不可达，官方客户端走 lp.open。
+const QR_POLL_URL = 'https://lp.open.weixin.qq.com/connect/l/qrconnect';
 const CALLBACK_URL = 'https://yybadaccess.3g.qq.com/pc_yyb/pcyyb_oauth';
 const LOGIN_BUFFER_URL = 'https://yybadaccess.3g.qq.com/pc_yyb_auth/pcyyb_get_wx_login_buffer_auth';
 const REFRESH_TOKEN_URL = 'https://yybadaccess.3g.qq.com/pc_yyb_auth/pcyyb_refresh_token_auth';
 const USER_INFO_URL = 'https://yybadaccess.3g.qq.com/pc_yyb/pcyyb_get_user_info';
 const OAUTH_APP_ID = 'wxd44977328b36e647';
 const USER_AGENT = 'Mozilla/5.0';
+/** 官方应用宝客户端 CEF UA：二维码页、轮询与回调都要带，缺了会判设备身份不符。 */
+const YYB_CLIENT_UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0 CefView/1.0 (Windows; en-us) YYBAppClient/5.10.8100.6910 Safari/537.36';
+const YYB_QR_REFERER = 'https://pc.yyb.qq.com/';
+const WEIXIN_REFERER = 'https://open.weixin.qq.com/';
+const SUBSCRIBE_URL = 'wss://yybadaccessuse.3g.qq.com/pcyyb/subscribe';
 const LOGIN_BUFFER_ACCESS_KEY = 'wgrdg373hy26ww2';
+/** 同一时刻只保留一条 subscribe 长连接：guid 在线期间回调才认账。 */
+let activeKeepAlive = null;
+function releaseGuidKeepAlive() {
+    if (!activeKeepAlive)
+        return;
+    try {
+        activeKeepAlive.close();
+    }
+    catch { /* ignore */ }
+    activeKeepAlive = null;
+}
 function cookieHeader(cookies) {
     return Array.from(cookies, ([name, value]) => `${name}=${value}`).join('; ');
 }
@@ -40,7 +59,8 @@ async function request(url, cookies, init = {}, timeout = 35_000) {
         let body = init.body;
         for (let redirects = 0; redirects <= 5; redirects++) {
             const headers = new Headers(init.headers);
-            headers.set('User-Agent', USER_AGENT);
+            if (!headers.has('User-Agent'))
+                headers.set('User-Agent', USER_AGENT);
             if (cookies.size)
                 headers.set('Cookie', cookieHeader(cookies));
             const response = await fetch(currentUrl, { ...init, method, body, headers, redirect: 'manual', signal: controller.signal });
@@ -162,31 +182,56 @@ function attachRotatedCredentials(error, refreshToken, accessToken) {
 class WxLoginService {
     async createQrSession() {
         const cookies = new Map();
+        const identity = (0, device_identity_1.getDeviceIdentity)();
+        // 设备身份 Cookie + guid 上线，缺任一项回调都会 403/-107。
+        for (const [name, value] of Object.entries((0, device_identity_1.appstoreDeviceCookies)()))
+            cookies.set(name, value);
+        releaseGuidKeepAlive();
+        const keep = (0, ws_keepalive_1.startGuidKeepAlive)(SUBSCRIBE_URL, identity.guid, { intervalMs: 8000 });
+        const deadline = Date.now() + 12_000;
+        while (Date.now() < deadline && keep.pongs === 0) {
+            await new Promise(resolve => setTimeout(resolve, 150));
+        }
+        if (keep.pongs === 0) {
+            keep.close();
+            throw new Error('微信设备 GUID 注册失败：subscribe 通道未收到 PONG，请稍后重试');
+        }
+        activeKeepAlive = keep;
         const params = new URLSearchParams({
             appid: OAUTH_APP_ID,
             redirect_uri: `${CALLBACK_URL}?login_type=WX`,
             response_type: 'code',
             scope: 'snsapi_login,snsapi_runtime_pcsdk',
-            state: 'web',
+            // state 必须是本机 guid：网关会与 Cookie 里的 guid 比对，不一致直接拒。
+            state: identity.guid,
             fast_login: '1',
             self_redirect: 'true',
         });
-        const page = await request(`${QR_CONNECT_URL}?${params}`, cookies);
-        if (page.status < 200 || page.status >= 300)
+        const pageHeaders = { 'User-Agent': YYB_CLIENT_UA, Referer: YYB_QR_REFERER };
+        const page = await request(`${QR_CONNECT_URL}?${params}`, cookies, { headers: pageHeaders });
+        if (page.status < 200 || page.status >= 300) {
+            releaseGuidKeepAlive();
             throw new Error(`Unable to create WeChat QR session (HTTP ${page.status})`);
+        }
         const uuid = /\/connect\/qrcode\/([^"'>\s]+)/.exec(page.body.toString('utf8'))?.[1];
-        if (!uuid)
+        if (!uuid) {
+            releaseGuidKeepAlive();
             throw new Error('Unable to parse the WeChat QR session');
-        const qr = await request(`${QR_IMAGE_BASE}${encodeURIComponent(uuid)}`, cookies);
-        if (qr.status < 200 || qr.status >= 300)
+        }
+        const qr = await request(`${QR_IMAGE_BASE}${encodeURIComponent(uuid)}`, cookies, { headers: pageHeaders });
+        if (qr.status < 200 || qr.status >= 300) {
+            releaseGuidKeepAlive();
             throw new Error(`Unable to download WeChat QR image (HTTP ${qr.status})`);
-        return { session: { cookies, uuid }, qr: qr.body };
+        }
+        return { session: { cookies, uuid, state: identity.guid }, qr: qr.body };
     }
     async poll(session) {
         if (session.oauthCode)
             return 'authorized';
         const params = new URLSearchParams({ uuid: session.uuid, _: String(Date.now()) });
-        const response = await request(`${QR_POLL_URL}?${params}`, session.cookies, {}, 35_000);
+        const response = await request(`${QR_POLL_URL}?${params}`, session.cookies, {
+            headers: { 'User-Agent': YYB_CLIENT_UA, Referer: WEIXIN_REFERER, Accept: '*/*' },
+        }, 35_000);
         if (response.status < 200 || response.status >= 300)
             throw new Error(`WeChat QR polling failed (HTTP ${response.status})`);
         const body = response.body.toString('utf8');
@@ -211,8 +256,20 @@ class WxLoginService {
     async confirm(session) {
         if (!session.oauthCode)
             throw new Error('Waiting for scan authorization');
-        const params = new URLSearchParams({ login_type: 'WX', code: session.oauthCode, state: 'web' });
-        const callback = await request(`${CALLBACK_URL}?${params}`, session.cookies);
+        const params = new URLSearchParams({ login_type: 'WX', code: session.oauthCode, state: session.state || (0, device_identity_1.getDeviceIdentity)().guid });
+        const callbackHeaders = {
+            'User-Agent': YYB_CLIENT_UA,
+            Accept: 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8',
+            'Accept-Language': 'en-US,en;q=0.9',
+            Referer: WEIXIN_REFERER,
+            'sec-ch-ua': '"Not(A:Brand";v="8", "Chromium";v="144"',
+            'sec-ch-ua-mobile': '?0',
+            'sec-ch-ua-platform': '"Windows"',
+            'Sec-Fetch-Dest': 'iframe',
+            'Sec-Fetch-Mode': 'navigate',
+            'Sec-Fetch-Site': 'same-site',
+        };
+        const callback = await request(`${CALLBACK_URL}?${params}`, session.cookies, { headers: callbackHeaders });
         if (callback.status < 200 || callback.status >= 400)
             throw new Error(`WeChat authorization callback failed (HTTP ${callback.status})`);
         const nickname = extractNickname(callback.body);
@@ -242,6 +299,7 @@ class WxLoginService {
             // The Go implementation treats profile lookup as best effort.
         }
         session.cookies.clear();
+        releaseGuidKeepAlive();
         session.openid = openid;
         session.nickname = userInfoNickname || nickname;
         session.loginBuffer = loginBuffer;
@@ -311,6 +369,7 @@ class WxLoginService {
         }
     }
     destroy(session) {
+        releaseGuidKeepAlive();
         session.cookies.clear();
         session.oauthCode = undefined;
         session.openid = undefined;
