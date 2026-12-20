@@ -38,6 +38,7 @@ async function request(url, cookies, init = {}, timeout = 35_000) {
         let currentUrl = url;
         let method = init.method || 'GET';
         let body = init.body;
+        const stopOnRedirect = init.redirect === 'manual';
         for (let redirects = 0; redirects <= 5; redirects++) {
             const headers = new Headers(init.headers);
             headers.set('User-Agent', USER_AGENT);
@@ -46,7 +47,7 @@ async function request(url, cookies, init = {}, timeout = 35_000) {
             const response = await fetch(currentUrl, { ...init, method, body, headers, redirect: 'manual', signal: controller.signal });
             storeCookies(cookies, response.headers);
             const location = response.headers.get('location');
-            if (response.status < 300 || response.status >= 400 || !location) {
+            if (stopOnRedirect || response.status < 300 || response.status >= 400 || !location) {
                 return { status: response.status, body: Buffer.from(await response.arrayBuffer()), headers: response.headers };
             }
             currentUrl = new URL(location, currentUrl).toString();
@@ -61,45 +62,10 @@ async function request(url, cookies, init = {}, timeout = 35_000) {
         clearTimeout(timer);
     }
 }
-function requiredCookie(cookies, name) {
-    const value = cookies.get(name);
-    if (!value)
-        throw new Error(`WeChat OAuth callback did not provide ${name}`);
-    return value;
-}
 /**
- * Keep the OAuth callback parser as a fallback. The authoritative profile is
- * fetched from pcyyb_get_user_info after the login buffer is issued.
+ * The authoritative profile is fetched from pcyyb_get_user_info after the
+ * login buffer is issued.
  */
-function extractNickname(body) {
-    let callbackData;
-    try {
-        callbackData = JSON.parse(body.toString('utf8'));
-    }
-    catch {
-        return undefined;
-    }
-    if (!callbackData || typeof callbackData !== 'object')
-        return undefined;
-    let userInfo = callbackData.user_info;
-    if (typeof userInfo === 'string') {
-        try {
-            userInfo = JSON.parse(userInfo);
-        }
-        catch {
-            return undefined;
-        }
-    }
-    if (!userInfo || typeof userInfo !== 'object')
-        return undefined;
-    const info = userInfo;
-    for (const key of ['nickname', 'nick_name', 'nickName']) {
-        const value = info[key];
-        if (typeof value === 'string' && value.trim())
-            return value.trim();
-    }
-    return undefined;
-}
 function extractUserInfoNickname(data) {
     if (!data || typeof data !== 'object')
         return undefined;
@@ -212,13 +178,23 @@ class WxLoginService {
         if (!session.oauthCode)
             throw new Error('Waiting for scan authorization');
         const params = new URLSearchParams({ login_type: 'WX', code: session.oauthCode, state: 'web' });
-        const callback = await request(`${CALLBACK_URL}?${params}`, session.cookies);
-        if (callback.status < 200 || callback.status >= 400)
-            throw new Error(`WeChat authorization callback failed (HTTP ${callback.status})`);
-        const nickname = extractNickname(callback.body);
-        const openid = requiredCookie(session.cookies, 'openid');
-        const accessToken = requiredCookie(session.cookies, 'accesstoken');
-        const refreshToken = session.cookies.get('refreshtoken') || '';
+        // 应用的 OAuth 回调会在 302 响应的 Set-Cookie 里下发凭据，Location 指向的落地页
+        // 与兑换无关且会返回 403。这里必须停止跟随跳转，并只把回调响应里的 Cookie
+        // 交给后续换取 login buffer 的请求，不能污染扫码会话本身的 Cookie。
+        const cookies = new Map();
+        const callback = await request(`${CALLBACK_URL}?${params}`, cookies, { redirect: 'manual' });
+        const openid = cookies.get('openid');
+        const accessToken = cookies.get('accesstoken');
+        if (callback.status < 200 || callback.status >= 400 || !openid || !accessToken) {
+            throw Object.assign(new Error(callback.status >= 400
+                ? `微信授权兑换失败（HTTP ${callback.status}），请重新获取二维码并在微信内确认`
+                : '微信授权兑换未返回凭据，请重新获取二维码并在微信内确认'), {
+                wxStage: 'oauth_callback',
+                wxCode: callback.status,
+            });
+        }
+        session.cookies = cookies;
+        const refreshToken = cookies.get('refreshtoken') || '';
         const payload = JSON.stringify({ extInfo: { listS: { unionid: { value: [openid] }, user_id: { value: [openid] }, access_token: { value: [accessToken] } }, listI: { user_type: { value: [0] } } } });
         const timestamp = String(Date.now());
         const nonce = String(node_crypto_1.default.randomInt(1000, 10000));
@@ -243,7 +219,7 @@ class WxLoginService {
         }
         session.cookies.clear();
         session.openid = openid;
-        session.nickname = userInfoNickname || nickname;
+        session.nickname = userInfoNickname;
         session.loginBuffer = loginBuffer;
         session.refreshtoken = refreshToken;
         session.accesstoken = accessToken;
