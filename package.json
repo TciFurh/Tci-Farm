@@ -12,6 +12,7 @@
     "src",
     "engine",
     "resources",
+    "docs",
     "README.md"
   ],
   "scripts": {
