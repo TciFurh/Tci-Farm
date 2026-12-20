@@ -1,6 +1,6 @@
 {
   "name": "tci-farm",
-  "version": "1.0.0",
+  "version": "0.0.1",
   "description": "Tci-Farm：自带引擎的 QQ 农场助手（ALemonJS 插件）",
   "type": "module",
   "main": "src/index.js",
@@ -35,7 +35,5 @@
     "node": ">=18"
   },
   "license": "MIT",
-  "devDependencies": {
-    "alemonjs": "^2.1.127"
-  }
+  "gitHead": "2f03e39530592b41c49d8c469a2cf04aeaf3950f"
 }
