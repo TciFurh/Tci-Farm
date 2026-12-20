@@ -8,7 +8,7 @@ import { fileURLToPath } from 'node:url'
 
 const __dir = path.dirname(fileURLToPath(import.meta.url))
 const ROOT = path.resolve(__dir, '..', '..')
-const DATA_DIR = process.env.TCI_FARM_DATA || path.join(ROOT, 'data')
+const DATA_DIR = process.env.TCI_FARM_DATA ? path.resolve(process.env.TCI_FARM_DATA) : path.join(ROOT, 'data')
 const FILE = path.join(DATA_DIR, 'bindings.json')
 
 function read() {

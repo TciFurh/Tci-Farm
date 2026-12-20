@@ -30,9 +30,11 @@ function log(tag, msg) {
 function spawnEngine() {
   if (G.child) return G.child
   log('engine', '启动内置引擎…')
+  const dataRoot = process.env.TCI_FARM_DATA ? path.resolve(process.env.TCI_FARM_DATA) : path.join(ROOT, 'data')
   const child = fork(RUNNER, [], {
     stdio: ['ignore', 'pipe', 'pipe', 'ipc'],
     windowsHide: true,
+    env: { ...process.env, FARM_DATA_DIR: path.join(dataRoot, 'engine') },
   })
   G.child = child
   G.readyAt = 0

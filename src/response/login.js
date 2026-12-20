@@ -8,7 +8,7 @@ export default async () => {
   const arg = argsOf(e, '农场登录')
 
   if (/^(微信|wx|wechat)$/i.test(arg)) return loginWx(e, message)
-  const m = /^(?:输码|code)\s+([\w-]{8,})$/.exec(arg)
+  const m = /^(?:输码|code)\s+(\S{8,})$/.exec(arg)
   if (m) return loginCode(e, message, m[1])
   if (!arg) {
     return sendText(message, [

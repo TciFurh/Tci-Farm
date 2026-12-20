@@ -19,7 +19,7 @@ if (!fs.existsSync(pkg)) {
 try {
   const npm = process.platform === 'win32' ? 'npm.cmd' : 'npm'
   console.log('[tci-farm] 安装引擎依赖…')
-  execFileSync(npm, ['install', '--no-audit', '--no-fund'], { cwd: engineDir, stdio: 'inherit' })
+  execFileSync(npm, ['install', '--no-audit', '--no-fund'], { cwd: engineDir, stdio: 'inherit', shell: process.platform === 'win32' })
   console.log('[tci-farm] 引擎依赖安装完成')
 } catch (err) {
   console.warn('[tci-farm] 引擎依赖安装失败，请手动执行：cd engine && npm install')

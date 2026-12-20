@@ -90,9 +90,9 @@ export const SETTINGS = [
   N(20, '施肥购买', '检测间隔', 'fertilizerBuyCheckIntervalMinutes', 1, 1440, '分钟'),
 
   // ---------- 种植策略 ----------
-  { no: 21, g: '种植策略', name: '种植策略', type: 'enum', options: STRATEGY_OPTIONS, get: s => s.strategy, patch: v => ({ strategy: v }) },
+  { no: 21, g: '种植策略', name: '种植策略', type: 'enum', options: STRATEGY_OPTIONS, get: s => s.plantingStrategy ?? s.strategy, patch: v => ({ plantingStrategy: v }) },
   { no: 22, g: '种植策略', name: '种植顺序随机', type: 'bool', get: s => s.plantOrderRandom, patch: v => ({ plantOrderRandom: v }) },
-  N(23, '种植策略', '种植延迟', 'plantDelaySeconds', 0, 600, '秒'),
+  N(23, '种植策略', '种植延迟', 'plantDelaySeconds', 0, 60, '秒'),
 
   // ---------- 巡查时间 ----------
   N(24, '巡查时间', '农场巡查最小', 'intervals.farmMin', 1, 360, '分钟', { alias: ['巡查最小'] }),
@@ -162,6 +162,14 @@ export async function applySetting(accountId, nameOrNo, valueStr) {
     throw new Error('该设置项暂不支持修改')
   }
 
+  // 引擎要求巡查最小 ≤ 最大，否则会自动对调，提前拦住避免和回执不一致
+  if (item.no === 24 || item.no === 25) {
+    const min = Number(cur.intervals?.farmMin) || 0
+    const max = Number(cur.intervals?.farmMax) || 0
+    if (item.no === 24 && value > max) throw new Error(`「农场巡查最小」不能大于最大巡查（当前 ${max} 分钟），请先调大：#农场设置 25 ${value}`)
+    if (item.no === 25 && value < min) throw new Error(`「农场巡查最大」不能小于最小巡查（当前 ${min} 分钟），请先调小：#农场设置 24 ${value}`)
+  }
+
   const patch = item.patch(value)
   await call('settings.save', { accountId, patch })
   const merged = {
@@ -170,5 +178,7 @@ export async function applySetting(accountId, nameOrNo, valueStr) {
     automation: { ...(cur.automation || {}), ...(patch.automation || {}) },
     intervals: { ...(cur.intervals || {}), ...(patch.intervals || {}) },
   }
-  return { no: item.no, name: item.name, valueText: formatValue(item, merged) }
+  // 以引擎回读的真实值为准（部分字段会被引擎范围钳制/归一化）
+  const latest = await call('settings.get', { accountId }).catch(() => null)
+  return { no: item.no, name: item.name, valueText: formatValue(item, latest || merged) }
 }
