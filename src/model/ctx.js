@@ -55,7 +55,7 @@ export async function userAccounts(e) {
  */
 export async function pickAccount(e, text) {
   const { mine, defaultId } = await userAccounts(e)
-  if (!mine.length) throw new Error('你还没有绑定农场\n· QQ：#农场登录 输码 <code>\n· 微信：#农场登录 微信')
+  if (!mine.length) throw new Error('你还没有绑定农场\n· QQ 扫码：#农场登录 QQ\n· QQ 输码：#农场登录 输码 <code>\n· 微信：#农场登录 微信')
   const t = String(text || '').trim()
   const m = /^(\d{1,2})(?:\s+|$)/.exec(t)
   let idx = 0
