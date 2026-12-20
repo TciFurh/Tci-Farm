@@ -4,72 +4,132 @@
 <meta charset="UTF-8"/>
 <link rel="stylesheet" href="{{pluResPath}}farm/theme.css"/>
 <style>
-  body { width:640px; display:inline-block; padding-top:4px; }
-  .sum { display:flex; align-items:center; gap:12px; padding:1px 2px 10px; margin-bottom:10px; border-bottom:1px solid var(--border); }
-  .sum .s { text-align:center; min-width:34px; }
-  .sum .s b { display:block; font-size:15px; font-weight:600; }
-  .sum .s span { font-size:9px; color:var(--faint); }
-  .sum .s.hot b { color:var(--primary); }
-  .sum .vr { width:1px; height:20px; background:var(--border); }
-  .sum .title { margin-left:auto; text-align:right; }
-  .sum .title b { font-size:12.5px; }
-  .sum .title span { font-size:9px; color:var(--faint); }
+  body { width:690px; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:12px; }
 
-  .grid { display:grid; grid-template-columns:repeat(6, 1fr); gap:7px; }
-  .l { position:relative; height:104px; border:1px solid var(--border); border-radius:10px; background:var(--card-soft); padding:5px 6px; display:flex; flex-direction:column; overflow:hidden; }
-  .l.ripe { border-color:rgba(75,125,245,.55); }
-  .l.dead { opacity:.62; }
-  .l .no { font-size:8.5px; color:var(--faint); }
-  .l .art { flex:1; display:flex; align-items:center; justify-content:center; min-height:0; }
-  .l .art img { width:38px; height:38px; object-fit:contain; }
-  .l .ph { font-size:9px; color:var(--faint); }
-  .l .an { font-size:10px; font-weight:600; text-align:center; line-height:12px; height:12px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
-  .l .tm { text-align:center; font-size:8.5px; color:var(--sub); height:11px; line-height:11px; white-space:nowrap; overflow:hidden; }
-  .l .tm.ok { color:var(--primary); font-weight:600; }
-  .l .bar { height:3px; border-radius:2px; background:rgba(255,255,255,.07); margin-top:3px; overflow:hidden; }
-  .l .bar i { display:block; height:100%; background:var(--primary); }
-  .l .needs { position:absolute; top:4px; right:5px; display:flex; gap:2px; }
-  .l .needs i { width:6px; height:6px; border-radius:50%; display:inline-block; }
-  .n-water { background:#4b7df5; } .n-weed { background:#3fae6d; } .n-bug { background:#d1666d; }
-  .l .season { position:absolute; bottom:4px; right:5px; font-size:8px; color:var(--warn); }
-  .l .mut { display:flex; gap:2px; justify-content:center; height:12px; }
-  .l .mut img { width:11px; height:11px; object-fit:contain; }
-  .foot { font-size:9px; color:var(--faint); margin-top:9px; text-align:center; }
+  /* ---------- 顶部汇总 ---------- */
+  .sum { display:flex; align-items:center; gap:12px; padding:1px 2px 10px; margin-bottom:10px; border-bottom:1px solid var(--border); }
+  .sum .s { display:flex; align-items:center; gap:5px; font-size:10.5px; color:var(--sub); white-space:nowrap; }
+  .sum .s b { font-size:12px; font-weight:600; color:var(--ink); margin-left:1px; }
+  .sum .s.next { margin-left:auto; }
+  .sum .s.next b { font-size:11.5px; }
+  .sum .vr { width:1px; height:12px; background:var(--border); flex-shrink:0; }
+  .sum .s.zero { color:var(--faint); }
+  .sum .s.zero .ic { opacity:.4; }
+  .sum .s.zero b { color:var(--sub); }
+  .ic { width:13px; height:13px; display:block; flex-shrink:0; }
+  .ic.amber { color:#e0b45a; } .ic.green { color:var(--primary); } .ic.gray { color:#8d939b; }
+  .ic.red { color:#e0656d; } .ic.sky { color:#82bddf; }
+
+  /* ---------- 图例 ---------- */
+  .legend { display:flex; flex-wrap:wrap; align-items:center; gap:6px 14px; padding:0 2px 9px; font-size:9px; color:var(--faint); }
+  .legend .lgt { font-size:9.5px; font-weight:600; color:var(--sub); }
+  .legend .lg { display:flex; align-items:center; gap:4px; }
+  .legend .lg b.n { margin-left:1px; font-size:9px; font-weight:600; color:var(--primary); }
+  .legend .lg.zero { opacity:.4; }
+  .legend .dot { width:6px; height:6px; border-radius:50%; display:block; }
+  .dot.water { background:#82bddf; } .dot.weed { background:#6fbf73; }
+  .dot.bug { background:#e0656d; } .dot.mut { background:#b892f0; }
+
+  /* ---------- 土地网格 ---------- */
+  .grid { display:grid; grid-template-columns:repeat(6, 1fr); gap:8px; }
+  .cell {
+    position:relative; height:112px; display:flex; flex-direction:column;
+    padding:5px 6px; border:1px solid var(--line); border-radius:11px; overflow:hidden;
+    --tint:#c9a867; --line:rgba(201,168,103,.28); --bg1:var(--card-soft); --bg2:#15181d;
+    background:linear-gradient(158deg, var(--bg1) 0%, var(--bg2) 100%);
+  }
+  .cell.soil-red { --tint:#e08a6e; --line:rgba(224,138,110,.38); --bg1:#2e1f1a; --bg2:#191210; }
+  .cell.soil-black { --tint:#8d939b; --line:rgba(141,147,155,.36); --bg1:#24282b; --bg2:#15181a; }
+  .cell.soil-gold { --tint:#e6c35a; --line:rgba(230,195,90,.44); --bg1:#332a14; --bg2:#191408; }
+  .cell.soil-purple { --tint:#b892f0; --line:rgba(184,146,240,.46); --bg1:#2c213e; --bg2:#161022; }
+  .cell.soil-blue { --tint:#82bddf; --line:rgba(130,189,223,.46); --bg1:#17272f; --bg2:#0e171c; }
+  .cell.ripe { --line:rgba(var(--primary-rgb),.62); }
+  .cell.dead { opacity:.62; }
+
+  .chd { display:flex; align-items:center; justify-content:space-between; gap:3px; height:13px; flex-shrink:0; }
+  .chd .no { font-size:9px; color:var(--faint); }
+  .chd .chips { display:flex; align-items:center; gap:3px; }
+  .soil { font-size:8px; line-height:1; padding:1px 4px; border-radius:3px; color:var(--tint); background:rgba(255,255,255,.07); }
+  .bx { font-size:7.5px; line-height:1; padding:1px 4px; border-radius:3px; color:var(--warn); background:rgba(192,138,69,.14); }
+  .bx.lock { color:var(--faint); background:rgba(255,255,255,.06); }
+
+  .crop { flex:1; display:flex; align-items:center; justify-content:center; min-height:0; }
+  .crop img { width:34px; height:34px; object-fit:contain; display:block; }
+  .ph { font-size:9px; color:var(--faint); }
+
+  .nm { font-size:10.5px; font-weight:600; line-height:12px; text-align:center; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; flex-shrink:0; }
+  .nm .pn { color:var(--primary); }
+  .dead .nm .pn { color:var(--faint); }
+  .nm .ss { font-style:normal; font-weight:500; font-size:8.5px; color:var(--faint); margin-left:3px; }
+
+  .tm { display:flex; align-items:center; justify-content:center; gap:2px; height:12px; margin-top:1px; font-size:8px; color:var(--sub); white-space:nowrap; flex-shrink:0; }
+  .tm .ok { font-size:10px; font-weight:600; color:var(--primary); }
+  .tm .at { font-size:8.5px; color:var(--sub); }
+
+  .tags { display:flex; align-items:center; justify-content:center; gap:3px; height:13px; margin-top:1px; flex-shrink:0; }
+  .need { width:5px; height:5px; border-radius:50%; display:block; }
+  .need.water { background:#82bddf; } .need.weed { background:#6fbf73; } .need.bug { background:#e0656d; }
+  .mut-pill { display:inline-flex; align-items:center; gap:2px; height:13px; padding:0 4px 0 2px; border-radius:999px; background:rgba(184,146,240,.16); border:1px solid rgba(184,146,240,.28); color:#cdb8f2; }
+  .mut-pill img { width:9px; height:9px; border-radius:50%; object-fit:contain; flex-shrink:0; }
+  .mut-pill em { font-style:normal; font-size:7.5px; line-height:1; white-space:nowrap; max-width:32px; overflow:hidden; text-overflow:ellipsis; }
+
+  .bar { height:3px; border-radius:2px; background:rgba(255,255,255,.07); margin-top:3px; overflow:hidden; flex-shrink:0; }
+  .bar i { display:block; height:100%; border-radius:2px; background:var(--primary); }
+  .who { font-size:9px; color:var(--faint); text-align:center; margin-top:9px; }
 </style>
 </head>
 <body>
-  <div class="sum">
-    <div class="s"><b>{{summary.total}}</b><span>地块</span></div><div class="vr"></div>
-    <div class="s hot"><b>{{summary.ripe}}</b><span>成熟</span></div><div class="vr"></div>
-    <div class="s"><b>{{summary.growing}}</b><span>生长</span></div><div class="vr"></div>
-    <div class="s"><b>{{summary.empty}}</b><span>空地</span></div><div class="vr"></div>
-    <div class="s"><b>{{summary.needWater}}</b><span>水</span></div><div class="vr"></div>
-    <div class="s"><b>{{summary.needWeed}}</b><span>草</span></div><div class="vr"></div>
-    <div class="s"><b>{{summary.needBug}}</b><span>虫</span></div>
-    <div class="title"><b>{{account.name}}</b><br/><span>{{account.uin}}</span></div>
-  </div>
-
-  <div class="grid">
-    {{each lands l}}
-    <div class="l {{if l.ripe}}ripe{{/if}} {{if l.dead}}dead{{/if}}">
-      <div class="no">#{{l.id}}{{if l.soil !== '普通'}} · {{l.soil}}{{/if}}{{if l.season}} · <b style="color:#c08a45">{{l.season}}</b>{{/if}}</div>
-      {{if l.needs.length}}
-      <div class="needs">
-        {{each l.needs n}}<i class="n-{{n}}"></i>{{/each}}
-      </div>
-      {{/if}}
-      <div class="art">
-        {{if l.img}}<img src="{{l.img}}"/>{{else}}<span class="ph">{{if l.empty}}空{{else}}—{{/if}}</span>{{/if}}
-      </div>
-      {{if l.mutants.length}}<div class="mut">{{each l.mutants m}}<img src="{{m.img}}"/>{{/each}}</div>{{/if}}
-      <div class="an">{{if l.empty}}可种植{{else}}{{l.displayPlant}}{{/if}}</div>
-      <div class="tm {{if l.ripe}}ok{{/if}}">
-        {{if l.empty}}—{{else if l.ripe}}可收获{{else if l.matureAt}}{{l.matureAt}}（{{l.tick}}）{{else}}{{l.tick}}{{/if}}
-      </div>
-      {{if !l.empty}}<div class="bar"><i style="width:{{l.pct}}%"></i></div>{{/if}}
+  <div class="card">
+    <div class="sum">
+      <span class="s {{summary.ripe ? '' : 'zero'}}"><svg class="ic amber" viewBox="0 0 32 32"><path fill="currentColor" d="M21 3v2.586l-4 4V1h-2v8.586l-4-4V3H9v16a7.004 7.004 0 0 0 6 6.92V30h2v-4.08A7.004 7.004 0 0 0 23 19V3Zm-6 20.899A5.01 5.01 0 0 1 11 19v-2.586l4 4Zm0-6.313l-4-4V8.414l4 4Zm2-5.172l4-4v5.172l-4 4Zm0 11.485v-3.485l4-4V19a5.01 5.01 0 0 1-4 4.899"/></svg>可收<b>{{summary.ripe}}</b></span>
+      <span class="s"><svg class="ic green" viewBox="0 0 32 32"><path fill="currentColor" d="M25 2a11.01 11.01 0 0 0-10.245 7.024A7 7 0 0 0 9 6H6v3a7.01 7.01 0 0 0 7 7h1v9.05a9.92 9.92 0 0 0-6.071 2.879l1.414 1.414a8 8 0 0 1 12.309 1.213l1.661-1.113A9.98 9.98 0 0 0 16 25.062V16h1A11.013 11.013 0 0 0 28 5V2ZM13 14a5.006 5.006 0 0 1-5-5V8h1a5.005 5.005 0 0 1 5 5v1Zm13-9a9.01 9.01 0 0 1-9 9h-1v-1a9.01 9.01 0 0 1 9-9h1Z"/></svg>生长<b>{{summary.growing}}</b></span>
+      <span class="s {{summary.empty ? '' : 'zero'}}"><svg class="ic gray" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4 22 9 12 14 2 9 12 4ZM2 14l10 5 10-5"/></svg>空闲<b>{{summary.empty}}</b></span>
+      <span class="s {{summary.dead ? '' : 'zero'}}"><svg class="ic red" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V11c0-4-2-6-5-6M7 5c-3 0-4 2-4 5 3 0 5-1 5-4M12 15c0-3 2-5 5-5m0 0c3 0 4 2 4 5-3 0-5-1-5-4M8 21h8"/></svg>枯萎<b>{{summary.dead}}</b></span>
+      <span class="vr"></span>
+      <span class="s next"><svg class="ic sky" viewBox="0 0 32 32"><path fill="currentColor" d="M16 30a14 14 0 1 1 14-14a14 14 0 0 1-14 14m0-26a12 12 0 1 0 12 12A12 12 0 0 0 16 4"/><path fill="currentColor" d="M20.59 22L15 16.41V7h2v8.58l5 5.01z"/></svg>下次收获<b>{{nextText}}</b></span>
     </div>
-    {{/each}}
-  </div>
 
-  <div class="foot">水/草/虫 = 需要处理的地块 · #农场概览 看收益 · #农场背包 看库存</div></body>
+    <div class="legend">
+      <span class="lgt">状态说明</span>
+      <span class="lg water {{summary.needWater ? '' : 'zero'}}"><i class="dot water"></i>浇水<b class="n">×{{summary.needWater}}</b></span>
+      <span class="lg weed {{summary.needWeed ? '' : 'zero'}}"><i class="dot weed"></i>除草<b class="n">×{{summary.needWeed}}</b></span>
+      <span class="lg bug {{summary.needBug ? '' : 'zero'}}"><i class="dot bug"></i>除虫<b class="n">×{{summary.needBug}}</b></span>
+      <span class="lg mut {{mutTotal ? '' : 'zero'}}"><i class="dot mut"></i>超变<b class="n">×{{mutTotal}}</b></span>
+      <span class="lg" style="margin-left:auto">共 {{summary.total}} 块地</span>
+    </div>
+
+    <div class="grid">
+      {{each lands l}}
+      <div class="cell {{l.soilClass}} {{if l.ripe}}ripe{{/if}} {{if l.dead}}dead{{/if}}">
+        <div class="chd">
+          <span class="no">#{{l.id}}</span>
+          <span class="chips">
+            {{if l.upReady}}<span class="bx">可升级</span>{{/if}}
+            {{if l.locked}}<span class="bx lock">锁{{if l.needLevel}} Lv{{l.needLevel}}{{/if}}</span>{{/if}}
+            {{if l.soil !== '普通'}}<span class="soil">{{l.soil}}</span>{{/if}}
+          </span>
+        </div>
+
+        <div class="crop">
+          {{if l.img}}<img src="{{l.img}}"/>{{else}}<span class="ph">{{if l.empty}}空{{else}}—{{/if}}</span>{{/if}}
+        </div>
+
+        <div class="nm">{{if l.empty}}<span class="pn">可种植</span>{{else}}<span class="pn">{{l.displayPlant}}</span>{{if l.season}}<span class="ss">{{l.season}}</span>{{/if}}{{/if}}</div>
+        <div class="tm">
+          {{if l.empty}}<span class="at">—</span>{{else if l.dead}}<span style="color:var(--danger)">已枯萎</span>{{else if l.ripe}}<span class="ok">可收获</span>{{else if l.matureAt}}<span class="at">{{l.matureAt}}</span><span>· {{l.tick}}</span>{{else}}<span class="at">{{l.tick}}</span>{{/if}}
+        </div>
+
+        <div class="tags">
+          {{each l.needs n}}<i class="need {{n}}"></i>{{/each}}
+          {{each l.mutants m}}<span class="mut-pill"><img src="{{m.img}}"/><em>{{m.name}}</em></span>{{/each}}
+        </div>
+
+        {{if !l.empty}}<div class="bar"><i style="width:{{l.pct}}%"></i></div>{{/if}}
+      </div>
+      {{/each}}
+    </div>
+  </div>
+  <div class="who">{{account.name}} · {{account.uin}} · 水/草/虫 = 需要处理的地块</div>
+</body>
 </html>

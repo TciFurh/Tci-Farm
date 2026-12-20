@@ -4,61 +4,147 @@
 <meta charset="UTF-8"/>
 <link rel="stylesheet" href="{{pluResPath}}farm/theme.css"/>
 <style>
-  body { width:520px; display:inline-block; padding-top:4px; }
-  .hd { display:flex; align-items:center; gap:10px; padding:2px 2px 10px; margin-bottom:10px; border-bottom:1px solid var(--border); }
-  .logo { width:34px; height:34px; border-radius:10px; background:linear-gradient(135deg,#2f9e6e,#4b7df5); display:flex; align-items:center; justify-content:center; font-size:18px; }
-  .hd .t { font-size:16px; font-weight:700; }
-  .hd .s { font-size:9.5px; color:var(--faint); margin-top:2px; }
-  .grp { margin-bottom:9px; }
-  .gt { font-size:10px; color:var(--primary); font-weight:600; margin:0 0 5px 2px; }
-  .row { display:flex; align-items:baseline; gap:8px; padding:5px 8px; border-radius:7px; background:var(--card-soft); border:1px solid var(--border); margin-bottom:4px; }
-  .row code { font-family:Consolas,Monaco,monospace; font-size:10.5px; color:#8fd3b0; white-space:nowrap; }
-  .row span { font-size:9.5px; color:var(--sub); }
-  .tip { font-size:9px; color:var(--faint); line-height:16px; margin-top:8px; text-align:center; }
-  .cols { display:grid; grid-template-columns:1fr 1fr; gap:4px 8px; }
+  body { width:720px; padding:16px 18px 20px; }
+
+  .hero { position:relative; overflow:hidden; border:1px solid var(--border-strong); border-radius:16px;
+          background:linear-gradient(115deg,#171b23 0%,var(--card) 52%,var(--card) 100%);
+          padding:16px 18px 14px; margin-bottom:11px; }
+  .hero::after { content:""; position:absolute; right:-52px; top:-72px; width:210px; height:210px; border-radius:50%;
+                 background:radial-gradient(circle,rgba(var(--primary-rgb),.20),rgba(var(--primary-rgb),0) 70%); }
+  .kicker { font-size:9px; letter-spacing:3px; color:var(--primary); text-transform:uppercase; font-weight:600; }
+  .hero h1 { font-size:22px; font-weight:650; letter-spacing:1px; color:var(--ink); margin-top:6px; }
+  .hero .sub { font-size:10.5px; color:var(--sub); line-height:1.65; margin-top:5px; }
+  .meta { display:flex; gap:7px; flex-wrap:wrap; margin-top:10px; position:relative; }
+  .pill { font-size:9.5px; color:var(--sub); background:rgba(255,255,255,.045); border:1px solid var(--border);
+          border-radius:999px; padding:3px 10px; }
+  .pill b { color:var(--ink); font-weight:650; }
+  .pill.on b { color:var(--primary); }
+
+  .block-title { display:flex; align-items:baseline; gap:8px; margin:2px 2px 8px; }
+  .block-title b { font-size:12.5px; color:var(--ink); font-weight:650; letter-spacing:.5px; }
+  .block-title span { font-size:8.5px; color:var(--faint); letter-spacing:1.4px; text-transform:uppercase; }
+  .block-title em { margin-left:auto; font-style:normal; font-size:9px; color:var(--faint); }
+
+  .quick-grid { display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-bottom:13px; }
+  .q { --line:rgba(var(--primary-rgb),.55); background:var(--card); border:1px solid var(--border);
+       border-left:2px solid var(--line); border-radius:10px; padding:9px 11px 8px; min-width:0; }
+  .q.b { --line:rgba(106,169,245,.55); }
+  .q.p { --line:rgba(169,139,240,.55); }
+  .q.a { --line:rgba(224,168,90,.55); }
+  .q .t { font-size:12px; font-weight:650; color:var(--ink); display:flex; align-items:center; gap:6px; }
+  .q .d { font-size:9.5px; color:var(--sub); line-height:1.5; margin-top:3px; }
+  .q .c { display:inline-block; margin-top:5px; font-size:8.5px; color:var(--primary); font-family:Consolas, Monaco, monospace; }
+
+  .cat { background:var(--card); border:1px solid var(--border); border-radius:11px;
+         padding:9px 12px; margin-bottom:6px; display:flex; align-items:center; gap:10px; }
+  .cat .no { width:26px; height:26px; flex-shrink:0; border-radius:7px; background:rgba(var(--primary-rgb),.12);
+             color:var(--primary); font-size:10px; font-weight:700; display:flex; align-items:center; justify-content:center; }
+  .cat .main { flex:1; min-width:0; }
+  .cat .row { display:flex; align-items:baseline; gap:7px; }
+  .cat .title { font-size:12px; font-weight:650; color:var(--ink); }
+  .cat .en { font-size:7.5px; letter-spacing:1.2px; color:var(--faint); text-transform:uppercase; }
+  .cat .hint { font-size:9px; color:var(--faint); margin-top:2px; }
+  .cat .ex { font-size:8.5px; color:var(--sub); margin-top:3px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .cat .ex b { color:var(--faint); font-weight:400; }
+  .cat .go { flex-shrink:0; text-align:right; }
+  .cat .go code { display:inline-block; font-size:8px; color:var(--primary); background:rgba(var(--primary-rgb),.08);
+                  border:1px solid rgba(var(--primary-rgb),.16); border-radius:5px; padding:2px 5px;
+                  font-family:Consolas, Monaco, monospace; white-space:nowrap; }
+  .cat .go .cnt { display:block; font-size:8px; color:var(--faint); margin-top:3px; }
+
+  .foot { margin-top:10px; padding:9px 12px; background:var(--card-soft); border:1px solid var(--border);
+          border-radius:10px; font-size:9px; color:var(--sub); line-height:1.6; text-align:center; }
+  .foot b { color:var(--ink); font-weight:600; }
 </style>
 </head>
 <body>
-  <div class="hd">
-    <div class="logo">🌱</div>
-    <div>
-      <div class="t">Tci-Farm</div>
-      <div class="s">自带引擎 · 无需面板 · 图片回复</div>
+  <div class="hero">
+    <div class="kicker">Tci-Farm / Quick Guide</div>
+    <h1>Tci-Farm · 帮助</h1>
+    <div class="sub">自带引擎、无需面板，图片回复。先用下面的常用入口，找不到再按分类查看。</div>
+    <div class="meta">
+      <div class="pill on">自带引擎 <b>无需面板</b></div>
+      <div class="pill">登录方式 <b>QQ / 微信</b></div>
+      <div class="pill">自动配置 <b>25 项</b></div>
     </div>
   </div>
 
-  <div class="grp">
-    <div class="gt">查看</div>
-    <div class="cols">
-      <div class="row"><code>#农场概览</code><span>等级资产</span></div>
-      <div class="row"><code>#我的农场</code><span>24 块地</span></div>
-      <div class="row"><code>#农场背包</code><span>库存</span></div>
-      <div class="row"><code>#农场设置</code><span>配置总览</span></div>
+  <div class="block-title"><b>常用入口</b><span>Quick Start</span><em>点击下方按钮直接打开</em></div>
+  <div class="quick-grid">
+    <div class="q">
+      <div class="t">农场概览</div>
+      <div class="d">等级经验、金币点券资产与今日操作统计</div>
+      <div class="c">#农场概览</div>
+    </div>
+    <div class="q b">
+      <div class="t">我的农场</div>
+      <div class="d">全部地块状态、成熟倒计时、浇水除草除虫提醒</div>
+      <div class="c">#我的农场</div>
+    </div>
+    <div class="q p">
+      <div class="t">农场背包</div>
+      <div class="d">果实、种子、道具与超变物品库存</div>
+      <div class="c">#农场背包</div>
+    </div>
+    <div class="q a">
+      <div class="t">农场设置</div>
+      <div class="d">25 项自动挂机开关、施肥与种植策略</div>
+      <div class="c">#农场设置</div>
     </div>
   </div>
 
-  <div class="grp">
-    <div class="gt">登录与账号</div>
-    <div class="row"><code>#农场登录 QQ</code><span>QQ 扫码登录（内置取码即退，不顶机器人）</span></div>
-    <div class="row"><code>#农场登录 续码 [QQ]</code><span>QQ 快登续码，离线账号免扫码换码</span></div>
-    <div class="row"><code>#农场登录 输码 &lt;code&gt;</code><span>QQ 农场，同名账号会覆盖更新</span></div>
-    <div class="row"><code>#农场登录 微信</code><span>微信扫码，扫完自动建号并挂机</span></div>
-    <div class="row"><code>#农场账号</code><span>我的农场列表 / 默认 / 解绑</span></div>
+  <div class="block-title"><b>按分类找</b><span>Categories</span><em>每个分类只保留常用指令</em></div>
+
+  <div class="cat">
+    <div class="no">01</div>
+    <div class="main">
+      <div class="row"><span class="title">查看面板</span><span class="en">View</span></div>
+      <div class="hint">四个图片面板，回复图片后自动附带快捷按钮</div>
+      <div class="ex"><b>常用：</b>#农场概览 · #我的农场 · #农场背包 · #农场设置</div>
+    </div>
+    <div class="go"><code>#农场概览</code><span class="cnt">4 条</span></div>
   </div>
 
-  <div class="grp">
-    <div class="gt">修改设置</div>
-    <div class="row"><code>#农场设置 5 关</code><span>按编号改（编号见设置图）</span></div>
-    <div class="row"><code>#农场设置 施肥策略 不施肥</code><span>按名称改</span></div>
-    <div class="row"><code>#农场设置 2 5 关</code><span>第 2 个农场账号的第 5 项</span></div>
+  <div class="cat">
+    <div class="no">02</div>
+    <div class="main">
+      <div class="row"><span class="title">登录与账号</span><span class="en">Account</span></div>
+      <div class="hint">QQ 扫码取码即退，不顶机器人；微信扫码自动建号挂机</div>
+      <div class="ex"><b>常用：</b>#农场登录 QQ · #农场登录 续码 [QQ] · #农场登录 输码 &lt;code&gt; · #农场登录 微信 · #农场账号</div>
+    </div>
+    <div class="go"><code>#农场登录 QQ</code><span class="cnt">5 条</span></div>
   </div>
 
-  <div class="grp">
-    <div class="gt">账号切换</div>
-    <div class="row"><code>#我的农场 2</code><span>看第 2 个绑定农场（各命令通用）</span></div>
-    <div class="row"><code>#农场账号 默认 2</code><span>把第 2 个设为默认</span></div>
+  <div class="cat">
+    <div class="no">03</div>
+    <div class="main">
+      <div class="row"><span class="title">修改设置</span><span class="en">Settings</span></div>
+      <div class="hint">按编号或名称修改，改完即时生效；编号见设置图右侧</div>
+      <div class="ex"><b>常用：</b>#农场设置 5 关 · #农场设置 24 45 · #农场设置 施肥策略 不施肥</div>
+    </div>
+    <div class="go"><code>#农场设置</code><span class="cnt">25 项</span></div>
   </div>
 
-  <div class="tip">自动化范围：种植收获、务农、施肥、升级土地、任务、补肥、喂狗、卖果实<br/>一个号可绑定多个农场 · code 会过期，掉线后重新输码</div>
+  <div class="cat">
+    <div class="no">04</div>
+    <div class="main">
+      <div class="row"><span class="title">多账号</span><span class="en">Multi Account</span></div>
+      <div class="hint">一个号可绑定多个农场，所有指令末尾加序号可指定账号</div>
+      <div class="ex"><b>常用：</b>#我的农场 2 · #农场账号 默认 2 · #农场设置 2 5 关</div>
+    </div>
+    <div class="go"><code>#农场账号</code><span class="cnt">3 条</span></div>
+  </div>
+
+  <div class="cat">
+    <div class="no">05</div>
+    <div class="main">
+      <div class="row"><span class="title">自动化范围</span><span class="en">Automation</span></div>
+      <div class="hint">种植收获、务农、施肥、升级土地、任务、补肥、喂狗、卖果实</div>
+      <div class="ex"><b>提示：</b>code 有有效期，掉线后重新 #农场登录 续码 或重新扫码</div>
+    </div>
+    <div class="go"><code>自动挂机</code><span class="cnt">内置</span></div>
+  </div>
+
+  <div class="foot">点下方按钮可直接切换对应面板；需要指定账号时，在指令后加序号，例如 <b>#我的农场 2</b> 只看名下第 2 个账号。</div>
 </body>
 </html>

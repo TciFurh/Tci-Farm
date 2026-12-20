@@ -58,6 +58,8 @@ async function getBrowser() {
   return G.launching
 }
 
+const BLANK_PIXEL = 'data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw=='
+
 /** file:// 图片转 data URI，避免页面加载外部资源 */
 function inlineFileImages(html) {
   return html.replace(/src="file:\/\/\/([^"]+)"/g, (m, raw) => {
@@ -68,7 +70,7 @@ function inlineFileImages(html) {
       const mime = ext === '.jpg' || ext === '.jpeg' ? 'image/jpeg' : ext === '.webp' ? 'image/webp' : 'image/png'
       return `src="data:${mime};base64,${buf.toString('base64')}"`
     } catch {
-      return 'src=""'
+      return `src="${BLANK_PIXEL}"`
     }
   })
 }

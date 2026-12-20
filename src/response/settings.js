@@ -1,4 +1,4 @@
-import { ctx, argsOf, userAccounts, sendImage, sendText } from '../model/ctx.js'
+import { ctx, argsOf, userAccounts, sendText, sendPanel } from '../model/ctx.js'
 import * as panels from '../model/panels.js'
 import * as settings from '../model/settings.js'
 import { renderCard } from '../render/render.js'
@@ -43,8 +43,8 @@ export default async () => {
 
     if (!rest) {
       const panel = await panels.getSettingsData(account)
-      const img = await renderCard('settings', panel, { width: 520 })
-      return sendImage(message, img)
+      const img = await renderCard('settings', panel, { width: 760 })
+      return sendPanel(message, img, 'settings')
     }
 
     const parts = rest.split(/\s+/).filter(Boolean)

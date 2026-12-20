@@ -4,64 +4,157 @@
 <meta charset="UTF-8"/>
 <link rel="stylesheet" href="{{pluResPath}}farm/theme.css"/>
 <style>
-  body { width:430px; display:inline-block; padding-top:4px; }
-  .top { display:flex; align-items:center; gap:12px; }
-  .ava { width:52px; height:52px; border-radius:12px; object-fit:cover; background:var(--card-soft); flex-shrink:0; }
+  html, body { height:auto; }
+  body { width:450px; display:inline-block; padding-top:6px; }
+  .c { background:var(--card); border:1px solid var(--border); border-radius:13px; padding:10px 11px; margin-bottom:7px; }
+  .c:last-child { margin-bottom:0; }
+
+  /* ---------- 账号栏 ---------- */
+  .top { display:flex; align-items:center; gap:11px; }
+  .ava { width:54px; height:54px; border-radius:13px; object-fit:cover; background:var(--card-soft); flex-shrink:0; }
   .info { flex:1; min-width:0; }
   .nm { font-size:17px; font-weight:600; line-height:1.2; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
   .lv { font-size:9px; padding:2px 6px; border-radius:4px; background:var(--primary-soft); color:var(--primary); font-weight:600; margin-left:6px; vertical-align:3px; }
-  .on { display:flex; align-items:center; gap:5px; font-size:10px; color:var(--primary); margin-top:6px; }
+  .on { display:flex; align-items:center; gap:4px; font-size:9.5px; color:var(--primary); margin-top:6px; }
   .on i { width:5px; height:5px; border-radius:50%; background:var(--primary); display:inline-block; }
-  .on.off { color:var(--danger); } .on.off i { background:var(--danger); }
-  .up { font-size:9.5px; color:var(--faint); margin-top:3px; }
+  .on.off { color:var(--danger); }
+  .on.off i { background:var(--danger); }
+  .qq { font-size:9px; color:var(--faint); margin-top:3px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .pct { text-align:right; flex-shrink:0; }
+  .pct b { font-size:22px; font-weight:600; letter-spacing:-1.2px; }
+  .pct b span { font-size:10px; color:var(--faint); font-weight:400; letter-spacing:0; margin-left:1px; }
+  .pct small { display:block; font-size:8px; color:var(--faint); margin-top:1px; }
 
-  .pbar { height:5px; border-radius:3px; background:rgba(255,255,255,.07); margin-top:9px; overflow:hidden; }
-  .pbar i { display:block; height:100%; border-radius:3px; background:var(--primary); }
-  .pexp { display:flex; justify-content:space-between; font-size:9.5px; color:var(--sub); margin-top:5px; }
+  .exp { margin-top:8px; padding-top:7px; border-top:1px solid var(--border); }
+  .erow { display:flex; justify-content:space-between; align-items:baseline; font-size:8.5px; color:var(--faint); }
+  .erow b { color:var(--sub); font-weight:600; font-size:9.5px; }
+  .bar { height:4px; border-radius:2px; background:rgba(255,255,255,.06); margin-top:5px; overflow:hidden; }
+  .bar i { display:block; height:100%; border-radius:2px; background:linear-gradient(90deg,#3f6ff0,#6e9bff); }
+  .efoot { display:flex; justify-content:space-between; font-size:8.5px; color:var(--faint); margin-top:5px; }
+  .efoot b { color:var(--primary); font-weight:600; }
 
-  .assets { display:grid; grid-template-columns:1fr 1fr; gap:7px; margin-top:10px; }
-  .as { display:flex; align-items:center; gap:7px; background:var(--card-soft); border:1px solid var(--border); border-radius:9px; padding:7px 9px; }
-  .as img { width:18px; height:18px; object-fit:contain; }
-  .as .v { font-size:13px; font-weight:600; }
-  .as .k { font-size:9px; color:var(--faint); margin-left:auto; }
+  /* ---------- 区块标题 ---------- */
+  .sec { display:flex; align-items:center; gap:5px; margin-bottom:7px; }
+  .sec svg { width:14px; height:14px; color:var(--sub); flex-shrink:0; display:block; }
+  .sec span { font-size:10.5px; font-weight:600; color:var(--sub); letter-spacing:.5px; white-space:nowrap; }
+  .sec i { flex:1; height:1px; background:var(--border); margin:0 2px; min-width:8px; }
+  .sec em { font-size:8px; color:var(--faint); font-style:normal; white-space:nowrap; }
 
-  .stats { display:grid; grid-template-columns:repeat(5, 1fr); gap:6px; margin-top:10px; }
-  .st { background:var(--card-soft); border:1px solid var(--border); border-radius:9px; padding:7px 4px; text-align:center; }
-  .st b { display:block; font-size:14px; font-weight:600; }
-  .st span { font-size:9px; color:var(--faint); }
-  .foot { font-size:9.5px; color:var(--faint); text-align:center; margin-top:9px; }
+  /* ---------- 资产：2x2 宫格 ---------- */
+  .grid4 { display:grid; grid-template-columns:1fr 1fr; gap:7px; }
+  .it { background:rgba(255,255,255,.04); border-radius:9px; padding:9px 8px; min-width:0; }
+  .it .hd { display:flex; align-items:center; gap:5px; min-width:0; }
+  .it .hd img { width:16px; height:16px; object-fit:contain; display:block; flex-shrink:0; }
+  .it .hd span { font-size:9.5px; color:var(--sub); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .it .v { font-size:13.5px; font-weight:600; letter-spacing:-.4px; margin-top:3px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .it .d { font-size:8px; color:var(--primary); margin-top:2px; height:10px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .it .d.mute { color:var(--faint); }
+
+  /* ---------- 今日统计：2 列 ---------- */
+  .tgrid { display:grid; grid-template-columns:1fr 1fr; gap:5px; }
+  .tr { display:flex; align-items:center; justify-content:space-between; gap:8px; padding:7px 10px; border-radius:9px; background:rgba(255,255,255,.04); line-height:1.1; }
+  .tr .l { display:flex; align-items:center; gap:7px; min-width:0; }
+  .tr svg { width:15px; height:15px; color:var(--ink); flex-shrink:0; display:block; }
+  .tr .k { font-size:10px; color:var(--sub); white-space:nowrap; }
+  .tr .v { font-size:13.5px; font-weight:600; }
+  .tr.hot .v { color:var(--primary); }
 </style>
 </head>
 <body>
-  <div class="card">
+  <!-- 账号 + 等级 -->
+  <div class="c">
     <div class="top">
-      {{if account.avatar}}<img class="ava" src="{{account.avatar}}"/>{{/if}}
+      {{if account.avatar}}<img class="ava" src="{{account.avatar}}"/>{{else}}<div class="ava"></div>{{/if}}
       <div class="info">
         <div class="nm">{{account.name}}<span class="lv">Lv.{{account.level}}</span></div>
-        <div class="on {{if !account.connected}}off{{/if}}"><i></i>{{if account.connected}}在线挂机{{else}}已离线{{/if}} · 已运行 {{account.uptime}}</div>
-        <div class="up">今日累计操作 {{todayTotal}} 次</div>
+        <div class="on {{if !account.connected}}off{{/if}}"><i></i>{{account.connected ? '在线挂机' : '已离线'}} · 已运行 {{account.uptime}}</div>
+        <div class="qq">{{account.platform}} {{account.uin}}</div>
+      </div>
+      <div class="pct"><b>{{exp.pct}}<span>%</span></b><small>当前等级进度</small></div>
+    </div>
+    <div class="exp">
+      <div class="erow"><span>经验 {{exp.current}} / {{exp.needed}}</span><b>{{if exp.perHour}}+{{exp.perHour}} / 时{{else}}暂无速率{{/if}}</b></div>
+      <div class="bar"><i style="width:{{exp.pct}}%"></i></div>
+      <div class="efoot"><span>已种植 <b>{{exp.planted}}</b> 处</span><span>{{if exp.leftHours && exp.leftHours !== '—'}}约 {{exp.leftHours}} 后升级{{else}}保持在线自动累积{{/if}}</span></div>
+    </div>
+  </div>
+
+  <!-- 资产 -->
+  <div class="c">
+    <div class="sec">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M28 6H4a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h24a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2m0 18H4V8h24Z"/><path fill="currentColor" d="M11 19a4 4 0 1 0 4-4a4 4 0 0 0-4 4m6 0a2 2 0 1 1-2-2a2 2 0 0 1 2 2m8-6h-4v2h4zm0 4h-4v2h4z"/></svg>
+      <span>资产</span><i></i><em>当前持有</em>
+    </div>
+    <div class="grid4">
+      <div class="it">
+        <div class="hd"><img src="{{icons.gold}}"/><span>金币</span></div>
+        <div class="v">{{assets.gold}}</div><div class="d mute">通用货币</div>
+      </div>
+      <div class="it">
+        <div class="hd"><img src="{{icons.coupon}}"/><span>点券</span></div>
+        <div class="v">{{assets.coupon}}</div><div class="d mute">商城货币</div>
+      </div>
+      <div class="it">
+        <div class="hd"><img src="{{icons.goldBean}}"/><span>金豆豆</span></div>
+        <div class="v">{{assets.goldBean}}</div><div class="d mute">活动持有</div>
+      </div>
+      <div class="it">
+        <div class="hd"><img src="{{icons.diamond}}"/><span>钻石</span></div>
+        <div class="v">{{assets.diamond}}</div><div class="d mute">稀有货币</div>
       </div>
     </div>
+  </div>
 
-    <div class="pbar"><i style="width:{{exp.pct}}%"></i></div>
-    <div class="pexp"><span>经验 {{exp.current}} / {{exp.needed}}</span><span>{{if exp.perHour}}+{{exp.perHour}}/时 · 升级约 {{exp.leftHours}}{{else}}暂无速率{{/if}}</span></div>
-
-    <div class="assets">
-      <div class="as"><img src="{{icons.gold}}"/><span class="v">{{assets.gold}}</span><span class="k">金币</span></div>
-      <div class="as"><img src="{{icons.coupon}}"/><span class="v">{{assets.coupon}}</span><span class="k">点券</span></div>
-      <div class="as"><img src="{{icons.diamond}}"/><span class="v">{{assets.diamond}}</span><span class="k">钻石</span></div>
-      <div class="as"><img src="{{icons.goldBean}}"/><span class="v">{{assets.goldBean}}</span><span class="k">金豆豆</span></div>
+  <!-- 今日统计 -->
+  <div class="c">
+    <div class="sec">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M27 28V6h-8v22h-4V14H7v14H4V2H2v26a2 2 0 0 0 2 2h26v-2Zm-14 0H9V16h4Zm12 0h-4V8h4Z"/></svg>
+      <span>今日统计</span><i></i><em>共 {{todayTotal}} 次操作</em>
     </div>
-
-    <div class="stats">
-      <div class="st"><b>{{today.harvest}}</b><span>收获</span></div>
-      <div class="st"><b>{{today.plant}}</b><span>种植</span></div>
-      <div class="st"><b>{{today.farming}}</b><span>务农</span></div>
-      <div class="st"><b>{{today.fertilize}}</b><span>施肥</span></div>
-      <div class="st"><b>{{today.task}}</b><span>任务</span></div>
+    <div class="tgrid">
+      <div class="tr">
+        <div class="l">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M21 3v2.586l-4 4V1h-2v8.586l-4-4V3H9v16a7.004 7.004 0 0 0 6 6.92V30h2v-4.08A7.004 7.004 0 0 0 23 19V3Zm-6 20.899A5.01 5.01 0 0 1 11 19v-2.586l4 4Zm0-6.313l-4-4V8.414l4 4Zm2-5.172l4-4v5.172l-4 4Zm0 11.485v-3.485l4-4V19a5.01 5.01 0 0 1-4 4.899"/></svg>
+          <span class="k">收获</span>
+        </div>
+        <span class="v">{{today.harvest}}</span>
+      </div>
+      <div class="tr">
+        <div class="l">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="m24.251 21.37l2.194 1.462A1 1 0 0 0 27.8 22.6l3-4l-1.6-1.2l-2.433 3.244l-2.212-1.476a1 1 0 0 0-1.369.25L20 23.879V16h-2v10a2 2 0 0 0 2 2h10v-2h-9.057ZM2 21h14v2H2zm0 5h14v2H2zm9-10v-5h1a4.005 4.005 0 0 0 4-4V4h-3a3.98 3.98 0 0 0-2.747 1.107A6 6 0 0 0 5 2H2v3a6.007 6.007 0 0 0 6 6h1v5H2v2h14v-2Zm2-10h1v1a2 2 0 0 1-2 2h-1V8a2 2 0 0 1 2-2M8 9a4.005 4.005 0 0 1-4-4V4h1a4.005 4.005 0 0 1 4 4v1Z"/></svg>
+          <span class="k">一键务农</span>
+        </div>
+        <span class="v">{{today.farming}}</span>
+      </div>
+      <div class="tr">
+        <div class="l">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M27.231 23.618L20 13.675V4h2V2H10v2h2v9.675l-7.231 9.943A4.018 4.018 0 0 0 8.019 30H23.98a4.018 4.018 0 0 0 3.25-6.382M14 14.325V4h4v10.325L20.673 18h-9.346ZM23.981 28H8.02a2.02 2.02 0 0 1-1.633-3.206L9.873 20h12.254l3.487 4.794A2.02 2.02 0 0 1 23.981 28"/></svg>
+          <span class="k">施肥</span>
+        </div>
+        <span class="v">{{today.fertilize}}</span>
+      </div>
+      <div class="tr">
+        <div class="l">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M25 2a11.01 11.01 0 0 0-10.245 7.024A7 7 0 0 0 9 6H6v3a7.01 7.01 0 0 0 7 7h1v9.05a9.92 9.92 0 0 0-6.071 2.879l1.414 1.414a8 8 0 0 1 12.309 1.213l1.661-1.113A9.98 9.98 0 0 0 16 25.062V16h1A11.013 11.013 0 0 0 28 5V2ZM13 14a5.006 5.006 0 0 1-5-5V8h1a5.005 5.005 0 0 1 5 5v1Zm13-9a9.01 9.01 0 0 1-9 9h-1v-1a9.01 9.01 0 0 1 9-9h1Z"/></svg>
+          <span class="k">种植</span>
+        </div>
+        <span class="v">{{today.plant}}</span>
+      </div>
+      <div class="tr">
+        <div class="l">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="m22 27.18l-2.59-2.59L18 26l4 4l8-8l-1.41-1.41z"/><path fill="currentColor" d="M25 5h-3V4a2.006 2.006 0 0 0-2-2h-8a2.006 2.006 0 0 0-2 2v1H7a2.006 2.006 0 0 0-2 2v21a2.006 2.006 0 0 0 2 2h9v-2H7V7h3v3h12V7h3v11h2V7a2.006 2.006 0 0 0-2-2m-5 3h-8V4h8Z"/></svg>
+          <span class="k">任务</span>
+        </div>
+        <span class="v">{{today.task}}</span>
+      </div>
+      <div class="tr hot">
+        <div class="l">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M26 4H6a2 2 0 0 0-2 2v20a2 2 0 0 0 2 2h20a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2m0 22H6V6h20Z"/><path fill="currentColor" d="M9 10h14v2H9zm0 5h14v2H9zm0 5h9v2H9z"/></svg>
+          <span class="k">总操作</span>
+        </div>
+        <span class="v">{{todayTotal}}</span>
+      </div>
     </div>
-
-    <div class="foot">在种 {{exp.planted}} 块 · #我的农场 看地块 · #农场设置 改配置</div>
   </div>
 </body>
 </html>

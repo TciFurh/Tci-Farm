@@ -87,6 +87,7 @@ export async function getOverviewData(account) {
     account: {
       name: account.name,
       uin: account.uin || account.wxid || '',
+      platform: account.platform === 'wx' ? '微信' : 'QQ',
       avatar: img(p.avatarUrl || account.avatar),
       level: p.level ?? '—',
       connected: !!st?.connection?.connected,
@@ -118,6 +119,7 @@ export async function getFarmData(account) {
   const lands = Array.isArray(data?.lands) ? data.lands : []
   const s = data?.summary || {}
   const SOIL = { 0: '普通', 1: '普通', 2: '红土', 3: '黑土', 4: '金土', 5: '紫金', 6: '蓝晶' }
+  const SOIL_CLASS = { 2: 'soil-red', 3: 'soil-black', 4: 'soil-gold', 5: 'soil-purple', 6: 'soil-blue' }
 
   const rows = lands.map(l => {
     const needs = []
@@ -149,6 +151,7 @@ export async function getFarmData(account) {
       dead: l.status === 'dead' || l.phaseName === '枯死',
       needs,
       soil: SOIL[Number(l.level) || 0] || '普通',
+      soilClass: SOIL_CLASS[Number(l.level) || 0] || '',
       locked: !!l.locked,
       needLevel: Number(l.landInfo?.needLevel) || 0,
       upReady: !!l.couldUpgrade,
@@ -158,7 +161,7 @@ export async function getFarmData(account) {
   })
 
   return {
-    account: { name: account.name, uin: account.uin || account.wxid || '' },
+    account: { name: account.name, uin: account.uin || account.wxid || '', platform: account.platform === 'wx' ? '微信' : 'QQ' },
     summary: {
       total: lands.length,
       growing: rawNum(s.growing),
@@ -169,6 +172,13 @@ export async function getFarmData(account) {
       needWeed: rawNum(s.needWeed),
       needBug: rawNum(s.needBug),
     },
+    nextText: (() => {
+      const alive = lands.filter(l => l.plantName && l.status !== 'dead' && l.phaseName !== '枯死')
+      if (alive.some(l => Number(l.matureInSec) <= 0 || l.phaseName === '成熟')) return '可收获'
+      const soon = alive.map(l => Number(l.matureInSec) || 0).filter(s => s > 0).sort((a, b) => a - b)[0]
+      return soon ? fmtLeft(soon) : '—'
+    })(),
+    mutTotal: rows.reduce((n, l) => n + l.mutants.length, 0),
     lands: rows,
   }
 }
@@ -180,14 +190,20 @@ export async function getBagData(account) {
   const CAT = { fruit: '果实', seed: '种子', item: '道具', tool: '道具', mutant: '超变' }
   const ORDER = ['fruit', 'seed', 'item', 'tool', 'mutant']
 
-  const list = (data?.items || []).map(i => ({
-    name: String(i.name || '').replace(/[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}]/gu, '').trim() || `#${i.id}`,
-    img: img(i.image),
-    count: rawNum(i.count),
-    cat: i.category || 'item',
-    locked: !!i.locked,
-    mut: (i.mutantTypeNames || []).join(' + '),
-  })).sort((a, b) => b.count - a.count)
+  const list = (data?.items || []).map(i => {
+    const cat = i.category || 'item'
+    const mutList = Array.isArray(i.mutantTypeNames) ? i.mutantTypeNames.filter(Boolean) : []
+    return {
+      name: String(i.name || '').replace(/[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}]/gu, '').trim() || `#${i.id}`,
+      img: img(i.image),
+      count: rawNum(i.count),
+      cat,
+      catLabel: CAT[cat] || '其他',
+      locked: !!i.locked,
+      mut: mutList.join(' + '),
+      mutList,
+    }
+  }).sort((a, b) => b.count - a.count)
 
   const groups = ORDER.map(cat => {
     const items = list.filter(i => i.cat === cat || (cat === 'item' && i.cat === 'tool'))
@@ -210,13 +226,24 @@ export async function getSettingsData(account) {
   for (const item of SETTINGS) {
     let g = groups.find(x => x.name === item.g)
     if (!g) groups.push(g = { name: item.g, items: [] })
+    const valueText = formatValue(item, s)
     g.items.push({
       no: item.no,
       name: item.name,
       hint: item.hint || '',
-      valueText: formatValue(item, s),
+      valueText,
       type: item.type,
+      isBool: item.type === 'bool' || item.type === 'reverse_bool',
+      on: valueText === '开',
+      off: valueText === '关',
     })
   }
-  return { account: { name: account.name, uin: account.uin || account.wxid || '' }, groups }
+  const now = new Date()
+  const pad = n => String(n).padStart(2, '0')
+  return {
+    account: { name: account.name, uin: account.uin || account.wxid || '', platform: account.platform === 'wx' ? '微信' : 'QQ' },
+    time: `${pad(now.getMonth() + 1)}/${pad(now.getDate())} ${pad(now.getHours())}:${pad(now.getMinutes())}`,
+    total: SETTINGS.length,
+    groups,
+  }
 }

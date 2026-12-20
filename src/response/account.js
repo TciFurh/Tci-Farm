@@ -1,4 +1,4 @@
-import { ctx, argsOf, userAccounts, setDefaultAccount, unbindUser, sendText } from '../model/ctx.js'
+import { ctx, argsOf, userAccounts, setDefaultAccount, unbindUser, sendText, sendButtons } from '../model/ctx.js'
 import { call } from '../model/engine.js'
 
 export default async () => {
@@ -49,5 +49,7 @@ export default async () => {
   })
   lines.push('· 切换查看：#我的农场 2')
   lines.push('· 管理：#农场账号 默认 2 / 解绑 2 / 删除 2')
-  return sendText(message, lines.join('\n'))
+  await sendText(message, lines.join('\n'))
+  try { await sendButtons(message, 'account') } catch { /* 按钮失败不影响账号列表 */ }
+  return
 }
