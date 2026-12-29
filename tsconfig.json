@@ -1,8 +1,0 @@
-{
-  "extends": "lvyjs/tsconfig.json",
-  "compilerOptions": {
-    "strict": false,
-    "paths": { "@src/*": ["./src/*"] }
-  },
-  "include": ["src/**/*.ts", "src/**/*.tsx", "jsxp.config.tsx", "app.ts", "lvy.config.ts"]
-}

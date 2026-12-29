@@ -1,6 +1,6 @@
 {
   "name": "tci-farm",
-  "version": "1.0.0",
+  "version": "0.0.2",
   "description": "Tci-Farm：自带引擎的 QQ 农场助手（ALemonJS 插件）",
   "type": "module",
   "main": "./lib/index.js",
@@ -24,11 +24,9 @@
   "scripts": {
     "postinstall": "node scripts/install-engine.mjs",
     "dev": "lvy app.ts",
-    "build": "lvy build",
     "typecheck": "tsc --noEmit",
     "lint": "eslint src app.ts",
     "test": "npm run typecheck && npm run lint && npm run build && node --test test/*.test.mjs",
-    "prepack": "npm run build",
     "view": "lvy app.ts --jsxp"
   },
   "dependencies": {
@@ -50,19 +48,5 @@
     "node": ">=18"
   },
   "license": "MIT",
-  "devDependencies": {
-    "alemonjs": "^2.1.130",
-    "@types/node": "^26.6.5",
-    "lvyjs": "^0.4.0",
-    "typescript": "npm:@typescript/typescript6@^6.0.2",
-    "typescript-eslint": "^8.19.1",
-    "eslint": "^9.14.0",
-    "@eslint/js": "^9.14.0",
-    "prettier": "^3.5.3",
-    "lvyjs-plugin-postcss": "^0.2.0",
-    "tailwindcss": "3",
-    "cssnano": "^7.0.6",
-    "@types/react": "^19",
-    "@types/react-dom": "^19"
-  }
+  "gitHead": "4d8fb80918c608037d6fe942b7b00832a5738b86"
 }
