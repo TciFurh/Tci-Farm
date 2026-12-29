@@ -1,6 +1,6 @@
 {
   "name": "tci-farm",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "description": "Tci-Farm：自带引擎的 QQ 农场助手（ALemonJS 插件）",
   "type": "module",
   "main": "./lib/index.js",
@@ -17,7 +17,6 @@
     "engine/runner.cjs",
     "engine/package.json",
     "resources",
-    "docs",
     "README.md",
     "scripts/install-engine.mjs"
   ],
@@ -26,8 +25,12 @@
     "dev": "lvy app.ts",
     "typecheck": "tsc --noEmit",
     "lint": "eslint src app.ts",
-    "test": "npm run typecheck && npm run lint && npm run build && node --test test/*.test.mjs",
-    "view": "lvy app.ts --jsxp"
+    "test": "npm run materials:check && npm run typecheck && npm run lint && npm run build && node --test test/*.test.mjs",
+    "view": "lvy app.ts --jsxp",
+    "materials:verify": "npm run build && node --test test/materials.test.mjs",
+    "materials:build": "node scripts/materials/build.mjs --build",
+    "materials:check": "node scripts/materials/build.mjs --check",
+    "materials:bundle": "node scripts/materials/build.mjs --bundle"
   },
   "dependencies": {
     "puppeteer-core": "^24.0.0",
@@ -48,5 +51,5 @@
     "node": ">=18"
   },
   "license": "MIT",
-  "gitHead": "4d8fb80918c608037d6fe942b7b00832a5738b86"
+  "gitHead": "9702aafefaed7ea3df9bab926084a77bb491bcea"
 }
