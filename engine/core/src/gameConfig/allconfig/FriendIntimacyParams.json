@@ -1,0 +1,54 @@
+[
+  {
+    "key": "INTIMACY_WEEKLY_LIMIT",
+    "desc": "亲密度增加周上限"
+  },
+  {
+    "key": "DISSOLVE_INACTIVE_DAYS",
+    "desc": "免对方同意解除关系所需的对方持续未上线天数"
+  },
+  {
+    "key": "EXCEED_LEVEL_INTIMACY_STEP",
+    "desc": "超出等级表最高档后每升一级所需的亲密度"
+  },
+  {
+    "key": "REJECT_COOLDOWN_SECONDS",
+    "desc": "申请被拒后的 CD 时长（秒）"
+  },
+  {
+    "key": "CACHE_TTL_SECONDS",
+    "desc": "密友关系链数据缓存ttl（秒）"
+  },
+  {
+    "key": "MAILTEMPLATEID_ACCEPET",
+    "desc": "接受密友关系请求的邮件模板ID"
+  },
+  {
+    "key": "MAILTEMPLATEID_REJECT",
+    "desc": "拒绝密友关系请求的邮件模板ID"
+  },
+  {
+    "key": "MAILTEMPLATEID_DISSOLVE",
+    "desc": "解除密友关系请求的邮件模板ID"
+  },
+  {
+    "key": "INTIMACYCHANGE_TIPSID",
+    "desc": "亲密度变化tips"
+  },
+  {
+    "key": "INTIMACY_LEVEL_RULE",
+    "desc": "{\n\"tips\": {\n    \"title\": \"密友说明\",\n    \"txt\": [\n      \"<b>1. 增加亲密度</b>\",\n      \"和好友的以下行为可以增加亲密度：\",\n      \"（1）对好友使用互动道具。\",\n      \"（以上和同一好友的每周上限为500点）\",\n      \"（2）日常帮助务农、偷菜等行为不增加亲密度。\",\n      \"<b>2. 亲密度关系</b>\",\n      \"（1）亲密度满100时，您可以和好友建立恋人、兄弟、姐妹、农友等密友关系。\",\n      \"（2）每种密友关系有人数限制：恋人 1 人，兄弟、姐妹、农友各 5 人。\",\n      \"（3）建立密友关系后，随着密友等级提升，可逐步解锁密友专属提示框、密友专属头像框和铭牌、密友帮收帮种特权等内容。\", \n      \"（4）建立密友关系需双方同意，解除密友关系不需要对方同意。\"\n    ]\n  }\n}"
+  },
+  {
+    "key": "INTIMACY_CANDIDATE_NULL_RULE",
+    "desc": "亲密度达到 100 可建立关系"
+  },
+  {
+    "key": "MAX_INTERACT_RECORDS",
+    "desc": "密友互助记录存储条数(不包含奖励)"
+  },
+  {
+    "key": "MAX_INTIMACY_LEVEL",
+    "desc": "最大亲密度等级"
+  }
+]

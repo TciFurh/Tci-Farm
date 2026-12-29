@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1001,
+    "event_name": "friendCropsToHarvest",
+    "daily_trigger_limit": 200,
+    "same_friend_limit": 1,
+    "priority": 1,
+    "condition_count": 1,
+    "describe": "菜都熟了，喊TA收菜",
+    "nudge_input_text": "拍拍TA"
+  },
+  {
+    "id": 1002,
+    "event_name": "friendHasMutantPlant",
+    "daily_trigger_limit": -1,
+    "same_friend_limit": 5,
+    "priority": 2,
+    "condition_count": 1,
+    "describe": "地里居然有变异作物",
+    "nudge_input_text": "真羡慕"
+  },
+  {
+    "id": 1003,
+    "event_name": "visitorList",
+    "daily_trigger_limit": -1,
+    "same_friend_limit": 0,
+    "priority": 3,
+    "condition_count": 1,
+    "describe": "感谢您光临我的农场，以后常来。",
+    "nudge_input_text": "打招呼"
+  },
+  {
+    "id": 1004,
+    "event_name": "friendHasEmptyLand",
+    "daily_trigger_limit": -1,
+    "same_friend_limit": 1,
+    "priority": 4,
+    "condition_count": 1,
+    "describe": "拍了拍你，提醒你快去种菜。",
+    "nudge_input_text": "怕一拍"
+  },
+  {
+    "id": 1005,
+    "event_name": "midnightOnline",
+    "daily_trigger_limit": -1,
+    "same_friend_limit": 1,
+    "priority": 5,
+    "condition_count": 1,
+    "describe": "拍了拍你，并催你早点睡觉。",
+    "nudge_input_text": "怕一拍"
+  },
+  {
+    "id": 1006,
+    "event_name": "friendOperating",
+    "daily_trigger_limit": -1,
+    "same_friend_limit": 1,
+    "priority": 6,
+    "condition_count": 1,
+    "describe": "拍了拍你，好巧你也在线。",
+    "nudge_input_text": "怕一拍"
+  },
+  {
+    "id": 1007,
+    "event_name": "friendInactiveLong",
+    "daily_trigger_limit": -1,
+    "same_friend_limit": 1,
+    "priority": 7,
+    "condition_count": 1,
+    "describe": "拍了拍你，并帮你拂去了农场的灰尘。",
+    "nudge_input_text": "怕一拍"
+  },
+  {
+    "id": 1008,
+    "event_name": "stealSameFriendForDays",
+    "daily_trigger_limit": -1,
+    "same_friend_limit": 1,
+    "priority": 8,
+    "condition_count": 1,
+    "describe": "拍了拍你，说这地儿我“承包”了",
+    "nudge_input_text": "怕一拍"
+  }
+]

@@ -1,0 +1,513 @@
+[
+  {
+    "activity_id": 2026111704,
+    "task_id": 1,
+    "score": 10,
+    "desc": "累计饲养动物5只",
+    "jump_id": 1081
+  },
+  {
+    "activity_id": 2026111704,
+    "task_id": 2,
+    "score": 10,
+    "desc": "累计照料好友动物5次",
+    "jump_id": 1091
+  },
+  {
+    "activity_id": 2026111704,
+    "task_id": 3,
+    "score": 10,
+    "desc": "累计使坏好友3次",
+    "jump_id": 1091
+  },
+  {
+    "activity_id": 2026111704,
+    "task_id": 4,
+    "score": 10,
+    "desc": "累计收获副产物5次",
+    "jump_id": 1081
+  },
+  {
+    "activity_id": 2026111704,
+    "task_id": 5,
+    "score": 10,
+    "desc": "牧场等级达到10级",
+    "jump_id": 0
+  },
+  {
+    "activity_id": 2026111704,
+    "task_id": 6,
+    "score": 10,
+    "desc": "累计使用罐头3次",
+    "jump_id": 1121
+  },
+  {
+    "activity_id": 2026111704,
+    "task_id": 7,
+    "score": 10,
+    "desc": "累计点亮牧场普通图鉴5种动物",
+    "jump_id": 1031
+  },
+  {
+    "activity_id": 2026111704,
+    "task_id": 8,
+    "score": 10,
+    "desc": "累计牧场窝+棚升级3次",
+    "jump_id": 1081
+  },
+  {
+    "activity_id": 2026111704,
+    "task_id": 9,
+    "score": 10,
+    "desc": "累计饲养动物9只",
+    "jump_id": 1081
+  },
+  {
+    "activity_id": 2026111704,
+    "task_id": 10,
+    "score": 10,
+    "desc": "牧场等级达到20级",
+    "jump_id": 0
+  },
+  {
+    "activity_id": 2026111704,
+    "task_id": 11,
+    "score": 10,
+    "desc": "累计照料好友动物9次",
+    "jump_id": 1091
+  },
+  {
+    "activity_id": 2026111704,
+    "task_id": 12,
+    "score": 10,
+    "desc": "累计收获副产物15次",
+    "jump_id": 1081
+  },
+  {
+    "activity_id": 2026111704,
+    "task_id": 13,
+    "score": 10,
+    "desc": "累计使坏好友5次",
+    "jump_id": 1091
+  },
+  {
+    "activity_id": 2026111704,
+    "task_id": 14,
+    "score": 10,
+    "desc": "累计使用罐头8次",
+    "jump_id": 1121
+  },
+  {
+    "activity_id": 2026111704,
+    "task_id": 15,
+    "score": 10,
+    "desc": "累计饲养动物15只",
+    "jump_id": 1081
+  },
+  {
+    "activity_id": 2026111704,
+    "task_id": 16,
+    "score": 10,
+    "desc": "累计牧场窝+棚升级5次",
+    "jump_id": 1081
+  },
+  {
+    "activity_id": 2026111704,
+    "task_id": 17,
+    "score": 10,
+    "desc": "牧场等级达到30级",
+    "jump_id": 0
+  },
+  {
+    "activity_id": 2026111704,
+    "task_id": 18,
+    "score": 10,
+    "desc": "累计使坏好友8次",
+    "jump_id": 1091
+  },
+  {
+    "activity_id": 2026111704,
+    "task_id": 19,
+    "score": 10,
+    "desc": "累计偷取好友副产物10次",
+    "jump_id": 1091
+  },
+  {
+    "activity_id": 2026111704,
+    "task_id": 20,
+    "score": 15,
+    "desc": "累计收获副产物20次",
+    "jump_id": 1081
+  },
+  {
+    "activity_id": 2026111704,
+    "task_id": 21,
+    "score": 15,
+    "desc": "累计点亮牧场普通图鉴10种动物",
+    "jump_id": 1031
+  },
+  {
+    "activity_id": 2026111704,
+    "task_id": 22,
+    "score": 20,
+    "desc": "牧场等级达到35级",
+    "jump_id": 0
+  },
+  {
+    "activity_id": 2026111704,
+    "task_id": 23,
+    "score": 20,
+    "desc": "累计点亮牧场普通图鉴12种动物",
+    "jump_id": 1031
+  },
+  {
+    "activity_id": 2026111704,
+    "task_id": 24,
+    "score": 20,
+    "desc": "累计牧场窝+棚升级8次",
+    "jump_id": 1081
+  },
+  {
+    "activity_id": 2026122601,
+    "task_id": 1,
+    "score": 10,
+    "desc": "累计饲养动物5只",
+    "jump_id": 1081
+  },
+  {
+    "activity_id": 2026122601,
+    "task_id": 2,
+    "score": 10,
+    "desc": "累计照料好友动物5次",
+    "jump_id": 1091
+  },
+  {
+    "activity_id": 2026122601,
+    "task_id": 3,
+    "score": 10,
+    "desc": "累计使坏好友3次",
+    "jump_id": 1091
+  },
+  {
+    "activity_id": 2026122601,
+    "task_id": 4,
+    "score": 10,
+    "desc": "累计收获副产物5次",
+    "jump_id": 1081
+  },
+  {
+    "activity_id": 2026122601,
+    "task_id": 5,
+    "score": 10,
+    "desc": "牧场等级达到10级",
+    "jump_id": 0
+  },
+  {
+    "activity_id": 2026122601,
+    "task_id": 6,
+    "score": 10,
+    "desc": "累计使用罐头3次",
+    "jump_id": 1121
+  },
+  {
+    "activity_id": 2026122601,
+    "task_id": 7,
+    "score": 10,
+    "desc": "累计点亮牧场普通图鉴5种动物",
+    "jump_id": 1031
+  },
+  {
+    "activity_id": 2026122601,
+    "task_id": 8,
+    "score": 10,
+    "desc": "累计牧场窝+棚升级3次",
+    "jump_id": 1081
+  },
+  {
+    "activity_id": 2026122601,
+    "task_id": 9,
+    "score": 10,
+    "desc": "累计饲养动物9只",
+    "jump_id": 1081
+  },
+  {
+    "activity_id": 2026122601,
+    "task_id": 10,
+    "score": 10,
+    "desc": "牧场等级达到20级",
+    "jump_id": 0
+  },
+  {
+    "activity_id": 2026122601,
+    "task_id": 11,
+    "score": 10,
+    "desc": "累计照料好友动物9次",
+    "jump_id": 1091
+  },
+  {
+    "activity_id": 2026122601,
+    "task_id": 12,
+    "score": 10,
+    "desc": "累计收获副产物15次",
+    "jump_id": 1081
+  },
+  {
+    "activity_id": 2026122601,
+    "task_id": 13,
+    "score": 10,
+    "desc": "累计使坏好友5次",
+    "jump_id": 1091
+  },
+  {
+    "activity_id": 2026122601,
+    "task_id": 14,
+    "score": 10,
+    "desc": "累计使用罐头8次",
+    "jump_id": 1121
+  },
+  {
+    "activity_id": 2026122601,
+    "task_id": 15,
+    "score": 10,
+    "desc": "累计饲养动物15只",
+    "jump_id": 1081
+  },
+  {
+    "activity_id": 2026122601,
+    "task_id": 16,
+    "score": 10,
+    "desc": "累计牧场窝+棚升级5次",
+    "jump_id": 1081
+  },
+  {
+    "activity_id": 2026122601,
+    "task_id": 17,
+    "score": 10,
+    "desc": "牧场等级达到30级",
+    "jump_id": 0
+  },
+  {
+    "activity_id": 2026122601,
+    "task_id": 18,
+    "score": 10,
+    "desc": "累计使坏好友8次",
+    "jump_id": 1091
+  },
+  {
+    "activity_id": 2026122601,
+    "task_id": 19,
+    "score": 10,
+    "desc": "累计偷取好友副产物10次",
+    "jump_id": 1091
+  },
+  {
+    "activity_id": 2026122601,
+    "task_id": 20,
+    "score": 15,
+    "desc": "累计收获副产物20次",
+    "jump_id": 1081
+  },
+  {
+    "activity_id": 2026122601,
+    "task_id": 21,
+    "score": 15,
+    "desc": "累计点亮牧场普通图鉴10种动物",
+    "jump_id": 1031
+  },
+  {
+    "activity_id": 2026122601,
+    "task_id": 22,
+    "score": 20,
+    "desc": "牧场等级达到35级",
+    "jump_id": 0
+  },
+  {
+    "activity_id": 2026122601,
+    "task_id": 23,
+    "score": 20,
+    "desc": "累计点亮牧场普通图鉴12种动物",
+    "jump_id": 1031
+  },
+  {
+    "activity_id": 2026122601,
+    "task_id": 24,
+    "score": 20,
+    "desc": "累计牧场窝+棚升级8次",
+    "jump_id": 1081
+  },
+  {
+    "activity_id": 2026122801,
+    "task_id": 1,
+    "score": 10,
+    "desc": "场景内摆放4套桌椅",
+    "jump_id": 2007
+  },
+  {
+    "activity_id": 2026122801,
+    "task_id": 2,
+    "score": 10,
+    "desc": "累计掌握2道主菜+配餐",
+    "jump_id": 2001
+  },
+  {
+    "activity_id": 2026122801,
+    "task_id": 3,
+    "score": 10,
+    "desc": "累计1000名顾客完成用餐",
+    "jump_id": 0
+  },
+  {
+    "activity_id": 2026122801,
+    "task_id": 4,
+    "score": 10,
+    "desc": "累计售出金币",
+    "jump_id": 0
+  },
+  {
+    "activity_id": 2026122801,
+    "task_id": 5,
+    "score": 10,
+    "desc": "场景内摆放2套炉灶",
+    "jump_id": 2008
+  },
+  {
+    "activity_id": 2026122801,
+    "task_id": 6,
+    "score": 10,
+    "desc": "累计使用外卖道具7个",
+    "jump_id": 2003
+  },
+  {
+    "activity_id": 2026122801,
+    "task_id": 7,
+    "score": 10,
+    "desc": "累计掌握5道主菜+配餐",
+    "jump_id": 2001
+  },
+  {
+    "activity_id": 2026122801,
+    "task_id": 8,
+    "score": 10,
+    "desc": "累计补充食材10000份",
+    "jump_id": 2001
+  },
+  {
+    "activity_id": 2026122801,
+    "task_id": 9,
+    "score": 10,
+    "desc": "累计10000名顾客完成用餐",
+    "jump_id": 0
+  },
+  {
+    "activity_id": 2026122801,
+    "task_id": 10,
+    "score": 10,
+    "desc": "累计到好友餐厅互动35次",
+    "jump_id": 2006
+  },
+  {
+    "activity_id": 2026122801,
+    "task_id": 11,
+    "score": 10,
+    "desc": "累计扩建1次餐厅",
+    "jump_id": 2009
+  },
+  {
+    "activity_id": 2026122801,
+    "task_id": 12,
+    "score": 10,
+    "desc": "累计补充食材14000份",
+    "jump_id": 2001
+  },
+  {
+    "activity_id": 2026122801,
+    "task_id": 13,
+    "score": 10,
+    "desc": "累计雇佣员工2次",
+    "jump_id": 2005
+  },
+  {
+    "activity_id": 2026122801,
+    "task_id": 14,
+    "score": 10,
+    "desc": "餐厅等级达到13级",
+    "jump_id": 0
+  },
+  {
+    "activity_id": 2026122801,
+    "task_id": 15,
+    "score": 10,
+    "desc": "累计售出金币",
+    "jump_id": 0
+  },
+  {
+    "activity_id": 2026122801,
+    "task_id": 16,
+    "score": 10,
+    "desc": "装修档次达到2档",
+    "jump_id": 2004
+  },
+  {
+    "activity_id": 2026122801,
+    "task_id": 17,
+    "score": 10,
+    "desc": "场景内摆放7套桌椅",
+    "jump_id": 2007
+  },
+  {
+    "activity_id": 2026122801,
+    "task_id": 18,
+    "score": 10,
+    "desc": "累计使用外卖道具25个",
+    "jump_id": 2003
+  },
+  {
+    "activity_id": 2026122801,
+    "task_id": 19,
+    "score": 10,
+    "desc": "累计30000名顾客完成用餐",
+    "jump_id": 0
+  },
+  {
+    "activity_id": 2026122801,
+    "task_id": 20,
+    "score": 10,
+    "desc": "累计售出金币",
+    "jump_id": 0
+  },
+  {
+    "activity_id": 2026122801,
+    "task_id": 21,
+    "score": 10,
+    "desc": "累计补充食材30000份",
+    "jump_id": 2001
+  },
+  {
+    "activity_id": 2026122801,
+    "task_id": 22,
+    "score": 20,
+    "desc": "餐厅等级达到25级",
+    "jump_id": 0
+  },
+  {
+    "activity_id": 2026122801,
+    "task_id": 23,
+    "score": 20,
+    "desc": "累计雇佣员工8次",
+    "jump_id": 2005
+  },
+  {
+    "activity_id": 2026122801,
+    "task_id": 24,
+    "score": 20,
+    "desc": "累计掌握9道主菜+配餐",
+    "jump_id": 2001
+  },
+  {
+    "activity_id": 2026123101,
+    "task_id": 1,
+    "score": 0,
+    "desc": "餐厅等级达到10级",
+    "jump_id": 0
+  }
+]

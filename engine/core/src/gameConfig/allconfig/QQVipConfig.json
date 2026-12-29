@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "type": "每日礼包",
+    "reward": "80011:5;101301:1",
+    "is_enable": true,
+    "season_id": null,
+    "act_start_time": "2026-07-10 00:00:00",
+    "act_end_time": "2026-08-12 23:59:59",
+    "reward_multiplier": 2
+  },
+  {
+    "id": 2,
+    "type": "每日礼包",
+    "reward": "101306:1",
+    "is_enable": true,
+    "season_id": 2026101300,
+    "act_start_time": "2026-07-10 00:00:00",
+    "act_end_time": "2026-08-12 23:59:59",
+    "reward_multiplier": 2
+  },
+  {
+    "id": 3,
+    "type": "场景装扮",
+    "reward": "201004:1;202003:1;203004:1;205003:1;206003:1;207004:1;208004:1",
+    "is_enable": true,
+    "season_id": null,
+    "act_start_time": null,
+    "act_end_time": null,
+    "reward_multiplier": 1
+  },
+  {
+    "id": 4,
+    "type": "头像框",
+    "reward": "2120:1",
+    "is_enable": true,
+    "season_id": null,
+    "act_start_time": null,
+    "act_end_time": null,
+    "reward_multiplier": 1
+  },
+  {
+    "id": 5,
+    "type": "每日礼包",
+    "reward": "1901:1",
+    "is_enable": true,
+    "season_id": null,
+    "act_start_time": null,
+    "act_end_time": null,
+    "reward_multiplier": 1
+  },
+  {
+    "id": 6,
+    "type": "每日礼包",
+    "reward": "1902:1",
+    "is_enable": true,
+    "season_id": null,
+    "act_start_time": null,
+    "act_end_time": null,
+    "reward_multiplier": 1
+  }
+]

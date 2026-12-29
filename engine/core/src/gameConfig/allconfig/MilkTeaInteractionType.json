@@ -1,0 +1,69 @@
+[
+  {
+    "interaction_id": 1,
+    "name": "宣传推广",
+    "interact_win_url": "gui/texture/Season/S4/S4InteractResultShare/img_s4InteractResult_win1/spriteFrame",
+    "interact_lose_url": "gui/texture/Season/S4/S4InteractResultShare/img_s4InteractResult_lose1/spriteFrame",
+    "interact_share_win_url": "gui/texture/Season/S4/S4InteractResult/img_s4InteractResult_1/spriteFrame",
+    "interact_share_lose_url": "gui/texture/Season/S4/S4InteractResult/img_s4InteractResult_1/spriteFrame",
+    "icon_url": "gui/texture/Season/S4/S4MyJob/S4interactIcon/icon_S4MyJob_interact_1/spriteFrame",
+    "interact_win_word": "推广大成功！来的客人越来越多了！",
+    "interact_lose_word": null,
+    "des": "帮助老板立即卖出{0}杯奶茶，你将获得本班工资<color=#7db33e>20%</color>的奖金",
+    "interact_win_des": "<b>售出<color=#d37137>{0}杯</color>奶茶</b>"
+  },
+  {
+    "interaction_id": 2,
+    "name": "花式摇杯",
+    "interact_win_url": "gui/texture/Season/S4/S4InteractResultShare/img_s4InteractResult_win2/spriteFrame",
+    "interact_lose_url": "gui/texture/Season/S4/S4InteractResultShare/img_s4InteractResult_lose2/spriteFrame",
+    "interact_share_win_url": "gui/texture/Season/S4/S4InteractResult/img_s4InteractResult_2/spriteFrame",
+    "interact_share_lose_url": "gui/texture/Season/S4/S4InteractResult/img_s4InteractResult_2/spriteFrame",
+    "icon_url": "gui/texture/Season/S4/S4MyJob/S4interactIcon/icon_S4MyJob_interact_2/spriteFrame",
+    "interact_win_word": "眼花缭乱！你的神奇手法惊呆顾客！",
+    "interact_lose_word": null,
+    "des": "老板未来3小时的奶茶券收益+10%，你将获得本班工资<color=#7db33e>30%</color>的奖金",
+    "interact_win_des": "<b>奶茶券收益增加<color=#d37137>10%</color></b>"
+  },
+  {
+    "interaction_id": 3,
+    "name": "招牌试饮",
+    "interact_win_url": "gui/texture/Season/S4/S4InteractResultShare/img_s4InteractResult_win3/spriteFrame",
+    "interact_lose_url": "gui/texture/Season/S4/S4InteractResultShare/img_s4InteractResult_lose3/spriteFrame",
+    "interact_share_win_url": "gui/texture/Season/S4/S4InteractResult/img_s4InteractResult_3/spriteFrame",
+    "interact_share_lose_url": "gui/texture/Season/S4/S4InteractResult/img_s4InteractResult_3/spriteFrame",
+    "icon_url": "gui/texture/Season/S4/S4MyJob/S4interactIcon/icon_S4MyJob_interact_3/spriteFrame",
+    "interact_win_word": "争先恐后！试饮奶茶爆炸好喝！",
+    "interact_lose_word": null,
+    "des": "老板未来2小时的奶茶券收益+20%，你将随机获得<color=#7db33e>{0}杯</color>高级奶茶",
+    "interact_win_des": "<b>奶茶券收益增加<color=#d37137>20%</color></b>"
+  },
+  {
+    "interaction_id": 4,
+    "name": "划水摸鱼",
+    "interact_win_url": "gui/texture/Season/S4/S4InteractResultShare/img_s4InteractResult_win4/spriteFrame",
+    "interact_lose_url": "gui/texture/Season/S4/S4InteractResultShare/img_s4InteractResult_lose4/spriteFrame",
+    "interact_share_win_url": "gui/texture/Season/S4/S4InteractResult/img_s4InteractResult_4_1/spriteFrame",
+    "interact_share_lose_url": "gui/texture/Season/S4/S4InteractResult/img_s4InteractResult_4_0/spriteFrame",
+    "icon_url": "gui/texture/Season/S4/S4MyJob/S4interactIcon/icon_S4MyJob_interact_4/spriteFrame",
+    "interact_win_word": "悠然自得！没有人发现你在快乐！",
+    "interact_lose_word": "不！快乐离你而去！",
+    "des": "有<color=#7db33e>40%</color>概率获得<color=#7db33e>宣传喇叭x{0}</color>，有<color=#7db33e>60%</color>概率工资减半",
+    "interact_win_des": "<b>员工效果降低<color=#d37137>20%</color></b>",
+    "interact_lose_des": "<b>减免<color=#d37137>50%</color>工资</b>"
+  },
+  {
+    "interaction_id": 5,
+    "name": "申请涨薪",
+    "interact_win_url": "gui/texture/Season/S4/S4InteractResultShare/img_s4InteractResult_win5/spriteFrame",
+    "interact_lose_url": "gui/texture/Season/S4/S4InteractResultShare/img_s4InteractResult_lose5/spriteFrame",
+    "interact_share_win_url": "gui/texture/Season/S4/S4InteractResult/img_s4InteractResult_5_1/spriteFrame",
+    "interact_share_lose_url": "gui/texture/Season/S4/S4InteractResult/img_s4InteractResult_5_0/spriteFrame",
+    "icon_url": "gui/texture/Season/S4/S4MyJob/S4interactIcon/icon_S4MyJob_interact_5/spriteFrame",
+    "interact_win_word": "人生巅峰！薪资暴涨100%！",
+    "interact_lose_word": "心痛！马内离你而去！",
+    "des": "有<color=#7db33e>60%</color>概率工资翻倍，有<color=#7db33e>40%</color>概率工资减半",
+    "interact_win_des": "<b>无影响</b>",
+    "interact_lose_des": "<b>减免<color=d37137>50%</color>工资</b>"
+  }
+]

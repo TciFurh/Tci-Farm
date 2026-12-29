@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "relation_type": 1,
+    "relation_name": "恋人",
+    "max_count": 1,
+    "min_intimacy": 100,
+    "display_config": "{\n  \"icon\": \"gui/texture/friendintimacy/bigIcon/big_friendintimacy1/spriteFrame\",\n  \"icon_normal\": \"gui/texture/friendintimacy/smallIcon/friendintimacy1/spriteFrame\",\n  \"icon_normal_btn\": \"gui/texture/friendintimacy/btn/btn_friendintimacy1/spriteFrame\",\n  \"bg\": \"gui/texture/friendintimacy/ribbonRelation/friendintimacy1/spriteFrame\",\n  \"bg_dissolve\": \"gui/texture/friendintimacy/ribbonDissolve/friendintimacy1/spriteFrame\",\n  \"effect\": \"\",\n  \"font_color\": \"#ffd8dc\",\n  \"font_outline\": \"#8d2118\",\n  \"font_relation_color\": \"#e2747a\",\n  \"font_relation_outline\": \"#ad4767\",\n  \"font_relation_outline1\": \"#8d2118\",\n  \"font_name_color\": \"#672d0d\",\n  \"mark_color\": \"#e17898\",\n  \"font_relation_intect_color\": \"#fa6f97\",\n  \"font_relation_intect_outline\": \"#ff8caae6\"\n}"
+  },
+  {
+    "id": 2,
+    "relation_type": 2,
+    "relation_name": "姐妹",
+    "max_count": 5,
+    "min_intimacy": 100,
+    "display_config": "{\n  \"icon\": \"gui/texture/friendintimacy/bigIcon/big_friendintimacy2/spriteFrame\",\n  \"icon_normal\": \"gui/texture/friendintimacy/smallIcon/friendintimacy2/spriteFrame\",\n  \"icon_normal_btn\": \"gui/texture/friendintimacy/btn/btn_friendintimacy2/spriteFrame\",\n  \"bg\": \"gui/texture/friendintimacy/ribbonRelation/friendintimacy2/spriteFrame\",\n  \"bg_dissolve\": \"gui/texture/friendintimacy/ribbonDissolve/friendintimacy2/spriteFrame\",\n  \"effect\": \"\",\n  \"font_color\": \"#fff9d8\",\n  \"font_outline\": \"#6c4419\",\n  \"font_relation_color\": \"#f4af22\",\n  \"font_relation_outline\": \"#9e7740\",\n  \"font_relation_outline1\": \"#6c4419\",\n  \"font_name_color\": \"#6c4419\",\n  \"mark_color\": \"#f5d278\",\n  \"font_relation_intect_color\": \"#ffb129\",\n  \"font_relation_intect_outline\": \"#ffb129e6\"\n}"
+  },
+  {
+    "id": 3,
+    "relation_type": 3,
+    "relation_name": "兄弟",
+    "max_count": 5,
+    "min_intimacy": 100,
+    "display_config": "{\n  \"icon\": \"gui/texture/friendintimacy/bigIcon/big_friendintimacy3/spriteFrame\",\n  \"icon_normal\": \"gui/texture/friendintimacy/smallIcon/friendintimacy3/spriteFrame\",\n  \"icon_normal_btn\": \"gui/texture/friendintimacy/btn/btn_friendintimacy3/spriteFrame\", \n  \"bg\": \"gui/texture/friendintimacy/ribbonRelation/friendintimacy3/spriteFrame\",\n  \"bg_dissolve\": \"gui/texture/friendintimacy/ribbonDissolve/friendintimacy3/spriteFrame\",\n  \"effect\": \"\",\n  \"font_color\": \"#d8e9ff\",\n  \"font_outline\": \"#344c6e\",\n  \"font_relation_color\": \"#2c8be2\",\n  \"font_relation_outline\": \"#2b5f99\",\n  \"font_relation_outline1\": \"#344c6e\",\n  \"font_name_color\": \"#335972\",\n  \"mark_color\": \"#54b2fc\",\n  \"font_relation_intect_color\": \"#65b9f9\",\n  \"font_relation_intect_outline\": \"#65b9f9e6\"\n}"
+  },
+  {
+    "id": 4,
+    "relation_type": 4,
+    "relation_name": "农友",
+    "max_count": 5,
+    "min_intimacy": 100,
+    "display_config": "{\n  \"icon\": \"gui/texture/friendintimacy/bigIcon/big_friendintimacy4/spriteFrame\",\n  \"icon_normal\": \"gui/texture/friendintimacy/smallIcon/friendintimacy4/spriteFrame\",\n  \"icon_normal_btn\": \"gui/texture/friendintimacy/btn/btn_friendintimacy4/spriteFrame\",\n  \"bg\": \"gui/texture/friendintimacy/ribbonRelation/friendintimacy4/spriteFrame\",\n  \"bg_dissolve\": \"gui/texture/friendintimacy/ribbonDissolve/friendintimacy4/spriteFrame\",\n  \"effect\": \"\",\n  \"font_color\": \"#e4ffd8\",\n  \"font_outline\": \"#4c6e34\",\n  \"font_relation_color\": \"#66bd68\",\n  \"font_relation_outline\": \"#549b45\",\n  \"font_relation_outline1\": \"#e4ffd8\",\n  \"font_name_color\": \"#4c6e34\",\n  \"mark_color\": \"#90ca5f\",\n  \"font_relation_intect_color\": \"#6db42c\",\n  \"font_relation_intect_outline\": \"#6fc270e6\"\n}"
+  }
+]

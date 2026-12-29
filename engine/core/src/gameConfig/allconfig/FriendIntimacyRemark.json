@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "relation_type": 1,
+    "remark": "恋人"
+  },
+  {
+    "id": 2,
+    "relation_type": 1,
+    "remark": "小宝贝"
+  },
+  {
+    "id": 3,
+    "relation_type": 1,
+    "remark": "亲爱的"
+  },
+  {
+    "id": 4,
+    "relation_type": 1,
+    "remark": "死鬼"
+  },
+  {
+    "id": 5,
+    "relation_type": 1,
+    "remark": "媳妇"
+  },
+  {
+    "id": 6,
+    "relation_type": 1,
+    "remark": "老婆"
+  },
+  {
+    "id": 7,
+    "relation_type": 1,
+    "remark": "护主犬"
+  },
+  {
+    "id": 8,
+    "relation_type": 1,
+    "remark": "偷心大盗"
+  },
+  {
+    "id": 9,
+    "relation_type": 2,
+    "remark": "姐妹"
+  },
+  {
+    "id": 10,
+    "relation_type": 2,
+    "remark": "闺蜜"
+  },
+  {
+    "id": 11,
+    "relation_type": 2,
+    "remark": "塑料姐妹"
+  },
+  {
+    "id": 12,
+    "relation_type": 2,
+    "remark": "哈基蜜"
+  },
+  {
+    "id": 13,
+    "relation_type": 2,
+    "remark": "鸭头"
+  },
+  {
+    "id": 14,
+    "relation_type": 2,
+    "remark": "臭宝儿"
+  },
+  {
+    "id": 15,
+    "relation_type": 2,
+    "remark": "宝子"
+  },
+  {
+    "id": 16,
+    "relation_type": 2,
+    "remark": "亲亲"
+  },
+  {
+    "id": 17,
+    "relation_type": 3,
+    "remark": "兄弟"
+  },
+  {
+    "id": 18,
+    "relation_type": 3,
+    "remark": "老弟"
+  },
+  {
+    "id": 19,
+    "relation_type": 3,
+    "remark": "好厚米"
+  },
+  {
+    "id": 20,
+    "relation_type": 3,
+    "remark": "义父"
+  },
+  {
+    "id": 21,
+    "relation_type": 3,
+    "remark": "逆子"
+  },
+  {
+    "id": 22,
+    "relation_type": 3,
+    "remark": "哥儿们"
+  },
+  {
+    "id": 23,
+    "relation_type": 3,
+    "remark": "老铁"
+  },
+  {
+    "id": 24,
+    "relation_type": 3,
+    "remark": "狐朋狗友"
+  },
+  {
+    "id": 25,
+    "relation_type": 4,
+    "remark": "农友"
+  },
+  {
+    "id": 26,
+    "relation_type": 4,
+    "remark": "大冤种"
+  },
+  {
+    "id": 27,
+    "relation_type": 4,
+    "remark": "组织成员"
+  },
+  {
+    "id": 28,
+    "relation_type": 4,
+    "remark": "臭宝"
+  },
+  {
+    "id": 29,
+    "relation_type": 4,
+    "remark": "搭子"
+  },
+  {
+    "id": 30,
+    "relation_type": 4,
+    "remark": "仓兜兜"
+  },
+  {
+    "id": 31,
+    "relation_type": 4,
+    "remark": "大腿"
+  },
+  {
+    "id": 32,
+    "relation_type": 4,
+    "remark": "死党"
+  }
+]

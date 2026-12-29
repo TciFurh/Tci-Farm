@@ -1,0 +1,42 @@
+[
+  {
+    "key": "MAX_QUIT_COUNT",
+    "desc": "30天窗口内最大退群次数",
+    "int_val": 5,
+    "int_arr_val": null,
+    "str_val": null,
+    "item_val": null
+  },
+  {
+    "key": "COOLDOWN_DAYS",
+    "desc": "冷静期天数",
+    "int_val": 7,
+    "int_arr_val": null,
+    "str_val": null,
+    "item_val": null
+  },
+  {
+    "key": "COOLDOWN_WINDOW_DAYS",
+    "desc": "退群次数滑动窗口天数",
+    "int_val": 30,
+    "int_arr_val": null,
+    "str_val": null,
+    "item_val": null
+  },
+  {
+    "key": "MIN_PLANT_LEVEL",
+    "desc": "开启社群功能所需最低种植等级",
+    "int_val": 2,
+    "int_arr_val": null,
+    "str_val": null,
+    "item_val": null
+  },
+  {
+    "key": "COMMUNITY_REWARDS",
+    "desc": "社群绑定奖励道具",
+    "int_val": null,
+    "int_arr_val": null,
+    "str_val": null,
+    "item_val": "80011:5"
+  }
+]

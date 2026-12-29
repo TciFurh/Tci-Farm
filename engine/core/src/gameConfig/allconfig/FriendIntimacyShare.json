@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "relation_type": 1,
+    "image_bg": "gui/texture/friendintimacy/friendintimacyShare/share_friendintimacy1/spriteFrame",
+    "text": "黑土地.红土地.金土地<br/>都不及<color=#dc445d>你</color>在<color=#dc445d>我身边</color>那块地，<br/>余生农耕，<color=#dc445d>请多指教！</color>",
+    "source_type": 1
+  },
+  {
+    "id": 2,
+    "relation_type": 2,
+    "image_bg": "gui/texture/friendintimacy/friendintimacyShare/share_friendintimacy2/spriteFrame",
+    "text": "<color=#dd7200>关系锁定!</color><br/>天天来我的菜地除虫除草，<br/>不许和<color=#dd7200>别人玩!</color>",
+    "source_type": 1
+  },
+  {
+    "id": 3,
+    "relation_type": 3,
+    "image_bg": "gui/texture/friendintimacy/friendintimacyShare/share_friendintimacy3/spriteFrame",
+    "text": "<color=#3a74de>一声兄弟！</color><br/>只要你招呼，<br/>我随时去你的地里<color=#3a74de>拔草！</color>",
+    "source_type": 1
+  },
+  {
+    "id": 4,
+    "relation_type": 4,
+    "image_bg": "gui/texture/friendintimacy/friendintimacyShare/share_friendintimacy4/spriteFrame",
+    "text": "<color=#499549>金牌放虫</color>恶势力，<br/>今天正式入侵<br/>你的<color=#499549>菜地！</color>",
+    "source_type": 1
+  },
+  {
+    "id": 5,
+    "relation_type": 1,
+    "image_bg": "gui/texture/friendintimacy/friendintimacyShare/share_friendintimacy1_1/spriteFrame",
+    "text": "陪伴<color=#dc445d>{0}</color>天<br/>你送来<color=#dc445d>{1}</color>份暖心道具，<br/>地里满是你的<color=#dc445d>偏爱</color>。",
+    "source_type": 0
+  },
+  {
+    "id": 6,
+    "relation_type": 2,
+    "image_bg": "gui/texture/friendintimacy/friendintimacyShare/share_friendintimacy2_1/spriteFrame",
+    "text": "塑料情谊<color=#dd7200>{0}</color>天，<br/>你偷我<color=#dd7200>{2}</color>个菜，<br/><color=#dd7200>绝交</color>五分钟!",
+    "source_type": 0
+  },
+  {
+    "id": 7,
+    "relation_type": 3,
+    "image_bg": "gui/texture/friendintimacy/friendintimacyShare/share_friendintimacy3_1/spriteFrame",
+    "text": "风雨同舟<color=#3a74de>{0}</color>天，<br/>兄弟帮我干活<color=#3a74de>{3}</color>次,<br/>这<color=#3a74de>交情</color>，铁！",
+    "source_type": 0
+  },
+  {
+    "id": 8,
+    "relation_type": 4,
+    "image_bg": "gui/texture/friendintimacy/friendintimacyShare/share_friendintimacy4_1/spriteFrame",
+    "text": "当农友<color=#499549>{0}</color>天<br/>你偷我<color=#499549>{2}</color>个菜，<br/>今晚<color=#499549>农场见</color>，必偷回来！",
+    "source_type": 0
+  }
+]

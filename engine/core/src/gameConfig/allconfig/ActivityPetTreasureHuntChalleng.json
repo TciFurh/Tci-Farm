@@ -1,0 +1,20 @@
+[
+  {
+    "activity_id": 2026090101,
+    "item_id": 80101,
+    "value": 50,
+    "text_color": "97B4EF"
+  },
+  {
+    "activity_id": 2026090101,
+    "item_id": 80102,
+    "value": 150,
+    "text_color": "B09DED"
+  },
+  {
+    "activity_id": 2026090101,
+    "item_id": 80103,
+    "value": 300,
+    "text_color": "D5AE41"
+  }
+]

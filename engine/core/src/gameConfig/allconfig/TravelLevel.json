@@ -1,0 +1,152 @@
+[
+  {
+    "level": 1,
+    "exp": 200,
+    "unlock_skill_ids": null
+  },
+  {
+    "level": 2,
+    "exp": 1000,
+    "unlock_skill_ids": 101
+  },
+  {
+    "level": 3,
+    "exp": 1200,
+    "unlock_skill_ids": null
+  },
+  {
+    "level": 4,
+    "exp": 1400,
+    "unlock_skill_ids": 102
+  },
+  {
+    "level": 5,
+    "exp": 1600,
+    "unlock_skill_ids": null
+  },
+  {
+    "level": 6,
+    "exp": 1800,
+    "unlock_skill_ids": 103
+  },
+  {
+    "level": 7,
+    "exp": 2000,
+    "unlock_skill_ids": null
+  },
+  {
+    "level": 8,
+    "exp": 2200,
+    "unlock_skill_ids": 104
+  },
+  {
+    "level": 9,
+    "exp": 3000,
+    "unlock_skill_ids": null
+  },
+  {
+    "level": 10,
+    "exp": 3400,
+    "unlock_skill_ids": 105
+  },
+  {
+    "level": 11,
+    "exp": 3800,
+    "unlock_skill_ids": null
+  },
+  {
+    "level": 12,
+    "exp": 4200,
+    "unlock_skill_ids": 106
+  },
+  {
+    "level": 13,
+    "exp": 4600,
+    "unlock_skill_ids": null
+  },
+  {
+    "level": 14,
+    "exp": 5000,
+    "unlock_skill_ids": 107
+  },
+  {
+    "level": 15,
+    "exp": 5400,
+    "unlock_skill_ids": null
+  },
+  {
+    "level": 16,
+    "exp": 5800,
+    "unlock_skill_ids": 108
+  },
+  {
+    "level": 17,
+    "exp": 6200,
+    "unlock_skill_ids": null
+  },
+  {
+    "level": 18,
+    "exp": 6600,
+    "unlock_skill_ids": 109
+  },
+  {
+    "level": 19,
+    "exp": 7000,
+    "unlock_skill_ids": null
+  },
+  {
+    "level": 20,
+    "exp": 7400,
+    "unlock_skill_ids": 110
+  },
+  {
+    "level": 21,
+    "exp": 7800,
+    "unlock_skill_ids": null
+  },
+  {
+    "level": 22,
+    "exp": 8200,
+    "unlock_skill_ids": 111
+  },
+  {
+    "level": 23,
+    "exp": 8600,
+    "unlock_skill_ids": null
+  },
+  {
+    "level": 24,
+    "exp": 9000,
+    "unlock_skill_ids": 112
+  },
+  {
+    "level": 25,
+    "exp": 9400,
+    "unlock_skill_ids": null
+  },
+  {
+    "level": 26,
+    "exp": 9800,
+    "unlock_skill_ids": 113
+  },
+  {
+    "level": 27,
+    "exp": 10200,
+    "unlock_skill_ids": null
+  },
+  {
+    "level": 28,
+    "exp": 10600,
+    "unlock_skill_ids": 114
+  },
+  {
+    "level": 29,
+    "exp": 11000,
+    "unlock_skill_ids": null
+  },
+  {
+    "level": 30,
+    "exp": -1,
+    "unlock_skill_ids": 115
+  }
+]

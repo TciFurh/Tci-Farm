@@ -1,0 +1,11 @@
+[
+  {
+    "activity_id": 2026090101,
+    "daily_battle_limit": 20,
+    "treasure_capacity": 50,
+    "fake_log_tips": "触发锦囊[移花接木]，狼狈离场。",
+    "get_treasure_tips": "暂无[待护送宝藏]，与比熊互动获取",
+    "not_plunder_tips": "比熊尚未成年，无法进行夺宝",
+    "dog_animations": "0:ui_anim_{0}_base;90032:ui_anim_{0}_skin1;90033:ui_anim_{0}_skin2;90034:ui_anim_{0}_skin3;90042:ui_anim_{0}_skin4;90035:ui_anim_{0}_skin5"
+  }
+]

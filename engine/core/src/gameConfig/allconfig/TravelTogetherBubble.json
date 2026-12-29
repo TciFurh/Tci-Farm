@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1,
+    "cond_type": 1,
+    "cond_param": 70110000,
+    "priority": 20,
+    "text": "<b>我今天带了<img src='img_petTrevelIcon_play5' click='handler' />，人说带着它我们就可以找到<color=ff8624>隐藏地点</color>哦！<c>"
+  },
+  {
+    "id": 2,
+    "cond_type": 4,
+    "cond_param": 8010011,
+    "priority": 18,
+    "text": "<b>今天我更想去成都或者都江堰。</b>"
+  },
+  {
+    "id": 3,
+    "cond_type": 4,
+    "cond_param": 8010014,
+    "priority": 18,
+    "text": "<b>今天我更想去成都或者都江堰。</b>"
+  },
+  {
+    "id": 4,
+    "cond_type": 4,
+    "cond_param": 8010021,
+    "priority": 18,
+    "text": "<b>今天我更想去自贡或者宜宾。</b>"
+  },
+  {
+    "id": 5,
+    "cond_type": 4,
+    "cond_param": 8010024,
+    "priority": 18,
+    "text": "<b>今天我更想去自贡或者宜宾。</b>"
+  },
+  {
+    "id": 6,
+    "cond_type": 4,
+    "cond_param": 8010031,
+    "priority": 18,
+    "text": "<b>今天我更想去广元或者南充。</b>"
+  },
+  {
+    "id": 7,
+    "cond_type": 4,
+    "cond_param": 8010034,
+    "priority": 18,
+    "text": "<b>今天我更想去广元或者南充。</b>"
+  },
+  {
+    "id": 8,
+    "cond_type": 4,
+    "cond_param": 8010041,
+    "priority": 18,
+    "text": "<b>今天我更想去绵阳或者康定。</b>"
+  },
+  {
+    "id": 9,
+    "cond_type": 4,
+    "cond_param": 8010044,
+    "priority": 18,
+    "text": "<b>今天我更想去绵阳或者康定。</b>"
+  },
+  {
+    "id": 10,
+    "cond_type": 4,
+    "cond_param": 8010051,
+    "priority": 18,
+    "text": "<b>今天我更想去稻城或者攀枝花。</b>"
+  },
+  {
+    "id": 11,
+    "cond_type": 4,
+    "cond_param": 8010054,
+    "priority": 18,
+    "text": "<b>今天我更想去稻城或者攀枝花。</b>"
+  },
+  {
+    "id": 12,
+    "cond_type": 2,
+    "cond_param": 900,
+    "priority": 10,
+    "text": "<b>和我一起旅行可以获得更多的探险经验哦。</b>"
+  },
+  {
+    "id": 13,
+    "cond_type": 2,
+    "cond_param": 901,
+    "priority": 10,
+    "text": "<b>和我一起旅行可以变得更快哦。</b>"
+  },
+  {
+    "id": 14,
+    "cond_type": 2,
+    "cond_param": 9002101,
+    "priority": 15,
+    "text": "<b>和我一起旅行可以遇到更多有意思的事情哦。</b>"
+  },
+  {
+    "id": 15,
+    "cond_type": 3,
+    "cond_param": 0,
+    "priority": 0,
+    "text": "<b>一起去旅行吧！</b>"
+  }
+]

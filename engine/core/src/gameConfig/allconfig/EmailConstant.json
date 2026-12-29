@@ -1,0 +1,44 @@
+[
+  {
+    "key": "MAIL_OPENED_EXPIRE_DAYS",
+    "desc": "邮件打开/领取后过期时间，单位:天",
+    "int_val": 1,
+    "str_val": null
+  },
+  {
+    "key": "MAIL_MAX_COUNT",
+    "desc": "邮件上限",
+    "int_val": 200,
+    "str_val": null
+  },
+  {
+    "key": "MAIL_DELETE_READ_TIP",
+    "desc": "点击删除已读，无邮件时提示无邮件可删除",
+    "int_val": null,
+    "str_val": "无邮件可删除"
+  },
+  {
+    "key": "MAIL_BATCH_CLAIM_TIP",
+    "desc": "点击一键领取，无领取道具提示无可领取道具",
+    "int_val": null,
+    "str_val": "无可领取道具"
+  },
+  {
+    "key": "MAIL_NULL_TIP",
+    "desc": "无邮件提示",
+    "int_val": null,
+    "str_val": "暂无邮件"
+  },
+  {
+    "key": "MAIL_DELETE_CONFIRM_TIP",
+    "desc": "删除已读，二级弹出删除框提示",
+    "int_val": null,
+    "str_val": "确定要删除所有已读邮件吗？"
+  },
+  {
+    "key": "MAIL_BATCH_CLAIM_BAG_FULL_TIP",
+    "desc": "点击一键领取，存在已领取部分奖励提示",
+    "int_val": null,
+    "str_val": "仓库已满，部分邮件未领取"
+  }
+]

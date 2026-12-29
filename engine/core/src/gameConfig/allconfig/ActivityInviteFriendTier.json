@@ -1,0 +1,32 @@
+[
+  {
+    "activity_id": 2026111703,
+    "tier_id": 1,
+    "threshold": 1
+  },
+  {
+    "activity_id": 2026111703,
+    "tier_id": 2,
+    "threshold": 2
+  },
+  {
+    "activity_id": 2026111703,
+    "tier_id": 3,
+    "threshold": 3
+  },
+  {
+    "activity_id": 2026111703,
+    "tier_id": 4,
+    "threshold": 5
+  },
+  {
+    "activity_id": 2026111703,
+    "tier_id": 5,
+    "threshold": 7
+  },
+  {
+    "activity_id": 2026111703,
+    "tier_id": 6,
+    "threshold": 10
+  }
+]

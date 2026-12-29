@@ -1,0 +1,86 @@
+[
+  {
+    "activity_id": 2026092401,
+    "day_id": 1,
+    "reward": "6001:20",
+    "display": 1
+  },
+  {
+    "activity_id": 2026092401,
+    "day_id": 2,
+    "reward": "26030:48",
+    "display": 2
+  },
+  {
+    "activity_id": 2026092401,
+    "day_id": 3,
+    "reward": "80003:2",
+    "display": 0
+  },
+  {
+    "activity_id": 2026092401,
+    "day_id": 4,
+    "reward": "26030:12",
+    "display": 0
+  },
+  {
+    "activity_id": 2026092401,
+    "day_id": 5,
+    "reward": "80013:2",
+    "display": 0
+  },
+  {
+    "activity_id": 2026092401,
+    "day_id": 6,
+    "reward": "26030:12",
+    "display": 0
+  },
+  {
+    "activity_id": 2026092401,
+    "day_id": 7,
+    "reward": "80004:1",
+    "display": 0
+  },
+  {
+    "activity_id": 2026092401,
+    "day_id": 8,
+    "reward": "20435:48",
+    "display": 4
+  },
+  {
+    "activity_id": 2026092401,
+    "day_id": 9,
+    "reward": "6001:20",
+    "display": 0
+  },
+  {
+    "activity_id": 2026092401,
+    "day_id": 10,
+    "reward": "20435:12",
+    "display": 0
+  },
+  {
+    "activity_id": 2026092401,
+    "day_id": 11,
+    "reward": "1002:100",
+    "display": 0
+  },
+  {
+    "activity_id": 2026092401,
+    "day_id": 12,
+    "reward": "20435:12",
+    "display": 0
+  },
+  {
+    "activity_id": 2026092401,
+    "day_id": 13,
+    "reward": "80014:1",
+    "display": 0
+  },
+  {
+    "activity_id": 2026092401,
+    "day_id": 14,
+    "reward": "204010:1",
+    "display": 3
+  }
+]

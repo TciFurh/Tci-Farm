@@ -1,0 +1,72 @@
+[
+  {
+    "id": 101,
+    "listInfo": "idle:2:0:0;idle_01:1:5004010204:1",
+    "loopCount": 0
+  },
+  {
+    "id": 102,
+    "listInfo": "idle:2:0:0;idle_01:1:5004020204:1",
+    "loopCount": 0
+  },
+  {
+    "id": 103,
+    "listInfo": "idle:2:0:0;idle_01:1:0:0",
+    "loopCount": 0
+  },
+  {
+    "id": 104,
+    "listInfo": "idle:2:0:0;idle_01:1:0:0",
+    "loopCount": 0
+  },
+  {
+    "id": 105,
+    "listInfo": "idle:2:0:0;idle_01:1:0:0",
+    "loopCount": 0
+  },
+  {
+    "id": 106,
+    "listInfo": "idle:2:0:0;idle_01:1:0:0",
+    "loopCount": 0
+  },
+  {
+    "id": 108,
+    "listInfo": "day_idle:0:0:0",
+    "loopCount": 0
+  },
+  {
+    "id": 109,
+    "listInfo": "day_to_night:1:0:0;night_idle:0:0:0",
+    "loopCount": 0
+  },
+  {
+    "id": 110,
+    "listInfo": "night_to_day:1:0:0;day_idle:0:0:0",
+    "loopCount": 0
+  },
+  {
+    "id": 111,
+    "listInfo": "night_idle:0:0:0",
+    "loopCount": 0
+  },
+  {
+    "id": 112,
+    "listInfo": "loop:1:0:0;loop_sp_01:1:0:0;loop_sp_02:1:0:0",
+    "loopCount": 0
+  },
+  {
+    "id": 113,
+    "listInfo": "in_01:1:0:0;idle_01:1:0:0;trans_01:1:0:0;out_01:1:0:0;",
+    "loopCount": 1
+  },
+  {
+    "id": 114,
+    "listInfo": "day_idle:8:0:0;day_sp01:1:0:0;day_sp02:1:0:0;day_sp03:10:0:0;day_sp04:1:0:0;day_idle:4:0:0;day_sp05:1:0:0",
+    "loopCount": 0
+  },
+  {
+    "id": 115,
+    "listInfo": "night_idle:8:0:0;night_sp01:1:0:0;night_sp02:1:0:0;night_sp03:10:0:0;night_sp04:1:0:0;night_idle:4:0:0;night_sp05:1:0:0",
+    "loopCount": 0
+  }
+]

@@ -1,0 +1,9 @@
+[
+  {
+    "activity_id": 2026110101,
+    "name_min_length": 2,
+    "name_max_length": 8,
+    "recommend_names": "奶茶小铺;奶茶冲鸭;奶茶补给站;奶茶星球;奶茶时光;快乐续杯中",
+    "rename_limit": 172800
+  }
+]

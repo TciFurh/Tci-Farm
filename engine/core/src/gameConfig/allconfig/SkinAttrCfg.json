@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "attr_name": "黑夜",
+    "effect_type": 1,
+    "required_skin_type": "1;2;3;5;6;7;8",
+    "anchor_skin_type": 1,
+    "mode_effect_id": 1,
+    "order": 1,
+    "is_active": true
+  },
+  {
+    "id": 2,
+    "attr_name": "黑夜·雪乡",
+    "effect_type": 1,
+    "required_skin_type": "1;2;3;5;6;7;8;9",
+    "anchor_skin_type": 1,
+    "mode_effect_id": 1,
+    "order": 2,
+    "is_active": true
+  }
+]

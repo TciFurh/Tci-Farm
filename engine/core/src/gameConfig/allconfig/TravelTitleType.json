@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "name": "特定文创",
+    "icon": "gui/texture/common/icon_cash/spriteFrame"
+  },
+  {
+    "id": 2,
+    "name": "解锁景点",
+    "icon": "gui/texture/petdog/petTravel/petTravelIcon/img_petTrevelIcon_scene/spriteFrame"
+  },
+  {
+    "id": 3,
+    "name": "可得特产",
+    "icon": "gui/texture/petdog/petTravel/petTravelIcon/img_petTrevelIcon_special/spriteFrame"
+  },
+  {
+    "id": 4,
+    "name": "触发事件",
+    "icon": "gui/texture/petdog/petTravel/petTravelIcon/img_petTrevelIcon_event/spriteFrame"
+  }
+]

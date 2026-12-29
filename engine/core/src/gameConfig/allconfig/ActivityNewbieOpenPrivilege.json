@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "type": 1,
+    "name": "月卡体验七天",
+    "desc": null,
+    "icon": "gui/texture/activity/newbie/newBieIcon/icon_newbie_7/spriteFrame",
+    "jump_id": 32,
+    "system_id": 108,
+    "friend_name": null
+  },
+  {
+    "id": 2,
+    "type": 0,
+    "name": "收获经验提升",
+    "desc": "收获作物所获得经验提升",
+    "icon": "gui/texture/activity/newbie/newBieIcon/icon_newbie_1/spriteFrame",
+    "jump_id": 0,
+    "system_id": 0,
+    "friend_name": "好友使坏经验额外获得100%"
+  },
+  {
+    "id": 3,
+    "type": 0,
+    "name": "作物售价提升",
+    "desc": "作物金币售价提升",
+    "icon": "gui/texture/activity/newbie/newBieIcon/icon_newbie_2/spriteFrame",
+    "jump_id": 21,
+    "system_id": 0,
+    "friend_name": null
+  },
+  {
+    "id": 4,
+    "type": 0,
+    "name": "偷菜数量提升",
+    "desc": "不影响好友基础收益的额外收获",
+    "icon": "gui/texture/activity/newbie/newBieIcon/icon_newbie_4/spriteFrame",
+    "jump_id": 110,
+    "system_id": 0,
+    "friend_name": "好友务农经验额外获得100%"
+  },
+  {
+    "id": 5,
+    "type": 0,
+    "name": "使坏经验提升",
+    "desc": "自己给好友使坏经验提升",
+    "icon": "gui/texture/activity/newbie/newBieIcon/icon_newbie_3/spriteFrame",
+    "jump_id": 110,
+    "system_id": 0,
+    "friend_name": "好友偷菜数量额外获得100%"
+  },
+  {
+    "id": 6,
+    "type": 0,
+    "name": "务农经验提升",
+    "desc": "浇水除草除虫等务农经验提升",
+    "icon": "gui/texture/activity/newbie/newBieIcon/icon_newbie_8/spriteFrame",
+    "jump_id": 0,
+    "system_id": 0,
+    "friend_name": null
+  },
+  {
+    "id": 7,
+    "type": 0,
+    "name": "商城限时新手礼包",
+    "desc": "商城限时超值新手礼包",
+    "icon": "gui/texture/activity/newbie/newBieIcon/icon_newbie_6/spriteFrame",
+    "jump_id": 116,
+    "system_id": 108,
+    "friend_name": null
+  }
+]

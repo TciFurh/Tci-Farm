@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "name": "小屋",
+    "sort_order": 1
+  },
+  {
+    "id": 2,
+    "name": "木牌",
+    "sort_order": 2
+  },
+  {
+    "id": 3,
+    "name": "栅栏",
+    "sort_order": 3
+  },
+  {
+    "id": 4,
+    "name": "盆栽",
+    "sort_order": 5
+  },
+  {
+    "id": 5,
+    "name": "狗屋",
+    "sort_order": 6
+  },
+  {
+    "id": 6,
+    "name": "仓库",
+    "sort_order": 7
+  },
+  {
+    "id": 7,
+    "name": "街道",
+    "sort_order": 8
+  },
+  {
+    "id": 8,
+    "name": "围栏",
+    "sort_order": 4
+  },
+  {
+    "id": 9,
+    "name": "远山",
+    "sort_order": 9
+  }
+]

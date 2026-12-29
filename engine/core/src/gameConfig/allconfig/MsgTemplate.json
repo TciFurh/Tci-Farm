@@ -1,0 +1,112 @@
+[
+  {
+    "id": "SUBSCRIPTION_TYPE_STEAL",
+    "is_enabled": 1,
+    "interval_seconds": 3600,
+    "farm_owner_min_level": 2,
+    "template_id": "pWrP2cZHpgtQJIOGugMvJfEwkeeGBn1zSgEwje2jpFg",
+    "thing1": "糟了！你的菜被好友偷走啦~",
+    "thing2": "赶紧上线去收菜",
+    "jump_to_page": "index?foo=bar"
+  },
+  {
+    "id": "SUBSCRIPTION_TYPE_WATER",
+    "is_enabled": 0,
+    "interval_seconds": 4800,
+    "farm_owner_min_level": 5,
+    "template_id": "1DHi_jbBQEtgQni5aJeTLHixviRH3zn1TQw295AUNtQ",
+    "thing1": "协助提醒",
+    "thing2": "好友帮你浇灌田园",
+    "jump_to_page": "index?foo=bar"
+  },
+  {
+    "id": "SUBSCRIPTION_TYPE_WEED_OUT",
+    "is_enabled": 0,
+    "interval_seconds": 4800,
+    "farm_owner_min_level": 5,
+    "template_id": "1DHi_jbBQEtgQni5aJeTLHixviRH3zn1TQw295AUNtQ",
+    "thing1": "协助提醒",
+    "thing2": "好友帮你清除杂草",
+    "jump_to_page": "index?foo=bar"
+  },
+  {
+    "id": "SUBSCRIPTION_TYPE_INSECTICIDE",
+    "is_enabled": 0,
+    "interval_seconds": 4800,
+    "farm_owner_min_level": 5,
+    "template_id": "1DHi_jbBQEtgQni5aJeTLHixviRH3zn1TQw295AUNtQ",
+    "thing1": "协助提醒",
+    "thing2": "好友帮你清除虫害",
+    "jump_to_page": "index?foo=bar"
+  },
+  {
+    "id": "SUBSCRIPTION_TYPE_RELEASE_GRASS",
+    "is_enabled": 0,
+    "interval_seconds": 4800,
+    "farm_owner_min_level": 5,
+    "template_id": "1DHi_jbBQEtgQni5aJeTLHixviRH3zn1TQw295AUNtQ",
+    "thing1": "使坏提醒",
+    "thing2": "好友在你田园放草",
+    "jump_to_page": "index?foo=bar"
+  },
+  {
+    "id": "SUBSCRIPTION_TYPE_RELEASE_INSECTS",
+    "is_enabled": 0,
+    "interval_seconds": 4800,
+    "farm_owner_min_level": 5,
+    "template_id": "1DHi_jbBQEtgQni5aJeTLHixviRH3zn1TQw295AUNtQ",
+    "thing1": "使坏提醒",
+    "thing2": "好友在你田园放虫",
+    "jump_to_page": "index?foo=bar"
+  },
+  {
+    "id": "SUBSCRIPTION_TYPE_MSG_BOARD_MESSAGE",
+    "is_enabled": 1,
+    "interval_seconds": 3600,
+    "farm_owner_min_level": 1,
+    "template_id": "nyAsqr3hVWeq8foAOsDIHeZO4TkBSMaPdLXv81k2eCY",
+    "thing1": "留言板动态提醒",
+    "thing2": "您有一条新留言互动信息~",
+    "jump_to_page": "index?foo=bar"
+  },
+  {
+    "id": "SUBSCRIPTION_TYPE_MILK_TEA_HIRE",
+    "is_enabled": 1,
+    "interval_seconds": 3600,
+    "farm_owner_min_level": 8,
+    "template_id": "LJx-0qXbLRVx4Ale1DkVKlLzMSAXeitPJEQtWV_0uU8",
+    "thing1": "好友雇佣你到奶茶店工作，快来看看吧！",
+    "thing2": null,
+    "jump_to_page": "index?foo=bar"
+  },
+  {
+    "id": "SUBSCRIPTION_TYPE_ANIMAL_STEAL",
+    "is_enabled": 1,
+    "interval_seconds": 3600,
+    "farm_owner_min_level": 25,
+    "template_id": "bXs85z1NkfD1o7mBc2rGOE93zibKDHSBfxQ-bGELVHY",
+    "thing1": "您的牧产物快被偷光了，快上线看看",
+    "thing2": "赶紧上线去收获产物",
+    "jump_to_page": "index?foo=bar"
+  },
+  {
+    "id": "SUBSCRIPTION_TYPE_DOG_TRAVEl_ARRIVE",
+    "is_enabled": 1,
+    "interval_seconds": 3600,
+    "farm_owner_min_level": 1,
+    "template_id": "u5SBkAzDecjk4bH7e8UinxrkTCVAyh_uoS8F3PeNrqQ",
+    "thing1": "游历到达提醒",
+    "thing2": "你的宠物已回家，去看看它带回了什么吧！",
+    "jump_to_page": "index?foo=bar"
+  },
+  {
+    "id": "SUBSCRIPTION_TYPE_DOG_TRAVEl_INVITE",
+    "is_enabled": 1,
+    "interval_seconds": 3600,
+    "farm_owner_min_level": 1,
+    "template_id": "u5SBkAzDecjk4bH7e8UinxrkTCVAyh_uoS8F3PeNrqQ",
+    "thing1": "游历邀请提醒",
+    "thing2": "你的宠物收到一条同游邀请，去看看吧！",
+    "jump_to_page": "index?foo=bar"
+  }
+]

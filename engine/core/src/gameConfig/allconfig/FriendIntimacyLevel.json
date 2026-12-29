@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "level": 1,
+    "name": "Lv1",
+    "icon": null,
+    "intimacy_need": 100,
+    "unlock_desc": "获得密友专属帮助提示框",
+    "unlock_item_id": null,
+    "unlock_icon": "gui/texture/friendintimacy/img/icon_friendintimacy_gain_2/spriteFrame"
+  },
+  {
+    "id": 2,
+    "level": 2,
+    "name": "Lv2",
+    "icon": null,
+    "intimacy_need": 400,
+    "unlock_desc": "获得密友专属头像框",
+    "unlock_item_id": "101502",
+    "unlock_icon": null
+  },
+  {
+    "id": 3,
+    "level": 3,
+    "name": "Lv3",
+    "icon": null,
+    "intimacy_need": 900,
+    "unlock_desc": "获得密友专属铭牌",
+    "unlock_item_id": "101503",
+    "unlock_icon": null
+  },
+  {
+    "id": 4,
+    "level": 4,
+    "name": "Lv4",
+    "icon": null,
+    "intimacy_need": 1500,
+    "unlock_desc": "解锁密友帮收、帮种功能",
+    "unlock_item_id": null,
+    "unlock_icon": "gui/texture/friendintimacy/img/icon_friendintimacy_gain_1/spriteFrame"
+  }
+]

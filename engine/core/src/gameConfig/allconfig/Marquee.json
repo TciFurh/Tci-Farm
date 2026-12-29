@@ -1,0 +1,22 @@
+[
+  {
+    "ID": 1001,
+    "type": "持续公告",
+    "content": "QQ经典农场欢迎您",
+    "priority": 1,
+    "start_at": "2024-01-01 00:00:00",
+    "end_at": "2024-10-25 10:00:00",
+    "cooldown_minutes": 6,
+    "display_count": 3
+  },
+  {
+    "ID": 1003,
+    "type": "持续公告",
+    "content": "停服通知：删档测试将于2月2日10:00落幕，所有测试数据将永久清除！",
+    "priority": 1,
+    "start_at": "2026-01-31 21:00:00",
+    "end_at": "2026-02-02 12:00:00",
+    "cooldown_minutes": 60,
+    "display_count": 3
+  }
+]

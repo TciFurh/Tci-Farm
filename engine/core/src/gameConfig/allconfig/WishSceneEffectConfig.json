@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "effect_name": null,
+    "anim_name_prefix": null,
+    "offset_x": 0,
+    "offset_y": 0,
+    "order": 1,
+    "scene_name": "首页"
+  },
+  {
+    "id": 2,
+    "effect_name": null,
+    "anim_name_prefix": null,
+    "offset_x": 0,
+    "offset_y": 0,
+    "order": 2,
+    "scene_name": "预览"
+  },
+  {
+    "id": 3,
+    "effect_name": "effect_snowball_out",
+    "anim_name_prefix": "anim_snowball_out",
+    "offset_x": -83,
+    "offset_y": 50,
+    "order": 3,
+    "scene_name": "除雪"
+  },
+  {
+    "id": 4,
+    "effect_name": "effect_snowball_in",
+    "anim_name_prefix": "anim_snowball_in",
+    "offset_x": 0,
+    "offset_y": 0,
+    "order": 4,
+    "scene_name": "雪球"
+  },
+  {
+    "id": 10,
+    "effect_name": "effect_harvest",
+    "anim_name_prefix": "anim_harvest",
+    "offset_x": -20,
+    "offset_y": 80,
+    "order": 5,
+    "scene_name": "偷菜"
+  },
+  {
+    "id": 5,
+    "effect_name": "effect_water",
+    "anim_name_prefix": "anim_water",
+    "offset_x": 0,
+    "offset_y": 0,
+    "order": 6,
+    "scene_name": "浇水"
+  },
+  {
+    "id": 6,
+    "effect_name": "effect_worm_in",
+    "anim_name_prefix": "anim_worm_in",
+    "offset_x": -20,
+    "offset_y": 45,
+    "order": 7,
+    "scene_name": "放虫"
+  },
+  {
+    "id": 7,
+    "effect_name": "effect_worm_out",
+    "anim_name_prefix": "anim_worm_out",
+    "offset_x": -20,
+    "offset_y": 45,
+    "order": 8,
+    "scene_name": "除虫"
+  },
+  {
+    "id": 8,
+    "effect_name": "effect_grass_in",
+    "anim_name_prefix": "anim_grass_in",
+    "offset_x": -20,
+    "offset_y": 20,
+    "order": 9,
+    "scene_name": "放草"
+  },
+  {
+    "id": 9,
+    "effect_name": "effect_grass_out",
+    "anim_name_prefix": "anim_grass_out",
+    "offset_x": -20,
+    "offset_y": 20,
+    "order": 10,
+    "scene_name": "除草"
+  }
+]

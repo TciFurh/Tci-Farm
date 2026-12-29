@@ -1,0 +1,23 @@
+[
+  {
+    "activity_id": 2026111708,
+    "tier_id": 1,
+    "tier_name": "普通",
+    "price_min": 80,
+    "price_max": 120
+  },
+  {
+    "activity_id": 2026111708,
+    "tier_id": 2,
+    "tier_name": "高价",
+    "price_min": 130,
+    "price_max": 170
+  },
+  {
+    "activity_id": 2026111708,
+    "tier_id": 3,
+    "tier_name": "超高价",
+    "price_min": 180,
+    "price_max": 220
+  }
+]

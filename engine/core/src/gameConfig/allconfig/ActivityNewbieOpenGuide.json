@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "system_id": 110,
+    "name": "宠物功能",
+    "desc": "可爱小狗跟你招手啦",
+    "icon": "gui/texture/systemUnlock/img/icon_dogHouse/spriteFrame",
+    "jump_id": 111,
+    "unlock_level": 0
+  },
+  {
+    "id": 2,
+    "system_id": 113,
+    "name": "装扮功能",
+    "desc": "农场时尚无比闪耀",
+    "icon": "gui/texture/systemUnlock/img/icon_skin/spriteFrame",
+    "jump_id": 112,
+    "unlock_level": 0
+  },
+  {
+    "id": 3,
+    "system_id": 108,
+    "name": "商城功能",
+    "desc": "特惠商品随意挑选",
+    "icon": "gui/texture/systemUnlock/img/icon_recharge/spriteFrame",
+    "jump_id": 116,
+    "unlock_level": 0
+  },
+  {
+    "id": 4,
+    "system_id": 107,
+    "name": "变异玩法",
+    "desc": "种植的随机惊喜,变异宝典全收录",
+    "icon": "gui/texture/systemUnlock/img/icon_mutant/spriteFrame",
+    "jump_id": 117,
+    "unlock_level": 0
+  },
+  {
+    "id": 5,
+    "system_id": 0,
+    "name": "神秘商人",
+    "desc": "售卖绝版种子",
+    "icon": "gui/texture/systemUnlock/img/icon_mysteryShop/spriteFrame",
+    "jump_id": 0,
+    "unlock_level": 10
+  },
+  {
+    "id": 6,
+    "system_id": 104,
+    "name": "图鉴功能",
+    "desc": "点亮图鉴可获取长期效益",
+    "icon": "gui/texture/systemUnlock/img/icon_illustrate/spriteFrame",
+    "jump_id": 113,
+    "unlock_level": 0
+  },
+  {
+    "id": 7,
+    "system_id": 118,
+    "name": "留言板功能",
+    "desc": "农场主可以收到好友留言",
+    "icon": "gui/texture/systemUnlock/img/icon_visitor/spriteFrame",
+    "jump_id": 114,
+    "unlock_level": 0
+  },
+  {
+    "id": 8,
+    "system_id": 111,
+    "name": "土地品质升级",
+    "desc": "种植获得更高收益",
+    "icon": "gui/texture/systemUnlock/img/icon_landUpGrade/spriteFrame",
+    "jump_id": 0,
+    "unlock_level": 0
+  }
+]

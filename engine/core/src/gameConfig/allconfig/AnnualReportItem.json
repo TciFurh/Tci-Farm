@@ -1,0 +1,122 @@
+[
+  {
+    "page_id": 1,
+    "activity_id": 2027010101,
+    "main_text": "{{register_at}}<outline color=#2a90dd width=3>你推开了农场的门</outline>",
+    "sub_text": "<outline color=#2a90dd width=3>从那天起，这块地就归你了</outline>",
+    "fallback_condition_value_id": null,
+    "fallback_condition_op": null,
+    "fallback_condition_value": null,
+    "fallback_main_text": null,
+    "fallback_sub_text": null,
+    "page_prefab": "AnnualReportPage2"
+  },
+  {
+    "page_id": 2,
+    "activity_id": 2027010101,
+    "main_text": "<outline color=#499802 width=3><size=42><color=#E5FF55>{{top_crop_name}}</color></size></outline><outline color=#2a90dd width=3>，是你今年种最勤的菜。</outline>",
+    "sub_text": "<outline color=#2a90dd width=3>光它，你就收了<outline color=#499802 width=3><color=#E5FF55>{{top_crop_harvest_times}}</color></outline>次。</outline>\n<outline color=#2a90dd width=3>但最出风头的是<outline color=#499802 width=3><color=#E5FF55>{{mutant_top_plant_name}}</color></outline>，</outline>\n<outline color=#2a90dd width=3>总变异<outline color=#499802 width=3><color=#E5FF55>{{mutant_top_plant_times}}</color></outline>次,妥妥显眼包。</outline>",
+    "fallback_condition_value_id": 8,
+    "fallback_condition_op": "eq",
+    "fallback_condition_value": "0",
+    "fallback_main_text": "<outline color=#2a90dd width=3><outline color=#499802 width=3><size=42><color=#E5FF55>{{top_crop_name}}</color></size></outline>，是你今年收得最勤的菜。</outline>",
+    "fallback_sub_text": "<outline color=#2a90dd width=3>光它，你就收了<outline color=#499802 width=3><color=#E5FF55>{{top_crop_harvest_times}}</color></outline>次。</outline>\n<outline color=#2a90dd width=3>下一垄还种什么？看你手里的种子。</outline>",
+    "page_prefab": "AnnualReportPage3"
+  },
+  {
+    "page_id": 3,
+    "activity_id": 2027010101,
+    "main_text": "{{latest_harvest_date}} {{latest_harvest_time}}<outline color=#106dbc width=3>你还在地里。</outline>",
+    "sub_text": "<outline color=#106dbc width=3>是收菜记录里，时针走得最远的一次。</outline>\n",
+    "fallback_condition_value_id": null,
+    "fallback_condition_op": null,
+    "fallback_condition_value": null,
+    "fallback_main_text": null,
+    "fallback_sub_text": null,
+    "page_prefab": "AnnualReportPage4"
+  },
+  {
+    "page_id": 4,
+    "activity_id": 2027010101,
+    "main_text": "<outline color=#2a90dd width=3>有<outline color=#499802 width=3><size=48><color=#E5FF55>{{distinct_thieves}}</color></size></outline>位“菜贼”，曾悄悄路过。</outline>",
+    "sub_text": "<outline color=#2a90dd width=3>顺走了<outline color=#499802 width=3><color=#E5FF55>{{stolen_value}}</color></outline>金币，</outline>\n<outline color=#2a90dd width=3>但这点损失只占你总资产的<outline color=#499802 width=3><color=#E5FF55>{{stolen_value_share_of_wealth}}</color></outline>%。</outline>",
+    "fallback_condition_value_id": 13,
+    "fallback_condition_op": "eq",
+    "fallback_condition_value": "0",
+    "fallback_main_text": "<outline color=#2a90dd width=3>今年不翻来访簿</outline>\n<outline color=#2a90dd width=3>往篱笆里看，是你自己的地。</outline>",
+    "fallback_sub_text": "<outline color=#2a90dd width=3>种什么都听你的。</outline>",
+    "page_prefab": "AnnualReportPage5"
+  },
+  {
+    "page_id": 5,
+    "activity_id": 2027010101,
+    "main_text": "<outline color=#2a90dd width=3>{{top_friend_name}} 是{{top_friend_avatar_url}}与你“相爱相杀” 的搭子。</outline>",
+    "sub_text": "<outline color=#2a90dd width=3>你们互摘了<outline color=#499802 width=3><size=42><color=#E5FF55>{{mutual_steal_count}}</color></size></outline>次，互打理<outline color=#499802 width=3><size=42><color=#E5FF55>{{mutual_help_count}}</color></size></outline>次。</outline>",
+    "fallback_condition_value_id": 30,
+    "fallback_condition_op": "empty",
+    "fallback_condition_value": null,
+    "fallback_main_text": "<outline color=#2a90dd width=3>今年，有人来你的地里帮过一次忙。</outline>",
+    "fallback_sub_text": "<outline color=#2a90dd width=3>翻到这一页，也给那位邻居留句谢谢。</outline>",
+    "page_prefab": "AnnualReportPage6"
+  },
+  {
+    "page_id": 6,
+    "activity_id": 2027010101,
+    "main_text": "<outline color=#2a90dd width=3>小狗替你拦了<outline color=#499802 width=3><size=42><color=#E5FF55>{{protect_success_times}}</color></size></outline>次，</outline>\n<outline color=#2a90dd width=3>累计挽回损失<outline color=#499802 width=3><size=42><color=#E5FF55>{{protect_success_value}}</color></size></outline>。</outline>",
+    "sub_text": "<outline color=#2a90dd width=3>这张农场照，给小狗也留个位置。</outline>",
+    "fallback_condition_value_id": 15,
+    "fallback_condition_op": "eq",
+    "fallback_condition_value": "0",
+    "fallback_main_text": "<outline color=#2a90dd width=3>来，小狗也入镜。</outline>",
+    "fallback_sub_text": "<outline color=#2a90dd width=3>小小的饭碗，也有你惦记。</outline>",
+    "page_prefab": "AnnualReportPage7"
+  },
+  {
+    "page_id": 7,
+    "activity_id": 2027010101,
+    "main_text": "<outline color=#915725 width=3>这一年你共集齐<outline color=#499802 width=3><size=42><color=#E5FF55>{{season_item_total}}</color></size></outline>件活动专属物品</outline>",
+    "sub_text": "<outline color=#915725 width=3>把每个活动都收进相框</outline>\n<outline color=#915725 width=3>看见这一件，就想起那一季。</outline>",
+    "fallback_condition_value_id": null,
+    "fallback_condition_op": null,
+    "fallback_condition_value": null,
+    "fallback_main_text": null,
+    "fallback_sub_text": null,
+    "page_prefab": "AnnualReportPage8"
+  },
+  {
+    "page_id": 8,
+    "activity_id": 2027010101,
+    "main_text": "忙碌<size=48><color=#67c125>{{total_login_days}}</color></size>天，\n你把农场经营到了<size=44><color=#67c125>{{level}}</color></size>级",
+    "sub_text": "翻开年末账本\n累计财富\n<size=50>{{gold_production}}</size>金币\n摘取农友\n<size=50>{{steal_value}}</size>金币\n帮农友打理\n<size=50>{{help_times}}</size>次\n给农友使坏\n<size=50>{{mischief_times}}</size>次",
+    "fallback_condition_value_id": null,
+    "fallback_condition_op": null,
+    "fallback_condition_value": null,
+    "fallback_main_text": null,
+    "fallback_sub_text": null,
+    "page_prefab": "AnnualReportPage9"
+  },
+  {
+    "page_id": 9,
+    "activity_id": 2027010101,
+    "main_text": "<outline color=#2a90dd width=3>今年，你共摘取<outline color=#499802 width=3><size=40><color=#e5ff55>{{steal_value}}</color></size></outline>金币。</outline>",
+    "sub_text": "<outline color=#2a90dd width=3>超越了全服<outline color=#499802 width=3><color=#e5ff55>{{steal_value_percent}}</color></outline>%的农夫。</outline>\n{{steal_value}}",
+    "fallback_condition_value_id": null,
+    "fallback_condition_op": null,
+    "fallback_condition_value": null,
+    "fallback_main_text": null,
+    "fallback_sub_text": null,
+    "page_prefab": "AnnualReportPage10"
+  },
+  {
+    "page_id": 10,
+    "activity_id": 2027010101,
+    "main_text": null,
+    "sub_text": "这一年辛苦啦，明年地里见。",
+    "fallback_condition_value_id": null,
+    "fallback_condition_op": null,
+    "fallback_condition_value": null,
+    "fallback_main_text": null,
+    "fallback_sub_text": null,
+    "page_prefab": "AnnualReportSummaryPage"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "key": "HELP_HARVEST_TIPS_ID",
+    "desc": "帮收提示ID"
+  },
+  {
+    "key": "HELP_PLANT_TIPS_ID",
+    "desc": "帮种提示ID"
+  },
+  {
+    "key": "HELP_REMOVE_TIPS_ID",
+    "desc": "帮铲除提示ID"
+  },
+  {
+    "key": "HELPED_PALNT_WEEKLIMIT_RARITY4",
+    "desc": "品质4-被帮种次数周限制"
+  },
+  {
+    "key": "HELPED_PALNT_WEEKLIMIT_RARITY2WITH3",
+    "desc": "品质2/3-被帮种次数周限制"
+  },
+  {
+    "key": "HELPED_PALNT_WEEKLIMIT_RARITY1",
+    "desc": "品质1-被帮种次数周限制"
+  }
+]
