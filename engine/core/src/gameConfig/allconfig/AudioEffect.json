@@ -1,0 +1,6044 @@
+[
+  {
+    "id": 31101001,
+    "loop": 1,
+    "act": 1,
+    "audio_container": "audio/music/main_theme_slack",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 31102001,
+    "loop": 1,
+    "act": 1,
+    "audio_container": "audio/music/music_old",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 31104001,
+    "loop": 1,
+    "act": 1,
+    "audio_container": "audio/music/music_winter_theme",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 220001,
+    "loop": 1,
+    "act": 1,
+    "audio_container": "audio/music/music_S3_pet_cutscene",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 220002,
+    "loop": 1,
+    "act": 1,
+    "audio_container": "audio/music/music_read_diary",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 31105001,
+    "loop": 1,
+    "act": 1,
+    "audio_container": "audio/music/music_annual_summary",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 1001,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_click",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 2
+  },
+  {
+    "id": 1002,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_levelstar_get",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 1003,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_expup",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 1004,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_levelup",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 1005,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_shopbuy",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 1006,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_shopsale",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 1007,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_speedup",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 1008,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ue_idcard",
+    "load_bundle": "mainscene",
+    "load_priority": 1,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 1009,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ue_idcard",
+    "load_bundle": "mainscene",
+    "load_priority": 1,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 1010,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ue_idcard",
+    "load_bundle": "mainscene",
+    "load_priority": 1,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 1011,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ue_idcard",
+    "load_bundle": "mainscene",
+    "load_priority": 1,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 1012,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ue_idcard",
+    "load_bundle": "mainscene",
+    "load_priority": 1,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 1013,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ue_idcard",
+    "load_bundle": "mainscene",
+    "load_priority": 1,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 1014,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_intobasket",
+    "load_bundle": "mainscene",
+    "load_priority": 1,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "random_pitch": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 1015,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_cropfly",
+    "load_bundle": "mainscene",
+    "load_priority": 1,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "random_pitch": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 1016,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_intowarehouse",
+    "load_bundle": "mainscene",
+    "load_priority": 1,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "random_pitch": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 1017,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_windowwarehouse_open",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 1018,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_windowwarehouse_close",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 1019,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_windowwarehouse_open",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 1020,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_windowwarehouse_close",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 1021,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_windowwarehouse_open",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 1022,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_windowwarehouse_close",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 1023,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_windowwarehouse_open",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 1024,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_windowwarehouse_close",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 1025,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_windowwarehouse_open",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 1026,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_windowwarehouse_close",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 1027,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_windowwarehouse_open",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 1028,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_windowwarehouse_close",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 1029,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_windowwarehouse_open",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 1030,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_windowwarehouse_close",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 1031,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_transition",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 1032,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_itemget",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 1033,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_dogget",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 1034,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_pet_number",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 5
+  },
+  {
+    "id": 1035,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_windowwarehouse_open",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 5
+  },
+  {
+    "id": 1036,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_windowwarehouse_close",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 5
+  },
+  {
+    "id": 1037,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_windowwarehouse_open",
+    "load_bundle": "mainscene",
+    "load_priority": 1,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 5
+  },
+  {
+    "id": 1038,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_windowwarehouse_close",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 5
+  },
+  {
+    "id": 1039,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_window_more_open",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 5
+  },
+  {
+    "id": 1040,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_window_more_close",
+    "load_bundle": "audio",
+    "load_priority": 2,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 5
+  },
+  {
+    "id": 1041,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_windowwarehouse_open",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 5
+  },
+  {
+    "id": 1042,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_windowwarehouse_close",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 5
+  },
+  {
+    "id": 1043,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_windowwarehouse_open",
+    "load_bundle": "mainscene",
+    "load_priority": 3,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 5
+  },
+  {
+    "id": 1044,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_windowwarehouse_close",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 5
+  },
+  {
+    "id": 1045,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_paper_open",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 5
+  },
+  {
+    "id": 1046,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_paper_close",
+    "load_bundle": "audio",
+    "load_priority": 4,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 5
+  },
+  {
+    "id": 1047,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_windowwarehouse_open",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 5
+  },
+  {
+    "id": 1048,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_windowwarehouse_close",
+    "load_bundle": "mainscene",
+    "load_priority": 5,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 5
+  },
+  {
+    "id": 1049,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ue_box_open",
+    "load_bundle": "audio",
+    "load_priority": 5,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 5
+  },
+  {
+    "id": 1050,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ue_box_lock",
+    "load_bundle": "audio",
+    "load_priority": 5,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 5
+  },
+  {
+    "id": 1051,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ue_box_empty",
+    "load_bundle": "audio",
+    "load_priority": 5,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 5
+  },
+  {
+    "id": 1052,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_intimacy_get",
+    "load_bundle": "audio",
+    "load_priority": 10,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 5
+  },
+  {
+    "id": 1053,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_windowwarehouse_open",
+    "load_bundle": "mainscene",
+    "load_priority": 10,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 5
+  },
+  {
+    "id": 1054,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_windowwarehouse_close",
+    "load_bundle": "mainscene",
+    "load_priority": 10,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 5
+  },
+  {
+    "id": 1055,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_intimacy_bulletchat",
+    "load_bundle": "audio",
+    "load_priority": 10,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 5
+  },
+  {
+    "id": 1056,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_levelup",
+    "load_bundle": "audio",
+    "load_priority": 10,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 5
+  },
+  {
+    "id": 1057,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_intimacy_treeget",
+    "load_bundle": "audio",
+    "load_priority": 10,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 5
+  },
+  {
+    "id": 1066,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_luckybox_click",
+    "load_bundle": "audio",
+    "load_priority": 10,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 5
+  },
+  {
+    "id": 1067,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_luckybox_show",
+    "load_bundle": "audio",
+    "load_priority": 10,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 5
+  },
+  {
+    "id": 1068,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_luckybox_switch",
+    "load_bundle": "audio",
+    "load_priority": 10,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 5
+  },
+  {
+    "id": 1069,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_luckybox_cartoon_lottery",
+    "load_bundle": "audio",
+    "load_priority": 10,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 5
+  },
+  {
+    "id": 1070,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_luckybox_itemshow_frame",
+    "load_bundle": "audio",
+    "load_priority": 10,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 5
+  },
+  {
+    "id": 1071,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_luckybox_itemshow_blue",
+    "load_bundle": "audio",
+    "load_priority": 10,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 5
+  },
+  {
+    "id": 1072,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_luckybox_itemshow_purple",
+    "load_bundle": "audio",
+    "load_priority": 10,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 5
+  },
+  {
+    "id": 1073,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_luckybox_cartoon_closeup_purple",
+    "load_bundle": "audio",
+    "load_priority": 10,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 5
+  },
+  {
+    "id": 1088,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_activestar_get",
+    "load_bundle": "audio",
+    "load_priority": 10,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 5
+  },
+  {
+    "id": 1089,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_activestar_create",
+    "load_bundle": "audio",
+    "load_priority": 10,
+    "play_priority": 0,
+    "weight": 1001,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 5
+  },
+  {
+    "id": 1090,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_handbookcoin_create",
+    "load_bundle": "audio",
+    "load_priority": 10,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 5
+  },
+  {
+    "id": 1091,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_handbookcoin_get",
+    "load_bundle": "audio",
+    "load_priority": 10,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 5
+  },
+  {
+    "id": 1092,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_sowcheckbox_move",
+    "load_bundle": "audio",
+    "load_priority": 10,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 5
+  },
+  {
+    "id": 1093,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_windowhandbook_light",
+    "load_bundle": "audio",
+    "load_priority": 10,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 5
+  },
+  {
+    "id": 1094,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_windowhandbook_levelup",
+    "load_bundle": "audio",
+    "load_priority": 10,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 5
+  },
+  {
+    "id": 1095,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_redbag_show",
+    "load_bundle": "audio",
+    "load_priority": 10,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 5
+  },
+  {
+    "id": 1096,
+    "loop": 1,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_redbag_idle",
+    "load_bundle": "audio",
+    "load_priority": 10,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 5
+  },
+  {
+    "id": 1097,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_redbag_open",
+    "load_bundle": "audio",
+    "load_priority": 10,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 5
+  },
+  {
+    "id": 1098,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_windowrebate_open",
+    "load_bundle": "audio",
+    "load_priority": 10,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 5
+  },
+  {
+    "id": 1099,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_windowrebate_close",
+    "load_bundle": "audio",
+    "load_priority": 10,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 5
+  },
+  {
+    "id": 1100,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_windowmail_open",
+    "load_bundle": "mainscene",
+    "load_priority": 10,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 5
+  },
+  {
+    "id": 1101,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_windowmail_close",
+    "load_bundle": "mainscene",
+    "load_priority": 10,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 5
+  },
+  {
+    "id": 1102,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_windowmail_open",
+    "load_bundle": "mainscene",
+    "load_priority": 10,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 5
+  },
+  {
+    "id": 1103,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_windowmail_close",
+    "load_bundle": "mainscene",
+    "load_priority": 10,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 5
+  },
+  {
+    "id": 2001,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_earthlvup_red",
+    "load_bundle": "audio",
+    "load_priority": 3,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 0.9,
+      "max": 1.1
+    },
+    "random_pitch": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 2002,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_earthlvup_red",
+    "load_bundle": "audio",
+    "load_priority": 2,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 2003,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_earthlvup_red",
+    "load_bundle": "audio",
+    "load_priority": 2,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 2004,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_earthlvup_red",
+    "load_bundle": "audio",
+    "load_priority": 2,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 2005,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_earth_merge_2x2",
+    "load_bundle": "audio",
+    "load_priority": 1,
+    "play_priority": 2,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 2006,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_earth_split_2x2",
+    "load_bundle": "audio",
+    "load_priority": 1,
+    "play_priority": 2,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 2007,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_earthlvup_red",
+    "load_bundle": "audio",
+    "load_priority": 2,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 3001,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_act_sow",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "random_pitch": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 3002,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_act_water",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "random_pitch": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 3003,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_act_spray",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "random_pitch": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 3004,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_act_weed",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "random_pitch": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 3005,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_act_spray",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "random_pitch": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 3006,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_act_worm",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "random_pitch": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 3007,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_act_get",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "random_pitch": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 3008,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_act_steal",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "random_pitch": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 3009,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_act_rootout_old",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "random_pitch": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 3010,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_act_rootout_new",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "random_pitch": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 3011,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_act_fertilize",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "random_pitch": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "limit_quantity": 5
+  },
+  {
+    "id": 3012,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_tools_seedbag_select",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "random_pitch": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "limit_quantity": 2
+  },
+  {
+    "id": 3013,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_tools_fertilizer_select",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "random_pitch": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "limit_quantity": 2
+  },
+  {
+    "id": 3014,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_tools_kettle_select",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "random_pitch": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "limit_quantity": 2
+  },
+  {
+    "id": 3015,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_tools_herbicide_select",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "random_pitch": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "limit_quantity": 2
+  },
+  {
+    "id": 3016,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_tools_herbicide_select",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "random_pitch": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "limit_quantity": 2
+  },
+  {
+    "id": 3017,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_tools_setgrass_select",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "random_pitch": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "limit_quantity": 2
+  },
+  {
+    "id": 3018,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_tools_babyworm_select",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "random_pitch": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "limit_quantity": 2
+  },
+  {
+    "id": 3019,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_tools_glove_select",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "random_pitch": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "limit_quantity": 2
+  },
+  {
+    "id": 3020,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_tools_shovel_select",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "random_pitch": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "limit_quantity": 2
+  },
+  {
+    "id": 3021,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_tools_seedbag_cancel",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "random_pitch": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "limit_quantity": 2
+  },
+  {
+    "id": 3022,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_tools_fertilizer_cancel",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "random_pitch": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "limit_quantity": 2
+  },
+  {
+    "id": 3023,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_tools_kettle_cancel",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "random_pitch": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "limit_quantity": 2
+  },
+  {
+    "id": 3024,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_tools_herbicide_cancel",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "random_pitch": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "limit_quantity": 2
+  },
+  {
+    "id": 3025,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_tools_herbicide_cancel",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "random_pitch": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "limit_quantity": 2
+  },
+  {
+    "id": 3026,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_tools_setgrass_cancel",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "random_pitch": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "limit_quantity": 2
+  },
+  {
+    "id": 3027,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_tools_babyworm_cancel",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "random_pitch": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "limit_quantity": 2
+  },
+  {
+    "id": 3028,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_tools_glove_cancel",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "random_pitch": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "limit_quantity": 2
+  },
+  {
+    "id": 3029,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_tools_shovel_cancel",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "random_pitch": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "limit_quantity": 2
+  },
+  {
+    "id": 3030,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_animation_2x2_boom",
+    "load_bundle": "audio",
+    "load_priority": 1,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "random_pitch": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 3031,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_tool_catalyst",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "random_pitch": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "limit_quantity": 2
+  },
+  {
+    "id": 3032,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_tool_reshaping_agent",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "random_pitch": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "limit_quantity": 2
+  },
+  {
+    "id": 4001,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_crops_level1",
+    "load_bundle": "audio",
+    "load_priority": 50,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 0.9,
+      "max": 1.1
+    },
+    "random_pitch": {
+      "min": 0.8,
+      "max": 1.2
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 4002,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_crops_level2",
+    "load_bundle": "audio",
+    "load_priority": 50,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 4003,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_crops_level3",
+    "load_bundle": "audio",
+    "load_priority": 50,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 4004,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_crops_level4",
+    "load_bundle": "audio",
+    "load_priority": 50,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 4005,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_crops_level5",
+    "load_bundle": "audio",
+    "load_priority": 50,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 6001,
+    "loop": 1,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_noise_sunny",
+    "load_bundle": "mainscene",
+    "load_priority": 1,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 0.5,
+      "max": 0.5
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 6002,
+    "loop": 1,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_noise_rain",
+    "load_bundle": "audio",
+    "load_priority": 1,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 0.5,
+      "max": 0.5
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 6003,
+    "loop": 1,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_noise_snow",
+    "load_bundle": "audio",
+    "load_priority": 1,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 0.5,
+      "max": 0.5
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 6004,
+    "loop": 1,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_noise_ice",
+    "load_bundle": "audio",
+    "load_priority": 1,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 0.5,
+      "max": 0.5
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 6005,
+    "loop": 1,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_noise_sand",
+    "load_bundle": "audio",
+    "load_priority": 1,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 0.5,
+      "max": 0.5
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 51101001,
+    "loop": 1,
+    "act": 1,
+    "audio_container": "audio/sfx/amb_snow_valley_folwing_light_night",
+    "load_bundle": "audio",
+    "load_priority": 1,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 0.5,
+      "max": 0.5
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 7001,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_pet_ordinarydog_click",
+    "load_bundle": "audio",
+    "load_priority": 10,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 7002,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_pet_dog_farmdog_happy_002",
+    "load_bundle": "audio",
+    "load_priority": 10,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 7003,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_pet_dog_farmdog_happy_001",
+    "load_bundle": "audio",
+    "load_priority": 10,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 7004,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_pet_dog_farmdog_bark_001",
+    "load_bundle": "audio",
+    "load_priority": 10,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 7005,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_pet_ordinarydog_click",
+    "load_bundle": "audio",
+    "load_priority": 10,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 7006,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_pet_dog_sheepdog_happy_001",
+    "load_bundle": "audio",
+    "load_priority": 10,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 7007,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_pet_dog_sheepdog_happytail_003",
+    "load_bundle": "audio",
+    "load_priority": 10,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 7008,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_pet_dog_sheepdog_happydown_001",
+    "load_bundle": "audio",
+    "load_priority": 10,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 7009,
+    "loop": 1,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_pet_dog_sheepdog_bark_001",
+    "load_bundle": "audio",
+    "load_priority": 10,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 5
+  },
+  {
+    "id": 7010,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_pet_ordinarydog_click",
+    "load_bundle": "audio",
+    "load_priority": 10,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 7011,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_pet_dog_dalmatian_happydown_001",
+    "load_bundle": "audio",
+    "load_priority": 10,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 7012,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_pet_dog_dalmatian_happy_001",
+    "load_bundle": "audio",
+    "load_priority": 10,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 7013,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_pet_dog_dalmatian_feet_001",
+    "load_bundle": "audio",
+    "load_priority": 10,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 7014,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_pet_dog_dalmatian_why_004",
+    "load_bundle": "audio",
+    "load_priority": 10,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 7015,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_pet_dog_dalmatian_bark_001",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 5
+  },
+  {
+    "id": 7016,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_pet_ordinarydog_click",
+    "load_bundle": "audio",
+    "load_priority": 10,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 7017,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_pet_dog_corgi_feet_001",
+    "load_bundle": "audio",
+    "load_priority": 10,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 7018,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_pet_dog_corgi_tail_002",
+    "load_bundle": "audio",
+    "load_priority": 10,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 7019,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_pet_dog_corgi_turnback_001",
+    "load_bundle": "audio",
+    "load_priority": 10,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 7020,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_pet_dog_corgi_stretch_001",
+    "load_bundle": "audio",
+    "load_priority": 10,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 7021,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_pet_dog_corgi_bark_001",
+    "load_bundle": "audio",
+    "load_priority": 10,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 9001,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_window_weather_sunny",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 9002,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_window_weather_rain",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 9003,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_window_weather_snow",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 9004,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_window_weather_ice",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 9005,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_window_weather_sand",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 100001,
+    "loop": 1,
+    "act": 1,
+    "audio_container": "audio/music/music_mainscene_sunny",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 100002,
+    "loop": 1,
+    "act": 1,
+    "audio_container": "audio/music/music_mainscene_rain",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 100003,
+    "loop": 1,
+    "act": 1,
+    "audio_container": "audio/music/music_mainscene_snow",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 100004,
+    "loop": 1,
+    "act": 1,
+    "audio_container": "audio/music/music_mainscene_ice",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 100005,
+    "loop": 1,
+    "act": 1,
+    "audio_container": "audio/music/music_mainscene_sand",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 1000001,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_mouse_click_universal_lv1",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 1000002,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_mouse_click_universal_lv2",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 1000003,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_mouse_click_universal_lv3",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 1001101,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ue_idcard",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 1004001,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_optionbox_farmloop_crops2x2_sow",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 10,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 1002501,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_itemget",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 1002502,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_itemget",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 1002503,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_itemget",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 1002601,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_windows_skill_pet_huzhuquan_tongqilianzhi",
+    "load_bundle": "audio",
+    "load_priority": 10,
+    "play_priority": 5,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 1002602,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_windows_skill_pet_huzhuquan_zhongxinhuzhu",
+    "load_bundle": "audio",
+    "load_priority": 10,
+    "play_priority": 5,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 1003100,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_number_jump_brew_multiply_low_001",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 1003101,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_number_jump_brew_multiply_high_001",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 0,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 1002701,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_windows_skill_headbook_routine",
+    "load_bundle": "audio",
+    "load_priority": 10,
+    "play_priority": 5,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 1005021,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_energyslider_passcheck_up",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 10,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 1005024,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_energyslider_passcheck_stageunlock",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 10,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 1005025,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_energyslider_passcheck_rewardget",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 10,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 1005026,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_energyslider_passcheck_orderrefresh",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 10,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 1005033,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_energyslider_picturebook_stageup",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 10,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 1005036,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_cropfly",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 10,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 1005037,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_intowarehouse",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 10,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 10060101,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_animation_season_looteryshop_lootery",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 10,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 2099001,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_noise_jieqi_mangzhong",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 2099002,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_noise_jieqi_duanwu",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 2099003,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_noise_jieqi_xiazhi",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 2099004,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_noise_jieqi_xiaoshu",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 2099005,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/amb_season_start_of_autumn_001",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1001,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 2099006,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/amb_season_great_heart_001",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1002,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 2099007,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/amb_season_qixi_001",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1002,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 2099008,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/amb_season_end_of_heat_001",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1002,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 2099009,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/amb_season_bailu_001",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1002,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 2099010,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/amb_season_fall_equinox_001",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1002,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 2099011,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/amb_season_mid_autumn_001",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1002,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 2099012,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/amb_season_cold_dew_001",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1002,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 2099013,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/amb_season_chongyang_001",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1002,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 2099014,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/amb_season_frost_decree_001",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1002,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 2099015,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/amb_season_start_of_winter_001",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1002,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 2099016,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/amb_season_small_snow_001",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1002,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 2099017,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/amb_season_major_snow_001",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1002,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 2099018,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/amb_season_dongzhi_001",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1002,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 2099019,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/amb_season_slight_cold_001",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1002,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 2099020,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/amb_season_laba_festival_001",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1002,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 2099021,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/amb_season_great_cold_001",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1002,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 3000219,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_tools_shovel_select",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 10,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 3000220,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_tools_shovel_cancel",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 10,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 3000401,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_farmloop_earth_merge_2x2",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 10,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 3000402,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_farmloop_earth_split_2x2",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 10,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 3000118,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_animation_farmloop_crops2x2_get_boom",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 10,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 4007012,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_pet_dog_huzhuquan_bark_001",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 4007013,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_pet_dog_huzhuquan_jump_001",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 4007014,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_pet_dog_huzhuquan_feet_002",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 4007015,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_pet_dog_huzhuquan_roll_003",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 4007017,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_pet_dog_huzhuquan_blue_eye_006",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 4007016,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_pet_dog_huzhuquan_appear_001",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 4007018,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_pet_dog_huzhuquan_down_004",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 4007102,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_pet_huzhuquan_skill_giftpack_fall",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 4007103,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_pet_huzhuquan_skill_giftpack_intowarehouse",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 5000001,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_decoration_routine_switch",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 5000002,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_decoration_routine_confirm",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 5006001,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_decoration_shine_brew_bottle_small_001",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 5006002,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_decoration_shine_brew_bottle_large_001",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 5004010104,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_decoration_gold_pumpkin_cottage_idle_loop",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 5004010204,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_decoration_gold_pumpkin_potted_idle_loop",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 5004020104,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_decoration_gold_goldpumpkin_cottage_idle_loop",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 5004020204,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_decoration_gold_goldpumpkin_potted_idle_loop",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 5004030104,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_decoration_gold_qqvip_cottage_idle_loop",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 5004030204,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_decoration_gold_qqvip_potted_idle_loop",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 5004040104,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_decoration_gold_pumpkin_cottage_idle_loop",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 5004050104,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_decoration_gold_lotusleaf_cottage_idle_loop",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 5004050204,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_decoration_gold_lotusleaf_potted_idle_loop",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 5004050205,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_decoration_gold_lotusleaf_potted_idle_loop_bridge",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 5004050704,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_decoration_gold_lotusleaf_doghouse_idle_loop",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 5004060104,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_decoration_gold_dragonboat_cottage_idle_loop",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 5004060704,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_decoration_gold_dragonboat_doghouse_idle_loop",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 5004070204,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_decoration_gold_goldlotusleaf_potted_idle_loop",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 5004070205,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_decoration_gold_goldlotusleaf_potted_idle_loop_bridge",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 40301001,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_event_soccer_prop_place_success_001",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 40701001,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_event_soccer_ball_gather_shoot_001",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 40601001,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_event_soccer_goal_cheer_001",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 42201001,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_mystery_merchant_appear_001",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 42202001,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_mystery_merchant_disappear_001",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 40401001,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_event_redpacket_open_surprise_001",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 40101001,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_event_constellation_click_fly_001",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 40102001,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_event_constellation_star_active_001",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 40103001,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_event_constellation_star_chain_burst_001",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 40104001,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_event_s2_beast_appear_001",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 50101001,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/amb_farm_night_loop_001",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 70401001,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_mischief_grab_001",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 70401002,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_mischief_release_001",
+    "load_bundle": "mainscene",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 10202001,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_expand_panel_open_001",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 10202002,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_expand_panel_close_001",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 40302001,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_bottle_weather_collect_001",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 40302002,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_bottle_crop_lightning_mutation_001",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 40302003,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_bottle_weather_thunder_rain_summon_001",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 40302004,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_mischief_frog_release_action_001",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 40302005,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_mischief_frog_standby_action_001",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 40302006,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_crop_thunder_strike_wood_001",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 40303001,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_event_qixi_click_bridge_build_fly_001",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 40303002,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_event_qixi_potion_pour_land_001",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 40105001,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_event_pet_growth_diary_appear_001",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 60201001,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_pet_dog_bichon_small_happy_001",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 60201002,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_pet_dog_bichon_small_happy_002",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 60201003,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_pet_dog_bichon_small_happy_003",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 60201004,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_pet_dog_bichon_small_bark_001",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 60201005,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_pet_dog_bichon_happy_001",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 60201006,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_pet_dog_bichon_happy_002",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 60201007,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_pet_dog_bichon_happy_003",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 60201008,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_pet_dog_bichon_bark_001",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 60201009,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_pet_dog_bichon_dinosaur_happy_001",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 60201010,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_pet_dog_bichon_dinosaur_happy_002",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 60201011,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_pet_dog_bichon_dinosaur_happy_003",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 60201012,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_pet_dog_bichon_dinosaur_bark_001",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 40501001,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_s3_pet_battle_whistle_001",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 40501002,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_s3_pet_battle_streamer_001",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 40501003,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_s3_pet_battle_win_001",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 40501004,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_s3_pet_battle_fail_001",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 60201013,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_pet_dog_bichon_qqmember_happy_001",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 60201014,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_pet_dog_bichon_qqmember_bark_001",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 60201015,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_pet_dog_bichon_qqmember_happy_002",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 60201016,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_pet_dog_bichon_qqmember_happy_003",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 40502001,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_fireworks_start",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 40502002,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_fireworks_bloom",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 40503001,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_wind_chime",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 40503002,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_wood_shake",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 40503003,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_wood_write",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 20501001,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_collcetion_active",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 20501002,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_collcetion_star_up",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 20501003,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_collcetion_star_light_up",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 40402001,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_art_treasure_chest_lottery",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 40402002,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_art_paper_bag_open",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 40403001,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_art_collection_harvest",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 40504001,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_magnification_number_roll",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 2
+  },
+  {
+    "id": 40504002,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_share_success",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 3
+  },
+  {
+    "id": 40504003,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_multiple_number_roll",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 4
+  },
+  {
+    "id": 20401001,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_social_Intimacy_increase",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 4
+  },
+  {
+    "id": 20401002,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_social_Intimacy_level_up",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 4
+  },
+  {
+    "id": 20401003,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_social_Intimacy_link",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 4
+  },
+  {
+    "id": 20401004,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_ui_social_Intimacy_unlink",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 4
+  },
+  {
+    "id": 20402001,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_close_friend_rabbit_appear_action",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 4
+  },
+  {
+    "id": 20402002,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_close_friend_pale_green_appear_action",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 4
+  },
+  {
+    "id": 41105001,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_winter_special_lottery",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 41105002,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_winter_natural_lottery",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 41105003,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_winter_lottery_activity_trainsition",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 41103001,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_act_throw_snowballs_winter",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 41103002,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_act_sweep_snow_winter",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 41103003,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_act_water_winter",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 41103004,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_act_get_winter",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 41103005,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_act_pest_control_winter",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 41103006,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_act_release_insects_winter",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 41103007,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_act_spray_winter",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  },
+  {
+    "id": 41103008,
+    "loop": 0,
+    "act": 1,
+    "audio_container": "audio/sfx/sfx_act_weed_winter",
+    "load_bundle": "audio",
+    "load_priority": 0,
+    "play_priority": 20,
+    "weight": 1000,
+    "random_volume": {
+      "min": 1,
+      "max": 1
+    },
+    "random_pitch": {
+      "min": 1,
+      "max": 1
+    },
+    "limit_quantity": 1
+  }
+]

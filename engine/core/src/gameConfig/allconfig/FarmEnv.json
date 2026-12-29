@@ -1,0 +1,332 @@
+[
+  {
+    "id": 1,
+    "res_path": "scene/bird",
+    "position": {
+      "x": -100,
+      "y": 220
+    },
+    "root_node": "Scene/FgLayer",
+    "parent_node": "bird",
+    "scale": 1,
+    "anim": null,
+    "type": 1,
+    "IsConst": true,
+    "SpriteType": null,
+    "SpriteSize": null,
+    "lod": 1,
+    "BundleName": "extraRes"
+  },
+  {
+    "id": 2,
+    "res_path": "spine/v2/env/tree/qiujishu1",
+    "position": {
+      "x": 50,
+      "y": 265
+    },
+    "root_node": "Scene/Env",
+    "parent_node": "tree",
+    "scale": 0.5,
+    "anim": "in",
+    "type": 2,
+    "IsConst": true,
+    "SpriteType": null,
+    "SpriteSize": null,
+    "lod": 1,
+    "BundleName": "extraRes"
+  },
+  {
+    "id": 3,
+    "res_path": "spine/v2/env/butterfly/hudie",
+    "position": {
+      "x": -130,
+      "y": 360
+    },
+    "root_node": "Scene/Env",
+    "parent_node": "butterfly",
+    "scale": 1,
+    "anim": "idle",
+    "type": 2,
+    "IsConst": true,
+    "SpriteType": null,
+    "SpriteSize": null,
+    "lod": 1,
+    "BundleName": "extraRes"
+  },
+  {
+    "id": 4,
+    "res_path": "scene/yun",
+    "position": {
+      "x": 0,
+      "y": 710
+    },
+    "root_node": "Scene/MidLayer",
+    "parent_node": "yun",
+    "scale": 1,
+    "anim": null,
+    "type": 1,
+    "IsConst": true,
+    "SpriteType": null,
+    "SpriteSize": null,
+    "lod": 1,
+    "BundleName": "extraRes"
+  },
+  {
+    "id": 5,
+    "res_path": "spine/v2/scene/scene_sunny_tree/scene_sunny_tree",
+    "position": {
+      "x": -29.45,
+      "y": -656.587
+    },
+    "root_node": "Scene/FgLayer",
+    "parent_node": "Trees",
+    "scale": 1,
+    "anim": "loop",
+    "type": 2,
+    "IsConst": true,
+    "SpriteType": null,
+    "SpriteSize": null,
+    "lod": 0,
+    "BundleName": "extraRes"
+  },
+  {
+    "id": 6,
+    "res_path": "scene/bg/spriteFrame",
+    "position": {
+      "x": 0,
+      "y": 1248.749
+    },
+    "root_node": "Scene/BgLayer",
+    "parent_node": "bg",
+    "scale": 1,
+    "anim": null,
+    "type": 3,
+    "IsConst": true,
+    "SpriteType": 1,
+    "SpriteSize": {
+      "x": 3320,
+      "y": 1404
+    },
+    "lod": 0,
+    "BundleName": "delayRes"
+  },
+  {
+    "id": 7,
+    "res_path": "scene/fg/spriteFrame",
+    "position": {
+      "x": 0,
+      "y": -316.229
+    },
+    "root_node": "Scene/FgLayer",
+    "parent_node": "fg",
+    "scale": 1,
+    "anim": null,
+    "type": 3,
+    "IsConst": true,
+    "SpriteType": 1,
+    "SpriteSize": {
+      "x": 3320,
+      "y": 2472
+    },
+    "lod": 0,
+    "BundleName": "delayRes"
+  },
+  {
+    "id": 101,
+    "res_path": "scene/bg/spriteFrame",
+    "position": {
+      "x": 0,
+      "y": 1248.749
+    },
+    "root_node": "Scene/BgLayer",
+    "parent_node": "bg",
+    "scale": 1,
+    "anim": null,
+    "type": 3,
+    "IsConst": false,
+    "SpriteType": 1,
+    "SpriteSize": {
+      "x": 3320,
+      "y": 1404
+    },
+    "lod": 0,
+    "BundleName": "delayRes"
+  },
+  {
+    "id": 102,
+    "res_path": "scene/fg/spriteFrame",
+    "position": {
+      "x": 0,
+      "y": -316.229
+    },
+    "root_node": "Scene/FgLayer",
+    "parent_node": "fg",
+    "scale": 1,
+    "anim": null,
+    "type": 3,
+    "IsConst": false,
+    "SpriteType": 1,
+    "SpriteSize": {
+      "x": 3320,
+      "y": 2472
+    },
+    "lod": 0,
+    "BundleName": "delayRes"
+  },
+  {
+    "id": 201,
+    "res_path": "model/weather/rain/center/spriteFrame",
+    "position": {
+      "x": 0,
+      "y": 155
+    },
+    "root_node": "Scene/BgLayer",
+    "parent_node": "bg",
+    "scale": 1,
+    "anim": null,
+    "type": 3,
+    "IsConst": false,
+    "SpriteType": 1,
+    "SpriteSize": {
+      "x": 3320,
+      "y": 3419
+    },
+    "lod": 0,
+    "BundleName": "weather"
+  },
+  {
+    "id": 202,
+    "res_path": "effect/prefab/effect_rain",
+    "position": {
+      "x": 0,
+      "y": 0
+    },
+    "root_node": "WeatherSceneMgr",
+    "parent_node": null,
+    "scale": 1,
+    "anim": null,
+    "type": 1,
+    "IsConst": false,
+    "SpriteType": null,
+    "SpriteSize": null,
+    "lod": 0,
+    "BundleName": "extraRes"
+  },
+  {
+    "id": 301,
+    "res_path": "model/weather/snow/center/spriteFrame",
+    "position": {
+      "x": 0,
+      "y": 155
+    },
+    "root_node": "Scene/BgLayer",
+    "parent_node": "bg",
+    "scale": 1,
+    "anim": null,
+    "type": 3,
+    "IsConst": false,
+    "SpriteType": 1,
+    "SpriteSize": {
+      "x": 3320,
+      "y": 3419
+    },
+    "lod": 0,
+    "BundleName": "weather"
+  },
+  {
+    "id": 302,
+    "res_path": "effect/prefab/effect_snow",
+    "position": {
+      "x": 0,
+      "y": 0
+    },
+    "root_node": "WeatherSceneMgr",
+    "parent_node": null,
+    "scale": 1,
+    "anim": null,
+    "type": 1,
+    "IsConst": false,
+    "SpriteType": null,
+    "SpriteSize": null,
+    "lod": 0,
+    "BundleName": "extraRes"
+  },
+  {
+    "id": 401,
+    "res_path": "model/weather/ice/center/spriteFrame",
+    "position": {
+      "x": 0,
+      "y": 155
+    },
+    "root_node": "Scene/BgLayer",
+    "parent_node": "bg",
+    "scale": 1,
+    "anim": null,
+    "type": 3,
+    "IsConst": false,
+    "SpriteType": 1,
+    "SpriteSize": {
+      "x": 2648,
+      "y": 2924
+    },
+    "lod": 0,
+    "BundleName": "weather"
+  },
+  {
+    "id": 402,
+    "res_path": "effect/prefab/effect_hail",
+    "position": {
+      "x": 0,
+      "y": 0
+    },
+    "root_node": "WeatherSceneMgr",
+    "parent_node": null,
+    "scale": 1,
+    "anim": null,
+    "type": 1,
+    "IsConst": false,
+    "SpriteType": null,
+    "SpriteSize": null,
+    "lod": 0,
+    "BundleName": "extraRes"
+  },
+  {
+    "id": 501,
+    "res_path": "model/weather/desert/center/spriteFrame",
+    "position": {
+      "x": 0,
+      "y": 155
+    },
+    "root_node": "Scene/BgLayer",
+    "parent_node": "bg",
+    "scale": 1,
+    "anim": null,
+    "type": 3,
+    "IsConst": false,
+    "SpriteType": 1,
+    "SpriteSize": {
+      "x": 2648,
+      "y": 2924
+    },
+    "lod": 0,
+    "BundleName": "weather"
+  },
+  {
+    "id": 502,
+    "res_path": "effect/prefab/effect_sandstorm",
+    "position": {
+      "x": 0,
+      "y": 0
+    },
+    "root_node": "WeatherSceneMgr",
+    "parent_node": null,
+    "scale": 1,
+    "anim": null,
+    "type": 1,
+    "IsConst": false,
+    "SpriteType": null,
+    "SpriteSize": null,
+    "lod": 0,
+    "BundleName": "extraRes"
+  }
+]

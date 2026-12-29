@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "name": "自动",
+    "icon": "fx_day_to_night_00",
+    "skin_icon": null,
+    "preview": 1,
+    "start_time": "0.75",
+    "end_time": "0.25",
+    "client_json": null
+  },
+  {
+    "id": 2,
+    "name": "白天",
+    "icon": "fx_change1_00",
+    "skin_icon": "ui_anim_night_to_day"
+  },
+  {
+    "id": 3,
+    "name": "黑夜",
+    "icon": "fx_change1_12",
+    "skin_icon": "ui_anim_day_to_night"
+  }
+]

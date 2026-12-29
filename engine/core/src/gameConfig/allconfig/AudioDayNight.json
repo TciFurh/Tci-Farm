@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "env_audio_id": 1,
+    "skin_set": 0,
+    "ambient_id": 6001,
+    "activity_redb": 100,
+    "bg_db": 70
+  },
+  {
+    "id": 2,
+    "env_audio_id": 2,
+    "skin_set": 0,
+    "ambient_id": 50101001,
+    "activity_redb": 40,
+    "bg_db": 40
+  },
+  {
+    "id": 3,
+    "env_audio_id": 2,
+    "skin_set": 4,
+    "ambient_id": 51101001,
+    "activity_redb": 40,
+    "bg_db": 40
+  }
+]

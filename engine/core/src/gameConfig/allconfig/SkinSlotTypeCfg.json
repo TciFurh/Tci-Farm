@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "position": {
+      "x": 127,
+      "y": 218
+    },
+    "layer": 7,
+    "name": "屋顶",
+    "skin_change_tween": true
+  },
+  {
+    "id": 2,
+    "position": {
+      "x": 5,
+      "y": 71
+    },
+    "layer": 3,
+    "name": "门",
+    "skin_change_tween": true
+  },
+  {
+    "id": 3,
+    "position": {
+      "x": 222,
+      "y": 50
+    },
+    "layer": 4,
+    "name": "窗",
+    "skin_change_tween": true
+  },
+  {
+    "id": 4,
+    "position": {
+      "x": 122,
+      "y": 133
+    },
+    "layer": 2,
+    "name": "墙面",
+    "skin_change_tween": true
+  },
+  {
+    "id": 5,
+    "position": {
+      "x": 242,
+      "y": -22
+    },
+    "layer": 1,
+    "name": "地板",
+    "skin_change_tween": false
+  },
+  {
+    "id": 6,
+    "position": {
+      "x": 395,
+      "y": 23
+    },
+    "layer": 5,
+    "name": "桌椅",
+    "skin_change_tween": false
+  },
+  {
+    "id": 7,
+    "position": {
+      "x": -10,
+      "y": 35
+    },
+    "layer": 6,
+    "name": "装饰",
+    "skin_change_tween": false
+  }
+]

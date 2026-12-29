@@ -1,0 +1,182 @@
+[
+  {
+    "good_id": 101,
+    "shelf_id": 1,
+    "item_id": 80011,
+    "item_count": 1,
+    "cost_item_id": 7002,
+    "cost_count": 3,
+    "discount_price": null,
+    "limit_count": 2
+  },
+  {
+    "good_id": 102,
+    "shelf_id": 1,
+    "item_id": 80012,
+    "item_count": 1,
+    "cost_item_id": 7002,
+    "cost_count": 12,
+    "discount_price": null,
+    "limit_count": 1
+  },
+  {
+    "good_id": 301,
+    "shelf_id": 2,
+    "item_id": 80011,
+    "item_count": 1,
+    "cost_item_id": 1008,
+    "cost_count": 750,
+    "discount_price": 375,
+    "limit_count": 4
+  },
+  {
+    "good_id": 302,
+    "shelf_id": 2,
+    "item_id": 80011,
+    "item_count": 1,
+    "cost_item_id": 1008,
+    "cost_count": 750,
+    "discount_price": 525,
+    "limit_count": 4
+  },
+  {
+    "good_id": 303,
+    "shelf_id": 2,
+    "item_id": 80011,
+    "item_count": 1,
+    "cost_item_id": 1008,
+    "cost_count": 750,
+    "discount_price": 600,
+    "limit_count": 4
+  },
+  {
+    "good_id": 304,
+    "shelf_id": 2,
+    "item_id": 80011,
+    "item_count": 1,
+    "cost_item_id": 1008,
+    "cost_count": 750,
+    "discount_price": 675,
+    "limit_count": 4
+  },
+  {
+    "good_id": 305,
+    "shelf_id": 2,
+    "item_id": 80011,
+    "item_count": 1,
+    "cost_item_id": 1008,
+    "cost_count": 750,
+    "discount_price": null,
+    "limit_count": 4
+  },
+  {
+    "good_id": 306,
+    "shelf_id": 2,
+    "item_id": 80012,
+    "item_count": 1,
+    "cost_item_id": 1008,
+    "cost_count": 2850,
+    "discount_price": 1425,
+    "limit_count": 2
+  },
+  {
+    "good_id": 307,
+    "shelf_id": 2,
+    "item_id": 80012,
+    "item_count": 1,
+    "cost_item_id": 1008,
+    "cost_count": 2850,
+    "discount_price": 1995,
+    "limit_count": 2
+  },
+  {
+    "good_id": 308,
+    "shelf_id": 2,
+    "item_id": 80012,
+    "item_count": 1,
+    "cost_item_id": 1008,
+    "cost_count": 2850,
+    "discount_price": 2280,
+    "limit_count": 2
+  },
+  {
+    "good_id": 309,
+    "shelf_id": 2,
+    "item_id": 80012,
+    "item_count": 1,
+    "cost_item_id": 1008,
+    "cost_count": 2850,
+    "discount_price": 2565,
+    "limit_count": 2
+  },
+  {
+    "good_id": 310,
+    "shelf_id": 2,
+    "item_id": 80012,
+    "item_count": 1,
+    "cost_item_id": 1008,
+    "cost_count": 2850,
+    "discount_price": null,
+    "limit_count": 2
+  },
+  {
+    "good_id": 311,
+    "shelf_id": 2,
+    "item_id": 80013,
+    "item_count": 1,
+    "cost_item_id": 1008,
+    "cost_count": 5400,
+    "discount_price": 2700,
+    "limit_count": 2
+  },
+  {
+    "good_id": 312,
+    "shelf_id": 2,
+    "item_id": 80013,
+    "item_count": 1,
+    "cost_item_id": 1008,
+    "cost_count": 5400,
+    "discount_price": 3780,
+    "limit_count": 2
+  },
+  {
+    "good_id": 313,
+    "shelf_id": 2,
+    "item_id": 80013,
+    "item_count": 1,
+    "cost_item_id": 1008,
+    "cost_count": 5400,
+    "discount_price": 4320,
+    "limit_count": 2
+  },
+  {
+    "good_id": 314,
+    "shelf_id": 2,
+    "item_id": 80013,
+    "item_count": 1,
+    "cost_item_id": 1008,
+    "cost_count": 5400,
+    "discount_price": 4860,
+    "limit_count": 2
+  },
+  {
+    "good_id": 315,
+    "shelf_id": 2,
+    "item_id": 80013,
+    "item_count": 1,
+    "cost_item_id": 1008,
+    "cost_count": 5400,
+    "discount_price": null,
+    "limit_count": 2
+  },
+  {
+    "good_id": 401,
+    "shelf_id": 3,
+    "item_id": 1007,
+    "item_count": 40000,
+    "cost_item_id": 1008,
+    "cost_count": 80,
+    "discount_price": null,
+    "limit_count": 5
+  }
+]

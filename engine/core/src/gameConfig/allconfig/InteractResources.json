@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "skin_set": 0,
+    "seed_high": 1,
+    "seed_low": 1,
+    "harvest_high": 2,
+    "harvest_low": 2,
+    "fertilize_high": 3,
+    "fertilize_low": 4,
+    "shovel_high": 5,
+    "shovel_low": 6,
+    "bug_high": 7,
+    "bug_low": 7,
+    "grass_high": 8,
+    "grass_low": 8,
+    "water_high": 9,
+    "water_low": 10
+  }
+]

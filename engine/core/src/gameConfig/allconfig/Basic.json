@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "type": "使坏",
+    "sub_type": "放虫",
+    "operation_self": 10016,
+    "operation_other": 10015
+  },
+  {
+    "id": 2,
+    "type": "使坏",
+    "sub_type": "放足球",
+    "operation_self": 10018,
+    "operation_other": 10017
+  },
+  {
+    "id": 3,
+    "type": "吸引",
+    "sub_type": "放鹊食",
+    "operation_self": 10020,
+    "operation_other": 10020
+  }
+]

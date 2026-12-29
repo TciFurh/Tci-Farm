@@ -1,0 +1,74 @@
+[
+  {
+    "id": 301101,
+    "basic_id": 1,
+    "asset_path_low": "effect/prefab/planting/effect_golden_worm_low",
+    "aniName_low": [
+      "anim_golden_worm_in",
+      "anim_golden_worm_loop",
+      "anim_golden_worm_out"
+    ],
+    "add_audioId": 3006,
+    "erase_audioId": 3005,
+    "touch_addNode_audioId": 3018,
+    "touch_eraseNode_audioId": 3016,
+    "endDrag_addNode_audioId": 3027,
+    "endDrag_eraseNode_audioId": 3025,
+    "offset": {
+      "x": 15,
+      "y": 20
+    },
+    "offset_mutil": {
+      "x": 175,
+      "y": 45
+    }
+  },
+  {
+    "id": 301102,
+    "basic_id": 2,
+    "asset_path_low": "effect/prefab/planting/effect_golden_worm_low",
+    "aniName_low": [
+      "anim_golden_worm_in",
+      "anim_golden_worm_loop",
+      "anim_golden_worm_out"
+    ],
+    "add_audioId": 3006,
+    "erase_audioId": 3005,
+    "touch_addNode_audioId": 3018,
+    "touch_eraseNode_audioId": 3016,
+    "endDrag_addNode_audioId": 3027,
+    "endDrag_eraseNode_audioId": 3025,
+    "offset": {
+      "x": 0,
+      "y": 30
+    },
+    "offset_mutil": {
+      "x": 0,
+      "y": 20
+    }
+  },
+  {
+    "id": 301103,
+    "basic_id": 3,
+    "asset_path_low": "effect/prefab/planting/effect_golden_worm_low",
+    "aniName_low": [
+      "anim_golden_worm_in",
+      "anim_golden_worm_loop",
+      "anim_golden_worm_out"
+    ],
+    "add_audioId": 3006,
+    "erase_audioId": 3005,
+    "touch_addNode_audioId": 3018,
+    "touch_eraseNode_audioId": 3016,
+    "endDrag_addNode_audioId": 3027,
+    "endDrag_eraseNode_audioId": 3025,
+    "offset": {
+      "x": 0,
+      "y": 30
+    },
+    "offset_mutil": {
+      "x": 0,
+      "y": 20
+    }
+  }
+]

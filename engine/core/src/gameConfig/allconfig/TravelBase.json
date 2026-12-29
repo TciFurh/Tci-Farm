@@ -1,0 +1,8 @@
+[
+  {
+    "explore_reduce_cap": 2000,
+    "invite_minutes": 60,
+    "rule": "{\n  \"uid\": \"ActivityRule\",\n  \"tips\": {\n    \"title\": \"玩法详情\",\n    \"txt\": [\n      {\n        \"img\": \"gui/texture/petTravel/rule/img_petTravel_rule/spriteFrame\",\n        \"height\": 1387\n      }\n    ]\n  }\n}",
+    "sort_priority": "37;5;38;39;2"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "skin_set": 0,
+    "is_own_farm": true,
+    "audio_id": 31101001
+  },
+  {
+    "id": 2,
+    "skin_set": 0,
+    "is_own_farm": false,
+    "audio_id": 31102001
+  },
+  {
+    "id": 3,
+    "skin_set": 4,
+    "is_own_farm": true,
+    "audio_id": 31104001
+  },
+  {
+    "id": 4,
+    "skin_set": 4,
+    "is_own_farm": false,
+    "audio_id": 31104001
+  }
+]

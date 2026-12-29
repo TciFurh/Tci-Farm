@@ -1,0 +1,34 @@
+[
+  {
+    "id": 80001,
+    "times_reduct": 3600
+  },
+  {
+    "id": 80002,
+    "times_reduct": 14400
+  },
+  {
+    "id": 80003,
+    "times_reduct": 28800
+  },
+  {
+    "id": 80004,
+    "times_reduct": 43200
+  },
+  {
+    "id": 80011,
+    "times_reduct": 3600
+  },
+  {
+    "id": 80012,
+    "times_reduct": 14400
+  },
+  {
+    "id": 80013,
+    "times_reduct": 28800
+  },
+  {
+    "id": 80014,
+    "times_reduct": 43200
+  }
+]

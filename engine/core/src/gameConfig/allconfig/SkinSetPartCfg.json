@@ -1,0 +1,263 @@
+[
+  {
+    "id": 1,
+    "set_id": 1,
+    "skin_type": 1,
+    "skin_id": 201008,
+    "order": 1,
+    "is_required": true,
+    "unavailable_text": "该装扮暂未开放获取"
+  },
+  {
+    "id": 2,
+    "set_id": 1,
+    "skin_type": 2,
+    "skin_id": 202007,
+    "order": 2,
+    "is_required": true,
+    "unavailable_text": "该装扮暂未开放获取"
+  },
+  {
+    "id": 3,
+    "set_id": 1,
+    "skin_type": 3,
+    "skin_id": 203008,
+    "order": 3,
+    "is_required": true,
+    "unavailable_text": "该装扮暂未开放获取"
+  },
+  {
+    "id": 4,
+    "set_id": 1,
+    "skin_type": 5,
+    "skin_id": 205007,
+    "order": 4,
+    "is_required": true,
+    "unavailable_text": "该装扮暂未开放获取"
+  },
+  {
+    "id": 5,
+    "set_id": 1,
+    "skin_type": 6,
+    "skin_id": 206007,
+    "order": 5,
+    "is_required": true,
+    "unavailable_text": "该装扮暂未开放获取"
+  },
+  {
+    "id": 6,
+    "set_id": 1,
+    "skin_type": 7,
+    "skin_id": 207008,
+    "order": 6,
+    "is_required": true,
+    "unavailable_text": "该装扮暂未开放获取"
+  },
+  {
+    "id": 7,
+    "set_id": 1,
+    "skin_type": 8,
+    "skin_id": 208008,
+    "order": 7,
+    "is_required": true,
+    "unavailable_text": "该装扮暂未开放获取"
+  },
+  {
+    "id": 8,
+    "set_id": 2,
+    "skin_type": 1,
+    "skin_id": 201009,
+    "order": 8,
+    "is_required": true,
+    "unavailable_text": "该装扮暂未开放获取"
+  },
+  {
+    "id": 9,
+    "set_id": 2,
+    "skin_type": 2,
+    "skin_id": 202008,
+    "order": 9,
+    "is_required": true,
+    "unavailable_text": "该装扮暂未开放获取"
+  },
+  {
+    "id": 10,
+    "set_id": 2,
+    "skin_type": 3,
+    "skin_id": 203009,
+    "order": 10,
+    "is_required": true,
+    "unavailable_text": "该装扮暂未开放获取"
+  },
+  {
+    "id": 11,
+    "set_id": 2,
+    "skin_type": 5,
+    "skin_id": 205008,
+    "order": 11,
+    "is_required": true,
+    "unavailable_text": "该装扮暂未开放获取"
+  },
+  {
+    "id": 12,
+    "set_id": 2,
+    "skin_type": 6,
+    "skin_id": 206008,
+    "order": 12,
+    "is_required": true,
+    "unavailable_text": "该装扮暂未开放获取"
+  },
+  {
+    "id": 13,
+    "set_id": 2,
+    "skin_type": 7,
+    "skin_id": 207009,
+    "order": 13,
+    "is_required": true,
+    "unavailable_text": "该装扮暂未开放获取"
+  },
+  {
+    "id": 14,
+    "set_id": 2,
+    "skin_type": 8,
+    "skin_id": 208009,
+    "order": 14,
+    "is_required": true,
+    "unavailable_text": "该装扮暂未开放获取"
+  },
+  {
+    "id": 15,
+    "set_id": 3,
+    "skin_type": 1,
+    "skin_id": 201011,
+    "order": 15,
+    "is_required": true,
+    "unavailable_text": "该装扮暂未开放获取"
+  },
+  {
+    "id": 16,
+    "set_id": 3,
+    "skin_type": 2,
+    "skin_id": 202010,
+    "order": 16,
+    "is_required": true,
+    "unavailable_text": "该装扮暂未开放获取"
+  },
+  {
+    "id": 17,
+    "set_id": 3,
+    "skin_type": 3,
+    "skin_id": 203011,
+    "order": 17,
+    "is_required": true,
+    "unavailable_text": "该装扮暂未开放获取"
+  },
+  {
+    "id": 18,
+    "set_id": 3,
+    "skin_type": 5,
+    "skin_id": 205010,
+    "order": 18,
+    "is_required": true,
+    "unavailable_text": "该装扮暂未开放获取"
+  },
+  {
+    "id": 19,
+    "set_id": 3,
+    "skin_type": 6,
+    "skin_id": 206010,
+    "order": 19,
+    "is_required": true,
+    "unavailable_text": "该装扮暂未开放获取"
+  },
+  {
+    "id": 20,
+    "set_id": 3,
+    "skin_type": 7,
+    "skin_id": 207011,
+    "order": 20,
+    "is_required": true,
+    "unavailable_text": "该装扮暂未开放获取"
+  },
+  {
+    "id": 21,
+    "set_id": 3,
+    "skin_type": 8,
+    "skin_id": 208011,
+    "order": 21,
+    "is_required": true,
+    "unavailable_text": "该装扮暂未开放获取"
+  },
+  {
+    "id": 22,
+    "set_id": 4,
+    "skin_type": 1,
+    "skin_id": 201014,
+    "order": 1,
+    "is_required": true,
+    "unavailable_text": "该装扮暂未开放获取"
+  },
+  {
+    "id": 23,
+    "set_id": 4,
+    "skin_type": 2,
+    "skin_id": 202014,
+    "order": 2,
+    "is_required": true,
+    "unavailable_text": "该装扮暂未开放获取"
+  },
+  {
+    "id": 24,
+    "set_id": 4,
+    "skin_type": 3,
+    "skin_id": 203014,
+    "order": 3,
+    "is_required": true,
+    "unavailable_text": "该装扮暂未开放获取"
+  },
+  {
+    "id": 25,
+    "set_id": 4,
+    "skin_type": 5,
+    "skin_id": 205014,
+    "order": 4,
+    "is_required": true,
+    "unavailable_text": "该装扮暂未开放获取"
+  },
+  {
+    "id": 26,
+    "set_id": 4,
+    "skin_type": 6,
+    "skin_id": 206014,
+    "order": 5,
+    "is_required": true,
+    "unavailable_text": "该装扮暂未开放获取"
+  },
+  {
+    "id": 27,
+    "set_id": 4,
+    "skin_type": 7,
+    "skin_id": 207014,
+    "order": 6,
+    "is_required": true,
+    "unavailable_text": "该装扮暂未开放获取"
+  },
+  {
+    "id": 28,
+    "set_id": 4,
+    "skin_type": 8,
+    "skin_id": 208014,
+    "order": 7,
+    "is_required": true,
+    "unavailable_text": "该装扮暂未开放获取"
+  },
+  {
+    "id": 29,
+    "set_id": 4,
+    "skin_type": 9,
+    "skin_id": 209003,
+    "order": 8,
+    "is_required": true,
+    "unavailable_text": "该装扮暂未开放获取"
+  }
+]

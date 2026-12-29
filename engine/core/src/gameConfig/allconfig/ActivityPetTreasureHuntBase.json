@@ -1,0 +1,12 @@
+[
+  {
+    "activity_id": 2026090101,
+    "feed_items": "1028:700",
+    "growth_per_feed": 700,
+    "growth_adult_threshold": 7000,
+    "daily_feed_limit": 16,
+    "daily_treasure_limit": 10,
+    "treasure_cost": "1028:700",
+    "treasure_show_count": 2
+  }
+]

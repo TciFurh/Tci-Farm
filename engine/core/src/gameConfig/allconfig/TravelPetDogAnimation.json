@@ -1,0 +1,164 @@
+[
+  {
+    "id": 1001,
+    "scene": "点击狗",
+    "channel": "dog",
+    "anim_name": "INTERACT_GOOD",
+    "loop": false,
+    "duration": 0,
+    "cd_sec": 0
+  },
+  {
+    "id": 3001,
+    "scene": "欢迎",
+    "channel": "dog",
+    "anim_name": "WELCOME",
+    "loop": false,
+    "duration": 0,
+    "cd_sec": 0
+  },
+  {
+    "id": 3002,
+    "scene": "激活",
+    "channel": "dog",
+    "anim_name": "ACTIVATION",
+    "loop": false,
+    "duration": 0,
+    "cd_sec": 0
+  },
+  {
+    "id": 4001,
+    "scene": "待机",
+    "channel": "dog",
+    "anim_name": "IDLE",
+    "loop": true,
+    "duration": -1,
+    "cd_sec": 0
+  },
+  {
+    "id": 6001,
+    "scene": "饥饿",
+    "channel": "dog",
+    "anim_name": "HUNGRY_IDLE",
+    "loop": true,
+    "duration": -1,
+    "cd_sec": 0
+  },
+  {
+    "id": 7001,
+    "scene": "出发-狗行走",
+    "channel": "dog",
+    "anim_name": "WALK",
+    "loop": true,
+    "duration": -1,
+    "cd_sec": 0
+  },
+  {
+    "id": 7002,
+    "scene": "回家-狗行走(暂用WALK)",
+    "channel": "dog",
+    "anim_name": "WALK",
+    "loop": true,
+    "duration": -1,
+    "cd_sec": 0
+  },
+  {
+    "id": 8001,
+    "scene": "旅行准备(暂用待机动画)",
+    "channel": "dog",
+    "anim_name": "IDLE",
+    "loop": true,
+    "duration": -1,
+    "cd_sec": 0
+  },
+  {
+    "id": 5001,
+    "scene": "背包-常态(空闲)",
+    "channel": "bag",
+    "anim_name": "idle_1",
+    "loop": true,
+    "duration": -1,
+    "cd_sec": 0
+  },
+  {
+    "id": 5002,
+    "scene": "背包-隐藏态(有狗出行)",
+    "channel": "bag",
+    "anim_name": "idle_2",
+    "loop": true,
+    "duration": -1,
+    "cd_sec": 0
+  },
+  {
+    "id": 5003,
+    "scene": "背包-打开(当前狗进入准备)",
+    "channel": "bag",
+    "anim_name": "open",
+    "loop": false,
+    "duration": 0,
+    "cd_sec": 0
+  },
+  {
+    "id": 5004,
+    "scene": "背包-准备循环",
+    "channel": "bag",
+    "anim_name": "loop",
+    "loop": true,
+    "duration": -1,
+    "cd_sec": 0
+  },
+  {
+    "id": 5005,
+    "scene": "背包-出发(当前狗出行)",
+    "channel": "bag",
+    "anim_name": "out",
+    "loop": false,
+    "duration": 0,
+    "cd_sec": 0
+  },
+  {
+    "id": 5006,
+    "scene": "背包-回家(当前狗待领取)",
+    "channel": "bag",
+    "anim_name": "into",
+    "loop": false,
+    "duration": 0,
+    "cd_sec": 0
+  },
+  {
+    "id": 9101,
+    "scene": "狗Animation-渐变显示",
+    "channel": "dogAnim",
+    "anim_name": "anim_dog_into",
+    "loop": false,
+    "duration": 0,
+    "cd_sec": 0
+  },
+  {
+    "id": 9102,
+    "scene": "狗Animation-渐变隐藏",
+    "channel": "dogAnim",
+    "anim_name": "anim_dog_out",
+    "loop": false,
+    "duration": 0,
+    "cd_sec": 0
+  },
+  {
+    "id": 9103,
+    "scene": "狗Animation-一直显示",
+    "channel": "dogAnim",
+    "anim_name": "anim_dog_stay",
+    "loop": true,
+    "duration": -1,
+    "cd_sec": 0
+  },
+  {
+    "id": 9104,
+    "scene": "狗Animation-一直隐藏",
+    "channel": "dogAnim",
+    "anim_name": "anim_dog_leave",
+    "loop": true,
+    "duration": -1,
+    "cd_sec": 0
+  }
+]

@@ -1,0 +1,916 @@
+[
+  {
+    "id": 1001,
+    "is_persistent": true,
+    "environment_id": 0,
+    "res_path": "scene/bird",
+    "bundle_name": "extraRes",
+    "type": 1,
+    "anim": null,
+    "is_replay": null,
+    "root_node": "Scene/FgLayer",
+    "parent_node": "bird",
+    "position": {
+      "x": -100,
+      "y": 220
+    },
+    "scale": 1,
+    "lod": 1,
+    "sprite_type": null,
+    "sprite_size": null,
+    "display_mode": [
+      2,
+      3
+    ]
+  },
+  {
+    "id": 1002,
+    "is_persistent": true,
+    "environment_id": 0,
+    "res_path": "spine/v2/env/tree/qiujishu1",
+    "bundle_name": "extraRes",
+    "type": 2,
+    "anim": [
+      "in"
+    ],
+    "is_replay": null,
+    "root_node": "Scene/Env",
+    "parent_node": "tree",
+    "position": {
+      "x": 50,
+      "y": 265
+    },
+    "scale": 0.5,
+    "lod": 1,
+    "sprite_type": null,
+    "sprite_size": null,
+    "display_mode": [
+      2,
+      3
+    ]
+  },
+  {
+    "id": 1003,
+    "is_persistent": true,
+    "environment_id": 0,
+    "res_path": "spine/v2/env/butterfly/hudie",
+    "bundle_name": "extraRes",
+    "type": 2,
+    "anim": [
+      "idle"
+    ],
+    "is_replay": null,
+    "root_node": "Scene/Env",
+    "parent_node": "butterfly",
+    "position": {
+      "x": -130,
+      "y": 360
+    },
+    "scale": 1,
+    "lod": 1,
+    "sprite_type": null,
+    "sprite_size": null,
+    "display_mode": [
+      2,
+      3
+    ]
+  },
+  {
+    "id": 1004,
+    "is_persistent": false,
+    "environment_id": 0,
+    "res_path": "scene/yun",
+    "bundle_name": "extraRes",
+    "type": 1,
+    "anim": null,
+    "is_replay": null,
+    "root_node": "Scene/MidLayer",
+    "parent_node": "yun",
+    "position": {
+      "x": 0,
+      "y": 710
+    },
+    "scale": 1,
+    "lod": 1,
+    "sprite_type": null,
+    "sprite_size": null,
+    "display_mode": [
+      1
+    ]
+  },
+  {
+    "id": 1006,
+    "is_persistent": false,
+    "environment_id": 0,
+    "res_path": "scene/bg/spriteFrame",
+    "bundle_name": "delayRes",
+    "type": 3,
+    "anim": null,
+    "is_replay": null,
+    "root_node": "Scene/BgLayer",
+    "parent_node": "bg",
+    "position": {
+      "x": 0,
+      "y": 1248.749
+    },
+    "scale": 1,
+    "lod": 0,
+    "sprite_type": 1,
+    "sprite_size": {
+      "x": 3320,
+      "y": 1800
+    },
+    "display_mode": [
+      1
+    ]
+  },
+  {
+    "id": 1007,
+    "is_persistent": false,
+    "environment_id": -1,
+    "res_path": "scene/fg/spriteFrame",
+    "bundle_name": "delayRes",
+    "type": 3,
+    "anim": null,
+    "is_replay": null,
+    "root_node": "Scene/FgLayer",
+    "parent_node": "fg",
+    "position": {
+      "x": 0,
+      "y": -316.229
+    },
+    "scale": 1,
+    "lod": 0,
+    "sprite_type": 1,
+    "sprite_size": {
+      "x": 3320,
+      "y": 2472
+    },
+    "display_mode": [
+      3
+    ]
+  },
+  {
+    "id": 1009,
+    "is_persistent": false,
+    "environment_id": 1,
+    "res_path": "scene/night_star",
+    "bundle_name": "extraRes",
+    "type": 1,
+    "anim": null,
+    "is_replay": null,
+    "root_node": "Scene/MidLayer",
+    "parent_node": "star",
+    "position": {
+      "x": 0,
+      "y": 710
+    },
+    "scale": 1,
+    "lod": 1,
+    "sprite_type": null,
+    "sprite_size": null,
+    "display_mode": [
+      1
+    ]
+  },
+  {
+    "id": 1010,
+    "is_persistent": false,
+    "environment_id": -1,
+    "res_path": "scene/bg_pingdeng_night/spriteFrame",
+    "bundle_name": "delayRes",
+    "type": 3,
+    "anim": null,
+    "is_replay": null,
+    "root_node": "Scene/BgLayer",
+    "parent_node": "bg",
+    "position": {
+      "x": 0,
+      "y": 1248.749
+    },
+    "scale": 1,
+    "lod": 0,
+    "sprite_type": 1,
+    "sprite_size": {
+      "x": 3320,
+      "y": 1800
+    },
+    "display_mode": [
+      1
+    ]
+  },
+  {
+    "id": 1011,
+    "is_persistent": false,
+    "environment_id": -1,
+    "res_path": "scene/bg_xiari_night/spriteFrame",
+    "bundle_name": "delayRes",
+    "type": 3,
+    "anim": null,
+    "is_replay": null,
+    "root_node": "Scene/BgLayer",
+    "parent_node": "bg",
+    "position": {
+      "x": 0,
+      "y": 1248.749
+    },
+    "scale": 1,
+    "lod": 0,
+    "sprite_type": 1,
+    "sprite_size": {
+      "x": 3320,
+      "y": 1800
+    },
+    "display_mode": [
+      1
+    ]
+  },
+  {
+    "id": 9003,
+    "is_persistent": false,
+    "environment_id": -1,
+    "res_path": "effect/prefab/effect_rain",
+    "bundle_name": "extraRes",
+    "type": 1,
+    "anim": null,
+    "is_replay": null,
+    "root_node": "SceneBoot",
+    "parent_node": null,
+    "position": {
+      "x": 0,
+      "y": 0
+    },
+    "scale": 1,
+    "lod": 0,
+    "sprite_type": null,
+    "sprite_size": null,
+    "display_mode": [
+      0
+    ]
+  },
+  {
+    "id": 9004,
+    "is_persistent": false,
+    "environment_id": -1,
+    "res_path": "spine/v2/scene/skin/pingdeng/pingdeng_night_liuxing",
+    "bundle_name": "extraRes",
+    "type": 2,
+    "anim": [
+      "loop"
+    ],
+    "is_replay": null,
+    "root_node": "Scene/MidLayer",
+    "parent_node": "meteor",
+    "position": {
+      "x": 0,
+      "y": 0
+    },
+    "scale": 1,
+    "lod": 0,
+    "sprite_type": null,
+    "sprite_size": null,
+    "display_mode": [
+      0
+    ]
+  },
+  {
+    "id": 9005,
+    "is_persistent": false,
+    "environment_id": -1,
+    "res_path": "spine/v2/scene/skin/xiari/xiari_night_liuxing",
+    "bundle_name": "extraRes",
+    "type": 2,
+    "anim": [
+      "loop"
+    ],
+    "is_replay": null,
+    "root_node": "Scene/MidLayer",
+    "parent_node": "meteor",
+    "position": {
+      "x": 0,
+      "y": 0
+    },
+    "scale": 1,
+    "lod": 0,
+    "sprite_type": null,
+    "sprite_size": null,
+    "display_mode": [
+      0
+    ]
+  },
+  {
+    "id": 9006,
+    "is_persistent": false,
+    "environment_id": -1,
+    "res_path": "scene/skin/xiari/xiari_night_cloud",
+    "bundle_name": "extraRes",
+    "type": 1,
+    "anim": [
+      "loop"
+    ],
+    "is_replay": null,
+    "root_node": "Scene/MidLayer",
+    "parent_node": "yun",
+    "position": {
+      "x": 0,
+      "y": 710
+    },
+    "scale": 1,
+    "lod": 1,
+    "sprite_type": null,
+    "sprite_size": null,
+    "display_mode": [
+      0
+    ]
+  },
+  {
+    "id": 9007,
+    "is_persistent": false,
+    "environment_id": -1,
+    "res_path": "spine/v2/scene/skin/xiari/xiari_night_xingxiu",
+    "bundle_name": "extraRes",
+    "type": 2,
+    "anim": [
+      "loop_01",
+      "loop_02",
+      "loop_03",
+      "loop_04"
+    ],
+    "is_replay": null,
+    "root_node": "Scene/MidLayer",
+    "parent_node": "star_xingxiu",
+    "position": {
+      "x": -10,
+      "y": 26
+    },
+    "scale": 1,
+    "lod": 0,
+    "sprite_type": null,
+    "sprite_size": null,
+    "display_mode": [
+      0
+    ]
+  },
+  {
+    "id": 9008,
+    "is_persistent": false,
+    "environment_id": -1,
+    "res_path": "scene/day_rain_fg_mask/spriteFrame",
+    "bundle_name": "delayRes",
+    "type": 3,
+    "anim": null,
+    "is_replay": null,
+    "root_node": "Scene/FgLayer",
+    "parent_node": "fg_mask",
+    "position": {
+      "x": 0,
+      "y": -316.229
+    },
+    "scale": 1,
+    "lod": 0,
+    "sprite_type": 1,
+    "sprite_size": {
+      "x": 3320,
+      "y": 2472
+    },
+    "display_mode": [
+      0
+    ]
+  },
+  {
+    "id": 9009,
+    "is_persistent": false,
+    "environment_id": -1,
+    "res_path": "scene/day_rain_full_mask/spriteFrame",
+    "bundle_name": "delayRes",
+    "type": 3,
+    "anim": null,
+    "is_replay": null,
+    "root_node": "SceneFullMask",
+    "parent_node": null,
+    "position": {
+      "x": 0,
+      "y": -316.229
+    },
+    "scale": 1,
+    "lod": 0,
+    "sprite_type": 1,
+    "sprite_size": {
+      "x": 3320,
+      "y": 2472
+    },
+    "display_mode": [
+      0
+    ]
+  },
+  {
+    "id": 9010,
+    "is_persistent": false,
+    "environment_id": -1,
+    "res_path": "scene/night_rain_fg_mask/spriteFrame",
+    "bundle_name": "delayRes",
+    "type": 3,
+    "anim": null,
+    "is_replay": null,
+    "root_node": "Scene/FgLayer",
+    "parent_node": "fg_mask",
+    "position": {
+      "x": 0,
+      "y": -316.229
+    },
+    "scale": 1,
+    "lod": 0,
+    "sprite_type": 1,
+    "sprite_size": {
+      "x": 3320,
+      "y": 2472
+    },
+    "display_mode": [
+      0
+    ]
+  },
+  {
+    "id": 9011,
+    "is_persistent": false,
+    "environment_id": -1,
+    "res_path": "effect/prefab/item/weather_bottle/effect_leiyu_yuyun",
+    "bundle_name": "extraRes",
+    "type": 5,
+    "anim": [
+      "anim_loop"
+    ],
+    "is_replay": null,
+    "root_node": "Scene/FgLayer",
+    "parent_node": null,
+    "position": {
+      "x": 81,
+      "y": -400
+    },
+    "scale": 1,
+    "lod": 0,
+    "sprite_type": null,
+    "sprite_size": null,
+    "display_mode": [
+      0
+    ]
+  },
+  {
+    "id": 9012,
+    "is_persistent": false,
+    "environment_id": -1,
+    "res_path": "scene/weather/rainy/rainy_fog",
+    "bundle_name": "extraRes",
+    "type": 5,
+    "anim": [
+      "anim_fog"
+    ],
+    "is_replay": null,
+    "root_node": "Scene/FgLayer",
+    "parent_node": "fog",
+    "position": {
+      "x": 0,
+      "y": 710
+    },
+    "scale": 1,
+    "lod": 1,
+    "sprite_type": null,
+    "sprite_size": null,
+    "display_mode": [
+      0
+    ]
+  },
+  {
+    "id": 9013,
+    "is_persistent": false,
+    "environment_id": -1,
+    "res_path": "scene/day_rain_bg/spriteFrame",
+    "bundle_name": "delayRes",
+    "type": 3,
+    "anim": null,
+    "is_replay": null,
+    "root_node": "Scene/MidLayer",
+    "parent_node": "rain_bg",
+    "position": {
+      "x": 0,
+      "y": 1002.149
+    },
+    "scale": 1,
+    "lod": 0,
+    "sprite_type": 1,
+    "sprite_size": {
+      "x": 3320,
+      "y": 1800
+    },
+    "display_mode": [
+      0
+    ]
+  },
+  {
+    "id": 9014,
+    "is_persistent": false,
+    "environment_id": -1,
+    "res_path": "scene/night_rain_bg/spriteFrame",
+    "bundle_name": "delayRes",
+    "type": 3,
+    "anim": null,
+    "is_replay": null,
+    "root_node": "Scene/MidLayer",
+    "parent_node": "rain_bg",
+    "position": {
+      "x": 0,
+      "y": 1002.149
+    },
+    "scale": 1,
+    "lod": 0,
+    "sprite_type": 1,
+    "sprite_size": {
+      "x": 3320,
+      "y": 1800
+    },
+    "display_mode": [
+      0
+    ]
+  },
+  {
+    "id": 9015,
+    "is_persistent": false,
+    "environment_id": 0,
+    "res_path": "scene/texture/fg_props/flower/spriteFrame",
+    "bundle_name": "extraRes",
+    "type": 3,
+    "anim": null,
+    "is_replay": null,
+    "root_node": "Scene/FgLayer",
+    "parent_node": "Trees",
+    "position": {
+      "x": -523.6,
+      "y": 98
+    },
+    "scale": 1,
+    "lod": 1,
+    "sprite_type": 1,
+    "sprite_size": {
+      "x": 261,
+      "y": 175
+    },
+    "display_mode": [
+      3
+    ]
+  },
+  {
+    "id": 9016,
+    "is_persistent": true,
+    "environment_id": 0,
+    "res_path": "scene/texture/fg_props/lefttreee/spriteFrame",
+    "bundle_name": "extraRes",
+    "type": 3,
+    "anim": null,
+    "is_replay": null,
+    "root_node": "Scene/FgLayer",
+    "parent_node": "Trees",
+    "position": {
+      "x": -714,
+      "y": -546
+    },
+    "scale": 1,
+    "lod": 1,
+    "sprite_type": 1,
+    "sprite_size": {
+      "x": 551,
+      "y": 820
+    },
+    "display_mode": [
+      3
+    ]
+  },
+  {
+    "id": 9017,
+    "is_persistent": true,
+    "environment_id": 0,
+    "res_path": "scene/texture/fg_props/righttree/spriteFrame",
+    "bundle_name": "extraRes",
+    "type": 3,
+    "anim": null,
+    "is_replay": null,
+    "root_node": "Scene/FgLayer",
+    "parent_node": "Trees",
+    "position": {
+      "x": 893,
+      "y": -344
+    },
+    "scale": 1,
+    "lod": 1,
+    "sprite_type": 1,
+    "sprite_size": {
+      "x": 369,
+      "y": 635
+    },
+    "display_mode": [
+      3
+    ]
+  },
+  {
+    "id": 9018,
+    "is_persistent": true,
+    "environment_id": 0,
+    "res_path": "scene/texture/fg_props/shrub/spriteFrame",
+    "bundle_name": "extraRes",
+    "type": 3,
+    "anim": null,
+    "is_replay": null,
+    "root_node": "Scene/FgLayer",
+    "parent_node": "Trees",
+    "position": {
+      "x": 927,
+      "y": -1246
+    },
+    "scale": 1,
+    "lod": 1,
+    "sprite_type": 1,
+    "sprite_size": {
+      "x": 1360,
+      "y": 608
+    },
+    "display_mode": [
+      3
+    ]
+  },
+  {
+    "id": 9101,
+    "is_persistent": false,
+    "environment_id": -1,
+    "res_path": "scene/fg_snow/spriteFrame",
+    "bundle_name": "delayRes",
+    "type": 3,
+    "anim": null,
+    "is_replay": null,
+    "root_node": "Scene/FgLayer",
+    "parent_node": "fg",
+    "position": {
+      "x": 0,
+      "y": -316.229
+    },
+    "scale": 1,
+    "lod": 0,
+    "sprite_type": 1,
+    "sprite_size": {
+      "x": 3320,
+      "y": 2472
+    },
+    "display_mode": [
+      3
+    ]
+  },
+  {
+    "id": 9103,
+    "is_persistent": false,
+    "environment_id": -1,
+    "res_path": "scene/fg_xuexiang/spriteFrame",
+    "bundle_name": "delayRes",
+    "type": 3,
+    "anim": null,
+    "is_replay": null,
+    "root_node": "Scene/FgLayer",
+    "parent_node": "fg",
+    "position": {
+      "x": 0,
+      "y": -237
+    },
+    "scale": 1,
+    "lod": 0,
+    "sprite_type": 1,
+    "sprite_size": {
+      "x": 3320,
+      "y": 2626
+    },
+    "display_mode": [
+      2
+    ]
+  },
+  {
+    "id": 9104,
+    "is_persistent": false,
+    "environment_id": -1,
+    "res_path": "scene/fg_xuexiang_night/spriteFrame",
+    "bundle_name": "delayRes",
+    "type": 3,
+    "anim": null,
+    "is_replay": null,
+    "root_node": "Scene/FgLayer",
+    "parent_node": "fg",
+    "position": {
+      "x": 0,
+      "y": -237
+    },
+    "scale": 1,
+    "lod": 0,
+    "sprite_type": 1,
+    "sprite_size": {
+      "x": 3320,
+      "y": 2626
+    },
+    "display_mode": [
+      2
+    ]
+  },
+  {
+    "id": 9105,
+    "is_persistent": false,
+    "environment_id": -1,
+    "res_path": "scene/skin/xuexiang/xuexiang_day_cloud",
+    "bundle_name": "extraRes",
+    "type": 5,
+    "anim": [
+      "anim_day_cloud"
+    ],
+    "is_replay": null,
+    "root_node": "Scene/MidLayer",
+    "parent_node": "yun",
+    "position": {
+      "x": 0,
+      "y": 50
+    },
+    "scale": 1,
+    "lod": 1,
+    "sprite_type": null,
+    "sprite_size": null,
+    "display_mode": [
+      2
+    ]
+  },
+  {
+    "id": 9106,
+    "is_persistent": false,
+    "environment_id": -1,
+    "res_path": "scene/skin/xuexiang/xuexiang_day_snow",
+    "bundle_name": "extraRes",
+    "type": 5,
+    "anim": [
+      "anim_day_snow"
+    ],
+    "is_replay": null,
+    "root_node": "SceneBoot",
+    "parent_node": null,
+    "position": {
+      "x": 0,
+      "y": 0
+    },
+    "scale": 1,
+    "lod": 0,
+    "sprite_type": null,
+    "sprite_size": null,
+    "display_mode": [
+      2
+    ]
+  },
+  {
+    "id": 9107,
+    "is_persistent": false,
+    "environment_id": -1,
+    "res_path": "scene/skin/xuexiang/xuexiang_night_light",
+    "bundle_name": "extraRes",
+    "type": 5,
+    "anim": [
+      "anim_night_light"
+    ],
+    "is_replay": null,
+    "root_node": "Scene/FgLayer",
+    "parent_node": null,
+    "position": {
+      "x": 0,
+      "y": 165
+    },
+    "scale": 1,
+    "lod": 0,
+    "sprite_type": null,
+    "sprite_size": null,
+    "display_mode": [
+      2
+    ]
+  },
+  {
+    "id": 9108,
+    "is_persistent": false,
+    "environment_id": -1,
+    "res_path": "spine/v2/scene/skin/xuexiang/xuexiang_jiguang",
+    "bundle_name": "extraRes",
+    "type": 2,
+    "anim": [
+      "loop"
+    ],
+    "is_replay": null,
+    "root_node": "Scene/MidLayer",
+    "parent_node": "meteor",
+    "position": {
+      "x": 0,
+      "y": 800
+    },
+    "scale": 1,
+    "lod": 0,
+    "sprite_type": null,
+    "sprite_size": null,
+    "display_mode": [
+      2
+    ]
+  },
+  {
+    "id": 9109,
+    "is_persistent": false,
+    "environment_id": -1,
+    "res_path": "scene/bg_xuexiang/spriteFrame",
+    "bundle_name": "delayRes",
+    "type": 3,
+    "anim": null,
+    "is_replay": null,
+    "root_node": "Scene/BgLayer",
+    "parent_node": "bg",
+    "position": {
+      "x": 0,
+      "y": 1248.749
+    },
+    "scale": 1,
+    "lod": 0,
+    "sprite_type": 1,
+    "sprite_size": {
+      "x": 3320,
+      "y": 1800
+    },
+    "display_mode": [
+      2
+    ]
+  },
+  {
+    "id": 9110,
+    "is_persistent": false,
+    "environment_id": -1,
+    "res_path": "scene/bg_xuexiang_night/spriteFrame",
+    "bundle_name": "delayRes",
+    "type": 3,
+    "anim": null,
+    "is_replay": null,
+    "root_node": "Scene/BgLayer",
+    "parent_node": "bg",
+    "position": {
+      "x": 0,
+      "y": 1248.749
+    },
+    "scale": 1,
+    "lod": 0,
+    "sprite_type": 1,
+    "sprite_size": {
+      "x": 3320,
+      "y": 1800
+    },
+    "display_mode": [
+      2
+    ]
+  },
+  {
+    "id": 9111,
+    "is_persistent": false,
+    "environment_id": -1,
+    "res_path": "spine/v2/costume/xuexiang/xuexiang_house_bird",
+    "bundle_name": "extraRes",
+    "type": 2,
+    "anim": null,
+    "is_replay": null,
+    "root_node": "Scene/FgLayer",
+    "parent_node": null,
+    "position": {
+      "x": 347.6,
+      "y": 179.8
+    },
+    "scale": 1,
+    "lod": 0,
+    "sprite_type": null,
+    "sprite_size": null,
+    "display_mode": [
+      2
+    ],
+    "spine_playId": 114
+  },
+  {
+    "id": 9112,
+    "is_persistent": false,
+    "environment_id": -1,
+    "res_path": "spine/v2/costume/xuexiang/xuexiang_house_bird",
+    "bundle_name": "extraRes",
+    "type": 2,
+    "anim": null,
+    "is_replay": null,
+    "root_node": "Scene/FgLayer",
+    "parent_node": null,
+    "position": {
+      "x": 347.6,
+      "y": 179.8
+    },
+    "scale": 1,
+    "lod": 0,
+    "sprite_type": null,
+    "sprite_size": null,
+    "display_mode": [
+      2
+    ],
+    "spine_playId": 115
+  }
+]

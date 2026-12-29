@@ -1,0 +1,122 @@
+[
+  {
+    "skill_id": 900,
+    "name": "长见识",
+    "desc": "<b>小幅增加游历基础经验</b>",
+    "skill_type": "宠物技能",
+    "icon": "gui/texture/petdog/dogSkill/img_dogTravel_skill3/spriteFrame"
+  },
+  {
+    "skill_id": 901,
+    "name": "导航仪",
+    "desc": "<b>缩短宠物游历时间</b>",
+    "skill_type": "宠物技能",
+    "icon": "gui/texture/petdog/dogSkill/img_dogTravel_skill4/spriteFrame"
+  },
+  {
+    "skill_id": 9002101,
+    "name": "不白来",
+    "desc": "<b>可大大提高事件被触发的概率</b>",
+    "skill_type": "宠物技能",
+    "icon": "gui/texture/petdog/dogSkill/img_dogTravel_skill2/spriteFrame"
+  },
+  {
+    "skill_id": 9003101,
+    "name": "伴手礼",
+    "desc": "<b>提升进入隐藏地点概率</b>",
+    "skill_type": "宠物技能",
+    "icon": "gui/texture/petdog/dogSkill/img_dogTravel_skill1/spriteFrame"
+  },
+  {
+    "skill_id": 101,
+    "name": "见识广",
+    "desc": "游历基础经验+5%",
+    "skill_type": "探险技能"
+  },
+  {
+    "skill_id": 102,
+    "name": "好想家",
+    "desc": "游历时长-5%",
+    "skill_type": "探险技能"
+  },
+  {
+    "skill_id": 103,
+    "name": "多看看",
+    "desc": "游历基础经验+10%",
+    "skill_type": "探险技能"
+  },
+  {
+    "skill_id": 104,
+    "name": "不会累",
+    "desc": "疲劳时间-10%",
+    "skill_type": "探险技能"
+  },
+  {
+    "skill_id": 105,
+    "name": "写给你",
+    "desc": "宠物来信概率+5%",
+    "skill_type": "探险技能",
+    "icon": null
+  },
+  {
+    "skill_id": 106,
+    "name": "寻宝犬",
+    "desc": "进入隐藏地点概率+15%",
+    "skill_type": "探险技能"
+  },
+  {
+    "skill_id": 107,
+    "name": "写给你",
+    "desc": "宠物来信概率+5%",
+    "skill_type": "探险技能",
+    "icon": null
+  },
+  {
+    "skill_id": 108,
+    "name": "不会累",
+    "desc": "疲劳时间-10%",
+    "skill_type": "探险技能"
+  },
+  {
+    "skill_id": 109,
+    "name": "多看看",
+    "desc": "游历基础经验+10%",
+    "skill_type": "探险技能"
+  },
+  {
+    "skill_id": 110,
+    "name": "写给你",
+    "desc": "宠物来信概率+5%",
+    "skill_type": "探险技能"
+  },
+  {
+    "skill_id": 111,
+    "name": "机灵鬼",
+    "desc": "食物金币价格-10%",
+    "skill_type": "探险技能"
+  },
+  {
+    "skill_id": 112,
+    "name": "不会累",
+    "desc": "疲劳时间-10%",
+    "skill_type": "探险技能"
+  },
+  {
+    "skill_id": 113,
+    "name": "写给你",
+    "desc": "宠物来信概率+5%",
+    "skill_type": "探险技能"
+  },
+  {
+    "skill_id": 114,
+    "name": "多看看",
+    "desc": "游历基础经验+10%",
+    "skill_type": "探险技能"
+  },
+  {
+    "skill_id": 115,
+    "name": "不会累",
+    "desc": "疲劳时间-10%",
+    "skill_type": "探险技能"
+  }
+]

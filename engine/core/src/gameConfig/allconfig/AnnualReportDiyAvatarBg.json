@@ -1,0 +1,92 @@
+[
+  {
+    "page_id": 1,
+    "avatar_id": 1,
+    "bg_img": "gui/texture/activity/annualReport/bigImg/img_annualReport_m1/spriteFrame"
+  },
+  {
+    "page_id": 1,
+    "avatar_id": 2,
+    "bg_img": "gui/texture/activity/annualReport/bigImg/img_annualReport_f1/spriteFrame"
+  },
+  {
+    "page_id": 2,
+    "avatar_id": 1,
+    "bg_img": "gui/texture/activity/annualReport/bigImg/img_annualReport_m2/spriteFrame"
+  },
+  {
+    "page_id": 2,
+    "avatar_id": 2,
+    "bg_img": "gui/texture/activity/annualReport/bigImg/img_annualReport_f2/spriteFrame"
+  },
+  {
+    "page_id": 3,
+    "avatar_id": 1,
+    "bg_img": "gui/texture/activity/annualReport/bigImg/img_annualReport_m3/spriteFrame"
+  },
+  {
+    "page_id": 3,
+    "avatar_id": 2,
+    "bg_img": "gui/texture/activity/annualReport/bigImg/img_annualReport_f3/spriteFrame"
+  },
+  {
+    "page_id": 4,
+    "avatar_id": 1,
+    "bg_img": "gui/texture/activity/annualReport/bigImg/img_annualReport_m4/spriteFrame"
+  },
+  {
+    "page_id": 4,
+    "avatar_id": 2,
+    "bg_img": "gui/texture/activity/annualReport/bigImg/img_annualReport_f4/spriteFrame"
+  },
+  {
+    "page_id": 5,
+    "avatar_id": 1,
+    "bg_img": "gui/texture/activity/annualReport/bigImg/img_annualReport_m5/spriteFrame"
+  },
+  {
+    "page_id": 5,
+    "avatar_id": 2,
+    "bg_img": "gui/texture/activity/annualReport/bigImg/img_annualReport_f5/spriteFrame"
+  },
+  {
+    "page_id": 6,
+    "avatar_id": 1,
+    "bg_img": "gui/texture/activity/annualReport/bigImg/img_annualReport_m6/spriteFrame"
+  },
+  {
+    "page_id": 6,
+    "avatar_id": 2,
+    "bg_img": "gui/texture/activity/annualReport/bigImg/img_annualReport_f6/spriteFrame"
+  },
+  {
+    "page_id": 7,
+    "avatar_id": 1,
+    "bg_img": "gui/texture/activity/annualReport/bigImg/img_annualReport_m7/spriteFrame"
+  },
+  {
+    "page_id": 7,
+    "avatar_id": 2,
+    "bg_img": "gui/texture/activity/annualReport/bigImg/img_annualReport_f7/spriteFrame"
+  },
+  {
+    "page_id": 8,
+    "avatar_id": 1,
+    "bg_img": "gui/texture/activity/annualReport/bigImg/img_annualReport_m8/spriteFrame"
+  },
+  {
+    "page_id": 8,
+    "avatar_id": 2,
+    "bg_img": "gui/texture/activity/annualReport/bigImg/img_annualReport_f8/spriteFrame"
+  },
+  {
+    "page_id": 9,
+    "avatar_id": 1,
+    "bg_img": "gui/texture/activity/annualReport/bigImg/img_annualReport_m9/spriteFrame"
+  },
+  {
+    "page_id": 9,
+    "avatar_id": 2,
+    "bg_img": "gui/texture/activity/annualReport/bigImg/img_annualReport_f9/spriteFrame"
+  }
+]

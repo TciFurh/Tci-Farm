@@ -1,0 +1,8777 @@
+[
+  {
+    "id": 90001,
+    "task_type": "成长任务",
+    "desc": "完成1次收获",
+    "condition": "收获自己N次",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 90002,
+    "task_type": "成长任务",
+    "desc": "购买1个白萝卜种子",
+    "condition": "购买道具",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 90003,
+    "task_type": "成长任务",
+    "desc": "种植1个白萝卜",
+    "condition": "种植N个X种子",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 90004,
+    "task_type": "成长任务",
+    "desc": "售卖果实获得金币",
+    "condition": "售卖果实得到金币",
+    "total_progress": 5,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 90005,
+    "task_type": "成长任务",
+    "desc": "打开好友面板",
+    "condition": "客户端上报进度",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 90006,
+    "task_type": "成长任务",
+    "desc": "完成1次收获",
+    "condition": "收获自己N次",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 91001,
+    "task_type": "成长任务",
+    "desc": "完成1次收获",
+    "condition": "收获自己N次",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 91002,
+    "task_type": "成长任务",
+    "desc": "种植1个白萝卜",
+    "condition": "种植N个X种子",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 91003,
+    "task_type": "成长任务",
+    "desc": "打开好友面板",
+    "condition": "客户端上报进度",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 91004,
+    "task_type": "成长任务",
+    "desc": "售卖果实获得金币",
+    "condition": "售卖果实得到金币",
+    "total_progress": 5,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 91005,
+    "task_type": "成长任务",
+    "desc": "完成1次收获",
+    "condition": "收获自己N次",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 92001,
+    "task_type": "成长任务",
+    "desc": "完成1次收获",
+    "condition": "收获自己N次",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 92002,
+    "task_type": "成长任务",
+    "desc": "购买1个白萝卜种子",
+    "condition": "购买道具",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 92003,
+    "task_type": "成长任务",
+    "desc": "种植1个白萝卜",
+    "condition": "种植N个X种子",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 92004,
+    "task_type": "成长任务",
+    "desc": "售卖果实获得金币",
+    "condition": "售卖果实得到金币",
+    "total_progress": 5,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 92005,
+    "task_type": "成长任务",
+    "desc": "打开好友面板",
+    "condition": "客户端上报进度",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 92006,
+    "task_type": "成长任务",
+    "desc": "完成1次收获",
+    "condition": "收获自己N次",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100001,
+    "task_type": "成长任务",
+    "desc": "等级提升至2级",
+    "condition": "达到等级",
+    "total_progress": 2,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100002,
+    "task_type": "成长任务",
+    "desc": "购买6个胡萝卜种子",
+    "condition": "购买道具",
+    "total_progress": 6,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100003,
+    "task_type": "成长任务",
+    "desc": "种植6个胡萝卜",
+    "condition": "种植N个X种子",
+    "total_progress": 6,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100004,
+    "task_type": "成长任务",
+    "desc": "完成6次收获",
+    "condition": "收获自己N次",
+    "total_progress": 6,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100005,
+    "task_type": "成长任务",
+    "desc": "售卖果实获得金币",
+    "condition": "售卖果实得到金币",
+    "total_progress": 50,
+    "group": null,
+    "is_show_text": 1
+  },
+  {
+    "id": 100006,
+    "task_type": "成长任务",
+    "desc": "等级提升至3级",
+    "condition": "达到等级",
+    "total_progress": 3,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100007,
+    "task_type": "成长任务",
+    "desc": "购买6个大白菜种子",
+    "condition": "购买道具",
+    "total_progress": 6,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100008,
+    "task_type": "成长任务",
+    "desc": "种植6个大白菜",
+    "condition": "种植N个X种子",
+    "total_progress": 6,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100009,
+    "task_type": "成长任务",
+    "desc": "完成6次收获",
+    "condition": "收获自己N次",
+    "total_progress": 6,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100010,
+    "task_type": "成长任务",
+    "desc": "售卖果实获得金币",
+    "condition": "售卖果实得到金币",
+    "total_progress": 160,
+    "group": null,
+    "is_show_text": 1
+  },
+  {
+    "id": 100011,
+    "task_type": "成长任务",
+    "desc": "等级提升至4级",
+    "condition": "达到等级",
+    "total_progress": 4,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100012,
+    "task_type": "成长任务",
+    "desc": "购买6个大蒜种子",
+    "condition": "购买道具",
+    "total_progress": 6,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100013,
+    "task_type": "成长任务",
+    "desc": "种植6个大蒜",
+    "condition": "种植N个X种子",
+    "total_progress": 6,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100014,
+    "task_type": "成长任务",
+    "desc": "完成6次收获",
+    "condition": "收获自己N次",
+    "total_progress": 6,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100015,
+    "task_type": "成长任务",
+    "desc": "售卖果实获得金币",
+    "condition": "售卖果实得到金币",
+    "total_progress": 400,
+    "group": null,
+    "is_show_text": 1
+  },
+  {
+    "id": 100016,
+    "task_type": "成长任务",
+    "desc": "等级提升至5级",
+    "condition": "达到等级",
+    "total_progress": 5,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100017,
+    "task_type": "成长任务",
+    "desc": "扩建第7块土地",
+    "condition": "开垦土地",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100018,
+    "task_type": "成长任务",
+    "desc": "购买7个大葱种子",
+    "condition": "购买道具",
+    "total_progress": 7,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100019,
+    "task_type": "成长任务",
+    "desc": "种植7个大葱",
+    "condition": "种植N个X种子",
+    "total_progress": 7,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100020,
+    "task_type": "成长任务",
+    "desc": "完成7次收获",
+    "condition": "收获自己N次",
+    "total_progress": 7,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100021,
+    "task_type": "成长任务",
+    "desc": "售卖果实获得金币",
+    "condition": "售卖果实得到金币",
+    "total_progress": 1000,
+    "group": null,
+    "is_show_text": 1
+  },
+  {
+    "id": 100022,
+    "task_type": "成长任务",
+    "desc": "进行1次好友邀请",
+    "condition": "发送N个好友邀请",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 1
+  },
+  {
+    "id": 100023,
+    "task_type": "成长任务",
+    "desc": "等级提升至6级",
+    "condition": "达到等级",
+    "total_progress": 6,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100024,
+    "task_type": "成长任务",
+    "desc": "购买7个水稻种子",
+    "condition": "购买道具",
+    "total_progress": 7,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100025,
+    "task_type": "成长任务",
+    "desc": "种植7个水稻",
+    "condition": "种植N个X种子",
+    "total_progress": 7,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100026,
+    "task_type": "成长任务",
+    "desc": "完成7次收获",
+    "condition": "收获自己N次",
+    "total_progress": 7,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100027,
+    "task_type": "成长任务",
+    "desc": "售卖果实获得金币",
+    "condition": "售卖果实得到金币",
+    "total_progress": 2000,
+    "group": null,
+    "is_show_text": 1
+  },
+  {
+    "id": 100028,
+    "task_type": "成长任务",
+    "desc": "等级提升至7级",
+    "condition": "达到等级",
+    "total_progress": 7,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100029,
+    "task_type": "成长任务",
+    "desc": "扩建第8块土地",
+    "condition": "开垦土地",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100030,
+    "task_type": "成长任务",
+    "desc": "购买8个小麦种子",
+    "condition": "购买道具",
+    "total_progress": 8,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100031,
+    "task_type": "成长任务",
+    "desc": "种植8个小麦",
+    "condition": "种植N个X种子",
+    "total_progress": 8,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100032,
+    "task_type": "成长任务",
+    "desc": "完成8次收获",
+    "condition": "收获自己N次",
+    "total_progress": 8,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100033,
+    "task_type": "成长任务",
+    "desc": "售卖果实获得金币",
+    "condition": "售卖果实得到金币",
+    "total_progress": 3300,
+    "group": null,
+    "is_show_text": 1
+  },
+  {
+    "id": 100034,
+    "task_type": "成长任务",
+    "desc": "等级提升至8级",
+    "condition": "达到等级",
+    "total_progress": 8,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100035,
+    "task_type": "成长任务",
+    "desc": "购买8个玉米种子",
+    "condition": "购买道具",
+    "total_progress": 8,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100036,
+    "task_type": "成长任务",
+    "desc": "种植8个玉米",
+    "condition": "种植N个X种子",
+    "total_progress": 8,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100037,
+    "task_type": "成长任务",
+    "desc": "完成8次收获",
+    "condition": "收获自己N次",
+    "total_progress": 8,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100038,
+    "task_type": "成长任务",
+    "desc": "售卖果实获得金币",
+    "condition": "售卖果实得到金币",
+    "total_progress": 4700,
+    "group": null,
+    "is_show_text": 1
+  },
+  {
+    "id": 100039,
+    "task_type": "成长任务",
+    "desc": "等级提升至9级",
+    "condition": "达到等级",
+    "total_progress": 9,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100040,
+    "task_type": "成长任务",
+    "desc": "扩建第9块土地",
+    "condition": "开垦土地",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100041,
+    "task_type": "成长任务",
+    "desc": "购买9个鲜姜种子",
+    "condition": "购买道具",
+    "total_progress": 9,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100042,
+    "task_type": "成长任务",
+    "desc": "种植9个鲜姜",
+    "condition": "种植N个X种子",
+    "total_progress": 9,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100043,
+    "task_type": "成长任务",
+    "desc": "完成9次收获",
+    "condition": "收获自己N次",
+    "total_progress": 9,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100044,
+    "task_type": "成长任务",
+    "desc": "等级提升至10级",
+    "condition": "达到等级",
+    "total_progress": 10,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100045,
+    "task_type": "成长任务",
+    "desc": "购买9个土豆种子",
+    "condition": "购买道具",
+    "total_progress": 9,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100046,
+    "task_type": "成长任务",
+    "desc": "种植9个土豆",
+    "condition": "种植N个X种子",
+    "total_progress": 9,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100047,
+    "task_type": "成长任务",
+    "desc": "完成9次收获",
+    "condition": "收获自己N次",
+    "total_progress": 9,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100048,
+    "task_type": "成长任务",
+    "desc": "等级提升至11级",
+    "condition": "达到等级",
+    "total_progress": 11,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100049,
+    "task_type": "成长任务",
+    "desc": "扩建第10块土地",
+    "condition": "开垦土地",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100050,
+    "task_type": "成长任务",
+    "desc": "完成10次收获",
+    "condition": "收获自己N次",
+    "total_progress": 10,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100051,
+    "task_type": "成长任务",
+    "desc": "等级提升至12级",
+    "condition": "达到等级",
+    "total_progress": 12,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100052,
+    "task_type": "成长任务",
+    "desc": "完成10次收获",
+    "condition": "收获自己N次",
+    "total_progress": 10,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100053,
+    "task_type": "成长任务",
+    "desc": "等级提升至13级",
+    "condition": "达到等级",
+    "total_progress": 13,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100054,
+    "task_type": "成长任务",
+    "desc": "扩建第11块土地",
+    "condition": "开垦土地",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100055,
+    "task_type": "成长任务",
+    "desc": "完成22次收获",
+    "condition": "收获自己N次",
+    "total_progress": 22,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100056,
+    "task_type": "成长任务",
+    "desc": "等级提升至14级",
+    "condition": "达到等级",
+    "total_progress": 14,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100057,
+    "task_type": "成长任务",
+    "desc": "设置QQ状态1次",
+    "condition": "设置QQ状态",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100058,
+    "task_type": "成长任务",
+    "desc": "等级提升至15级",
+    "condition": "达到等级",
+    "total_progress": 15,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100059,
+    "task_type": "成长任务",
+    "desc": "扩建第12块土地",
+    "condition": "开垦土地",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100060,
+    "task_type": "成长任务",
+    "desc": "完成24次收获",
+    "condition": "收获自己N次",
+    "total_progress": 24,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100061,
+    "task_type": "成长任务",
+    "desc": "等级提升至16级",
+    "condition": "达到等级",
+    "total_progress": 16,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100062,
+    "task_type": "成长任务",
+    "desc": "点亮15个作物图鉴",
+    "condition": "点亮作物图鉴",
+    "total_progress": 15,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100063,
+    "task_type": "成长任务",
+    "desc": "等级提升至17级",
+    "condition": "达到等级",
+    "total_progress": 17,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100064,
+    "task_type": "成长任务",
+    "desc": "扩建第13块土地",
+    "condition": "开垦土地",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100065,
+    "task_type": "成长任务",
+    "desc": "完成26次收获",
+    "condition": "收获自己N次",
+    "total_progress": 26,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100066,
+    "task_type": "成长任务",
+    "desc": "等级提升至18级",
+    "condition": "达到等级",
+    "total_progress": 18,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100067,
+    "task_type": "成长任务",
+    "desc": "点亮18个作物图鉴",
+    "condition": "点亮作物图鉴",
+    "total_progress": 18,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100068,
+    "task_type": "成长任务",
+    "desc": "等级提升至19级",
+    "condition": "达到等级",
+    "total_progress": 19,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100069,
+    "task_type": "成长任务",
+    "desc": "扩建第14块土地",
+    "condition": "开垦土地",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100070,
+    "task_type": "成长任务",
+    "desc": "完成28次收获",
+    "condition": "收获自己N次",
+    "total_progress": 28,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100071,
+    "task_type": "成长任务",
+    "desc": "等级提升至20级",
+    "condition": "达到等级",
+    "total_progress": 20,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100072,
+    "task_type": "成长任务",
+    "desc": "完成28次收获",
+    "condition": "收获自己N次",
+    "total_progress": 28,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100073,
+    "task_type": "成长任务",
+    "desc": "等级提升至21级",
+    "condition": "达到等级",
+    "total_progress": 21,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100074,
+    "task_type": "成长任务",
+    "desc": "扩建第15块土地",
+    "condition": "开垦土地",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100075,
+    "task_type": "成长任务",
+    "desc": "完成30次收获",
+    "condition": "收获自己N次",
+    "total_progress": 30,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100076,
+    "task_type": "成长任务",
+    "desc": "等级提升至23级",
+    "condition": "达到等级",
+    "total_progress": 23,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100077,
+    "task_type": "成长任务",
+    "desc": "扩建第16块土地",
+    "condition": "开垦土地",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100078,
+    "task_type": "成长任务",
+    "desc": "完成32次收获",
+    "condition": "收获自己N次",
+    "total_progress": 32,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100079,
+    "task_type": "成长任务",
+    "desc": "等级提升至25级",
+    "condition": "达到等级",
+    "total_progress": 25,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100080,
+    "task_type": "成长任务",
+    "desc": "扩建第17块土地",
+    "condition": "开垦土地",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100081,
+    "task_type": "成长任务",
+    "desc": "完成34次收获",
+    "condition": "收获自己N次",
+    "total_progress": 34,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100082,
+    "task_type": "成长任务",
+    "desc": "等级提升至27级",
+    "condition": "达到等级",
+    "total_progress": 27,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100083,
+    "task_type": "成长任务",
+    "desc": "扩建第18块土地",
+    "condition": "开垦土地",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100084,
+    "task_type": "成长任务",
+    "desc": "完成36次收获",
+    "condition": "收获自己N次",
+    "total_progress": 36,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100085,
+    "task_type": "成长任务",
+    "desc": "等级提升至28级",
+    "condition": "达到等级",
+    "total_progress": 28,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100086,
+    "task_type": "成长任务",
+    "desc": "升级1块红土地",
+    "condition": "升级土地",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100087,
+    "task_type": "成长任务",
+    "desc": "完成36次收获",
+    "condition": "收获自己N次",
+    "total_progress": 36,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100088,
+    "task_type": "成长任务",
+    "desc": "等级提升至29级",
+    "condition": "达到等级",
+    "total_progress": 29,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100089,
+    "task_type": "成长任务",
+    "desc": "扩建第19块土地",
+    "condition": "开垦土地",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100090,
+    "task_type": "成长任务",
+    "desc": "完成38次收获",
+    "condition": "收获自己N次",
+    "total_progress": 38,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100091,
+    "task_type": "成长任务",
+    "desc": "等级提升至30级",
+    "condition": "达到等级",
+    "total_progress": 30,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100092,
+    "task_type": "成长任务",
+    "desc": "升级3块红土地",
+    "condition": "升级土地",
+    "total_progress": 3,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100093,
+    "task_type": "成长任务",
+    "desc": "完成38次收获",
+    "condition": "收获自己N次",
+    "total_progress": 38,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100094,
+    "task_type": "成长任务",
+    "desc": "等级提升至31级",
+    "condition": "达到等级",
+    "total_progress": 31,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100095,
+    "task_type": "成长任务",
+    "desc": "扩建第20块土地",
+    "condition": "开垦土地",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100096,
+    "task_type": "成长任务",
+    "desc": "完成40次收获",
+    "condition": "收获自己N次",
+    "total_progress": 40,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100097,
+    "task_type": "成长任务",
+    "desc": "等级提升至32级",
+    "condition": "达到等级",
+    "total_progress": 32,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100098,
+    "task_type": "成长任务",
+    "desc": "升级5块红土地",
+    "condition": "升级土地",
+    "total_progress": 5,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100099,
+    "task_type": "成长任务",
+    "desc": "完成40次收获",
+    "condition": "收获自己N次",
+    "total_progress": 40,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100100,
+    "task_type": "成长任务",
+    "desc": "等级提升至33级",
+    "condition": "达到等级",
+    "total_progress": 33,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100101,
+    "task_type": "成长任务",
+    "desc": "扩建第21块土地",
+    "condition": "开垦土地",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100102,
+    "task_type": "成长任务",
+    "desc": "完成42次收获",
+    "condition": "收获自己N次",
+    "total_progress": 42,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100103,
+    "task_type": "成长任务",
+    "desc": "等级提升至34级",
+    "condition": "达到等级",
+    "total_progress": 34,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100104,
+    "task_type": "成长任务",
+    "desc": "升级7块红土地",
+    "condition": "升级土地",
+    "total_progress": 7,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100105,
+    "task_type": "成长任务",
+    "desc": "完成42次收获",
+    "condition": "收获自己N次",
+    "total_progress": 42,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100106,
+    "task_type": "成长任务",
+    "desc": "等级提升至35级",
+    "condition": "达到等级",
+    "total_progress": 35,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100107,
+    "task_type": "成长任务",
+    "desc": "扩建第22块土地",
+    "condition": "开垦土地",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100108,
+    "task_type": "成长任务",
+    "desc": "完成44次收获",
+    "condition": "收获自己N次",
+    "total_progress": 44,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100109,
+    "task_type": "成长任务",
+    "desc": "等级提升至36级",
+    "condition": "达到等级",
+    "total_progress": 36,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100110,
+    "task_type": "成长任务",
+    "desc": "升级9块红土地",
+    "condition": "升级土地",
+    "total_progress": 9,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100111,
+    "task_type": "成长任务",
+    "desc": "完成44次收获",
+    "condition": "收获自己N次",
+    "total_progress": 44,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100112,
+    "task_type": "成长任务",
+    "desc": "等级提升至37级",
+    "condition": "达到等级",
+    "total_progress": 37,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100113,
+    "task_type": "成长任务",
+    "desc": "扩建第23块土地",
+    "condition": "开垦土地",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100114,
+    "task_type": "成长任务",
+    "desc": "完成46次收获",
+    "condition": "收获自己N次",
+    "total_progress": 46,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100115,
+    "task_type": "成长任务",
+    "desc": "等级提升至38级",
+    "condition": "达到等级",
+    "total_progress": 38,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100116,
+    "task_type": "成长任务",
+    "desc": "升级11块红土地",
+    "condition": "升级土地",
+    "total_progress": 11,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100117,
+    "task_type": "成长任务",
+    "desc": "完成46次收获",
+    "condition": "收获自己N次",
+    "total_progress": 46,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100118,
+    "task_type": "成长任务",
+    "desc": "等级提升至39级",
+    "condition": "达到等级",
+    "total_progress": 39,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100119,
+    "task_type": "成长任务",
+    "desc": "扩建第24块土地",
+    "condition": "开垦土地",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100120,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100121,
+    "task_type": "成长任务",
+    "desc": "等级提升至40级",
+    "condition": "达到等级",
+    "total_progress": 40,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100122,
+    "task_type": "成长任务",
+    "desc": "升级1块黑土地",
+    "condition": "升级土地",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100123,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100124,
+    "task_type": "成长任务",
+    "desc": "等级提升至42级",
+    "condition": "达到等级",
+    "total_progress": 42,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100125,
+    "task_type": "成长任务",
+    "desc": "升级3块黑土地",
+    "condition": "升级土地",
+    "total_progress": 3,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100126,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100127,
+    "task_type": "成长任务",
+    "desc": "等级提升至44级",
+    "condition": "达到等级",
+    "total_progress": 44,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100128,
+    "task_type": "成长任务",
+    "desc": "升级5块黑土地",
+    "condition": "升级土地",
+    "total_progress": 5,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100129,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100130,
+    "task_type": "成长任务",
+    "desc": "等级提升至46级",
+    "condition": "达到等级",
+    "total_progress": 46,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100131,
+    "task_type": "成长任务",
+    "desc": "升级7块黑土地",
+    "condition": "升级土地",
+    "total_progress": 7,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100132,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100133,
+    "task_type": "成长任务",
+    "desc": "等级提升至48级",
+    "condition": "达到等级",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100134,
+    "task_type": "成长任务",
+    "desc": "升级9块黑土地",
+    "condition": "升级土地",
+    "total_progress": 9,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100135,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100136,
+    "task_type": "成长任务",
+    "desc": "等级提升至50级",
+    "condition": "达到等级",
+    "total_progress": 50,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100137,
+    "task_type": "成长任务",
+    "desc": "升级11块黑土地",
+    "condition": "升级土地",
+    "total_progress": 11,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100138,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100139,
+    "task_type": "成长任务",
+    "desc": "等级提升至52级",
+    "condition": "达到等级",
+    "total_progress": 52,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100140,
+    "task_type": "成长任务",
+    "desc": "升级13块黑土地",
+    "condition": "升级土地",
+    "total_progress": 13,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100141,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100142,
+    "task_type": "成长任务",
+    "desc": "等级提升至54级",
+    "condition": "达到等级",
+    "total_progress": 54,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100143,
+    "task_type": "成长任务",
+    "desc": "升级15块黑土地",
+    "condition": "升级土地",
+    "total_progress": 15,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100144,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100145,
+    "task_type": "成长任务",
+    "desc": "等级提升至56级",
+    "condition": "达到等级",
+    "total_progress": 56,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100146,
+    "task_type": "成长任务",
+    "desc": "升级17块黑土地",
+    "condition": "升级土地",
+    "total_progress": 17,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100147,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100148,
+    "task_type": "成长任务",
+    "desc": "等级提升至58级",
+    "condition": "达到等级",
+    "total_progress": 58,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100149,
+    "task_type": "成长任务",
+    "desc": "升级1块金土地",
+    "condition": "升级土地",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100150,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100151,
+    "task_type": "成长任务",
+    "desc": "等级提升至60级",
+    "condition": "达到等级",
+    "total_progress": 60,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100152,
+    "task_type": "成长任务",
+    "desc": "升级3块金土地",
+    "condition": "升级土地",
+    "total_progress": 3,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100153,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100154,
+    "task_type": "成长任务",
+    "desc": "等级提升至62级",
+    "condition": "达到等级",
+    "total_progress": 62,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100155,
+    "task_type": "成长任务",
+    "desc": "升级5块金土地",
+    "condition": "升级土地",
+    "total_progress": 5,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100156,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100157,
+    "task_type": "成长任务",
+    "desc": "等级提升至64级",
+    "condition": "达到等级",
+    "total_progress": 64,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100158,
+    "task_type": "成长任务",
+    "desc": "升级7块金土地",
+    "condition": "升级土地",
+    "total_progress": 7,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100159,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100160,
+    "task_type": "成长任务",
+    "desc": "等级提升至66级",
+    "condition": "达到等级",
+    "total_progress": 66,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100161,
+    "task_type": "成长任务",
+    "desc": "升级9块金土地",
+    "condition": "升级土地",
+    "total_progress": 9,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100162,
+    "task_type": "成长任务",
+    "desc": "等级提升至68级",
+    "condition": "达到等级",
+    "total_progress": 68,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100163,
+    "task_type": "成长任务",
+    "desc": "升级11块金土地",
+    "condition": "升级土地",
+    "total_progress": 11,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100164,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100165,
+    "task_type": "成长任务",
+    "desc": "等级提升至70级",
+    "condition": "达到等级",
+    "total_progress": 70,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100166,
+    "task_type": "成长任务",
+    "desc": "升级13块金土地",
+    "condition": "升级土地",
+    "total_progress": 13,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100167,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100168,
+    "task_type": "成长任务",
+    "desc": "等级提升至72级",
+    "condition": "达到等级",
+    "total_progress": 72,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100169,
+    "task_type": "成长任务",
+    "desc": "升级15块金土地",
+    "condition": "升级土地",
+    "total_progress": 15,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100170,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100171,
+    "task_type": "成长任务",
+    "desc": "等级提升至74级",
+    "condition": "达到等级",
+    "total_progress": 74,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100172,
+    "task_type": "成长任务",
+    "desc": "升级17块金土地",
+    "condition": "升级土地",
+    "total_progress": 17,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100173,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100174,
+    "task_type": "成长任务",
+    "desc": "等级提升至77级",
+    "condition": "达到等级",
+    "total_progress": 77,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100175,
+    "task_type": "成长任务",
+    "desc": "升级19块金土地",
+    "condition": "升级土地",
+    "total_progress": 19,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100176,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100177,
+    "task_type": "成长任务",
+    "desc": "等级提升至79级",
+    "condition": "达到等级",
+    "total_progress": 79,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100178,
+    "task_type": "成长任务",
+    "desc": "升级20块金土地",
+    "condition": "升级土地",
+    "total_progress": 20,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100179,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100180,
+    "task_type": "成长任务",
+    "desc": "等级提升至81级",
+    "condition": "达到等级",
+    "total_progress": 81,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100181,
+    "task_type": "成长任务",
+    "desc": "升级21块金土地",
+    "condition": "升级土地",
+    "total_progress": 21,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100182,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100183,
+    "task_type": "成长任务",
+    "desc": "等级提升至83级",
+    "condition": "达到等级",
+    "total_progress": 83,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100184,
+    "task_type": "成长任务",
+    "desc": "升级22块金土地",
+    "condition": "升级土地",
+    "total_progress": 22,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100185,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100186,
+    "task_type": "成长任务",
+    "desc": "等级提升至85级",
+    "condition": "达到等级",
+    "total_progress": 85,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100187,
+    "task_type": "成长任务",
+    "desc": "升级23块金土地",
+    "condition": "升级土地",
+    "total_progress": 23,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100188,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100189,
+    "task_type": "成长任务",
+    "desc": "等级提升至87级",
+    "condition": "达到等级",
+    "total_progress": 87,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100190,
+    "task_type": "成长任务",
+    "desc": "升级24块金土地",
+    "condition": "升级土地",
+    "total_progress": 24,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100191,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100192,
+    "task_type": "成长任务",
+    "desc": "等级提升至90级",
+    "condition": "达到等级",
+    "total_progress": 90,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101000,
+    "task_type": "成长任务",
+    "desc": "升级1块紫晶土地",
+    "condition": "升级土地",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100193,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100194,
+    "task_type": "成长任务",
+    "desc": "等级提升至92级",
+    "condition": "达到等级",
+    "total_progress": 92,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100195,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101001,
+    "task_type": "成长任务",
+    "desc": "等级提升至93级",
+    "condition": "达到等级",
+    "total_progress": 93,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101002,
+    "task_type": "成长任务",
+    "desc": "升级2块紫晶土地",
+    "condition": "升级土地",
+    "total_progress": 2,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101003,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100196,
+    "task_type": "成长任务",
+    "desc": "等级提升至95级",
+    "condition": "达到等级",
+    "total_progress": 95,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100197,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101004,
+    "task_type": "成长任务",
+    "desc": "等级提升至96级",
+    "condition": "达到等级",
+    "total_progress": 96,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101005,
+    "task_type": "成长任务",
+    "desc": "升级3块紫晶土地",
+    "condition": "升级土地",
+    "total_progress": 3,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101006,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100198,
+    "task_type": "成长任务",
+    "desc": "等级提升至98级",
+    "condition": "达到等级",
+    "total_progress": 98,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100199,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101007,
+    "task_type": "成长任务",
+    "desc": "等级提升至99级",
+    "condition": "达到等级",
+    "total_progress": 99,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101008,
+    "task_type": "成长任务",
+    "desc": "升级4块紫晶土地",
+    "condition": "升级土地",
+    "total_progress": 4,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101009,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 100200,
+    "task_type": "成长任务",
+    "desc": "等级提升至100级",
+    "condition": "达到等级",
+    "total_progress": 100,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101010,
+    "task_type": "成长任务",
+    "desc": "等级提升至102级",
+    "condition": "达到等级",
+    "total_progress": 102,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101011,
+    "task_type": "成长任务",
+    "desc": "升级5块紫晶土地",
+    "condition": "升级土地",
+    "total_progress": 5,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101012,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101013,
+    "task_type": "成长任务",
+    "desc": "等级提升至105级",
+    "condition": "达到等级",
+    "total_progress": 105,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101014,
+    "task_type": "成长任务",
+    "desc": "升级6块紫晶土地",
+    "condition": "升级土地",
+    "total_progress": 6,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101015,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101016,
+    "task_type": "成长任务",
+    "desc": "等级提升至108级",
+    "condition": "达到等级",
+    "total_progress": 108,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101017,
+    "task_type": "成长任务",
+    "desc": "升级7块紫晶土地",
+    "condition": "升级土地",
+    "total_progress": 7,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101018,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101019,
+    "task_type": "成长任务",
+    "desc": "等级提升至111级",
+    "condition": "达到等级",
+    "total_progress": 111,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101020,
+    "task_type": "成长任务",
+    "desc": "升级8块紫晶土地",
+    "condition": "升级土地",
+    "total_progress": 8,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101021,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101022,
+    "task_type": "成长任务",
+    "desc": "等级提升至114级",
+    "condition": "达到等级",
+    "total_progress": 114,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101023,
+    "task_type": "成长任务",
+    "desc": "升级9块紫晶土地",
+    "condition": "升级土地",
+    "total_progress": 9,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101024,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101025,
+    "task_type": "成长任务",
+    "desc": "等级提升至117级",
+    "condition": "达到等级",
+    "total_progress": 117,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101026,
+    "task_type": "成长任务",
+    "desc": "升级10块紫晶土地",
+    "condition": "升级土地",
+    "total_progress": 10,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101027,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101028,
+    "task_type": "成长任务",
+    "desc": "等级提升至120级",
+    "condition": "达到等级",
+    "total_progress": 120,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101029,
+    "task_type": "成长任务",
+    "desc": "升级11块紫晶土地",
+    "condition": "升级土地",
+    "total_progress": 11,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101030,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101031,
+    "task_type": "成长任务",
+    "desc": "等级提升至123级",
+    "condition": "达到等级",
+    "total_progress": 123,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101032,
+    "task_type": "成长任务",
+    "desc": "升级12块紫晶土地",
+    "condition": "升级土地",
+    "total_progress": 12,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101033,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101034,
+    "task_type": "成长任务",
+    "desc": "等级提升至126级",
+    "condition": "达到等级",
+    "total_progress": 126,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101035,
+    "task_type": "成长任务",
+    "desc": "升级13块紫晶土地",
+    "condition": "升级土地",
+    "total_progress": 13,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101036,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101037,
+    "task_type": "成长任务",
+    "desc": "等级提升至129级",
+    "condition": "达到等级",
+    "total_progress": 129,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101038,
+    "task_type": "成长任务",
+    "desc": "升级14块紫晶土地",
+    "condition": "升级土地",
+    "total_progress": 14,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101039,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101040,
+    "task_type": "成长任务",
+    "desc": "等级提升至132级",
+    "condition": "达到等级",
+    "total_progress": 132,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101041,
+    "task_type": "成长任务",
+    "desc": "升级15块紫晶土地",
+    "condition": "升级土地",
+    "total_progress": 15,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101042,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101043,
+    "task_type": "成长任务",
+    "desc": "等级提升至135级",
+    "condition": "达到等级",
+    "total_progress": 135,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101044,
+    "task_type": "成长任务",
+    "desc": "升级16块紫晶土地",
+    "condition": "升级土地",
+    "total_progress": 16,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101045,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101046,
+    "task_type": "成长任务",
+    "desc": "等级提升至138级",
+    "condition": "达到等级",
+    "total_progress": 138,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101047,
+    "task_type": "成长任务",
+    "desc": "升级17块紫晶土地",
+    "condition": "升级土地",
+    "total_progress": 17,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101048,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101049,
+    "task_type": "成长任务",
+    "desc": "等级提升至141级",
+    "condition": "达到等级",
+    "total_progress": 141,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101050,
+    "task_type": "成长任务",
+    "desc": "升级18块紫晶土地",
+    "condition": "升级土地",
+    "total_progress": 18,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101051,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101052,
+    "task_type": "成长任务",
+    "desc": "等级提升至144级",
+    "condition": "达到等级",
+    "total_progress": 144,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101053,
+    "task_type": "成长任务",
+    "desc": "升级19块紫晶土地",
+    "condition": "升级土地",
+    "total_progress": 19,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101054,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101055,
+    "task_type": "成长任务",
+    "desc": "等级提升至147级",
+    "condition": "达到等级",
+    "total_progress": 147,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101056,
+    "task_type": "成长任务",
+    "desc": "升级20块紫晶土地",
+    "condition": "升级土地",
+    "total_progress": 20,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101057,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101058,
+    "task_type": "成长任务",
+    "desc": "等级提升至150级",
+    "condition": "达到等级",
+    "total_progress": 150,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101059,
+    "task_type": "成长任务",
+    "desc": "升级21块紫晶土地",
+    "condition": "升级土地",
+    "total_progress": 21,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101060,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101061,
+    "task_type": "成长任务",
+    "desc": "等级提升至153级",
+    "condition": "达到等级",
+    "total_progress": 153,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101062,
+    "task_type": "成长任务",
+    "desc": "升级22块紫晶土地",
+    "condition": "升级土地",
+    "total_progress": 22,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101063,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101064,
+    "task_type": "成长任务",
+    "desc": "等级提升至156级",
+    "condition": "达到等级",
+    "total_progress": 156,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101065,
+    "task_type": "成长任务",
+    "desc": "升级23块紫晶土地",
+    "condition": "升级土地",
+    "total_progress": 23,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101066,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101067,
+    "task_type": "成长任务",
+    "desc": "等级提升至159级",
+    "condition": "达到等级",
+    "total_progress": 159,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101068,
+    "task_type": "成长任务",
+    "desc": "升级24块紫晶土地",
+    "condition": "升级土地",
+    "total_progress": 24,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101069,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101070,
+    "task_type": "成长任务",
+    "desc": "等级提升至160级",
+    "condition": "达到等级",
+    "total_progress": 160,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101071,
+    "task_type": "成长任务",
+    "desc": "升级1块蓝晶土地",
+    "condition": "升级土地",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101072,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101073,
+    "task_type": "成长任务",
+    "desc": "等级提升至162级",
+    "condition": "达到等级",
+    "total_progress": 162,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101074,
+    "task_type": "成长任务",
+    "desc": "升级2块蓝晶土地",
+    "condition": "升级土地",
+    "total_progress": 2,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101075,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101076,
+    "task_type": "成长任务",
+    "desc": "等级提升至164级",
+    "condition": "达到等级",
+    "total_progress": 164,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101077,
+    "task_type": "成长任务",
+    "desc": "升级3块蓝晶土地",
+    "condition": "升级土地",
+    "total_progress": 3,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101078,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101079,
+    "task_type": "成长任务",
+    "desc": "等级提升至166级",
+    "condition": "达到等级",
+    "total_progress": 166,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101080,
+    "task_type": "成长任务",
+    "desc": "升级4块蓝晶土地",
+    "condition": "升级土地",
+    "total_progress": 4,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101081,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101082,
+    "task_type": "成长任务",
+    "desc": "等级提升至168级",
+    "condition": "达到等级",
+    "total_progress": 168,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101083,
+    "task_type": "成长任务",
+    "desc": "升级5块蓝晶土地",
+    "condition": "升级土地",
+    "total_progress": 5,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101084,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101085,
+    "task_type": "成长任务",
+    "desc": "等级提升至170级",
+    "condition": "达到等级",
+    "total_progress": 170,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101086,
+    "task_type": "成长任务",
+    "desc": "升级6块蓝晶土地",
+    "condition": "升级土地",
+    "total_progress": 6,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101087,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101088,
+    "task_type": "成长任务",
+    "desc": "等级提升至172级",
+    "condition": "达到等级",
+    "total_progress": 172,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101089,
+    "task_type": "成长任务",
+    "desc": "升级7块蓝晶土地",
+    "condition": "升级土地",
+    "total_progress": 7,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101090,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101091,
+    "task_type": "成长任务",
+    "desc": "等级提升至174级",
+    "condition": "达到等级",
+    "total_progress": 174,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101092,
+    "task_type": "成长任务",
+    "desc": "升级8块蓝晶土地",
+    "condition": "升级土地",
+    "total_progress": 8,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101093,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101094,
+    "task_type": "成长任务",
+    "desc": "等级提升至176级",
+    "condition": "达到等级",
+    "total_progress": 176,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101095,
+    "task_type": "成长任务",
+    "desc": "升级9块蓝晶土地",
+    "condition": "升级土地",
+    "total_progress": 9,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101096,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101097,
+    "task_type": "成长任务",
+    "desc": "等级提升至178级",
+    "condition": "达到等级",
+    "total_progress": 178,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101098,
+    "task_type": "成长任务",
+    "desc": "升级10块蓝晶土地",
+    "condition": "升级土地",
+    "total_progress": 10,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101099,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101100,
+    "task_type": "成长任务",
+    "desc": "等级提升至180级",
+    "condition": "达到等级",
+    "total_progress": 180,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101101,
+    "task_type": "成长任务",
+    "desc": "升级11块蓝晶土地",
+    "condition": "升级土地",
+    "total_progress": 11,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101102,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101103,
+    "task_type": "成长任务",
+    "desc": "等级提升至182级",
+    "condition": "达到等级",
+    "total_progress": 182,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101104,
+    "task_type": "成长任务",
+    "desc": "升级12块蓝晶土地",
+    "condition": "升级土地",
+    "total_progress": 12,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101105,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101106,
+    "task_type": "成长任务",
+    "desc": "等级提升至185级",
+    "condition": "达到等级",
+    "total_progress": 185,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101107,
+    "task_type": "成长任务",
+    "desc": "升级13块蓝晶土地",
+    "condition": "升级土地",
+    "total_progress": 13,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101108,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101109,
+    "task_type": "成长任务",
+    "desc": "等级提升至187级",
+    "condition": "达到等级",
+    "total_progress": 187,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101110,
+    "task_type": "成长任务",
+    "desc": "升级14块蓝晶土地",
+    "condition": "升级土地",
+    "total_progress": 14,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101111,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101112,
+    "task_type": "成长任务",
+    "desc": "等级提升至192级",
+    "condition": "达到等级",
+    "total_progress": 192,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101113,
+    "task_type": "成长任务",
+    "desc": "升级15块蓝晶土地",
+    "condition": "升级土地",
+    "total_progress": 15,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101114,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101115,
+    "task_type": "成长任务",
+    "desc": "等级提升至197级",
+    "condition": "达到等级",
+    "total_progress": 197,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101116,
+    "task_type": "成长任务",
+    "desc": "升级16块蓝晶土地",
+    "condition": "升级土地",
+    "total_progress": 16,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101117,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101118,
+    "task_type": "成长任务",
+    "desc": "等级提升至202级",
+    "condition": "达到等级",
+    "total_progress": 202,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101119,
+    "task_type": "成长任务",
+    "desc": "升级17块蓝晶土地",
+    "condition": "升级土地",
+    "total_progress": 17,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101120,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101121,
+    "task_type": "成长任务",
+    "desc": "等级提升至207级",
+    "condition": "达到等级",
+    "total_progress": 207,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101122,
+    "task_type": "成长任务",
+    "desc": "升级18块蓝晶土地",
+    "condition": "升级土地",
+    "total_progress": 18,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101123,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101124,
+    "task_type": "成长任务",
+    "desc": "等级提升至212级",
+    "condition": "达到等级",
+    "total_progress": 212,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101125,
+    "task_type": "成长任务",
+    "desc": "升级19块蓝晶土地",
+    "condition": "升级土地",
+    "total_progress": 19,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101126,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101127,
+    "task_type": "成长任务",
+    "desc": "等级提升至217级",
+    "condition": "达到等级",
+    "total_progress": 217,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101128,
+    "task_type": "成长任务",
+    "desc": "升级20块蓝晶土地",
+    "condition": "升级土地",
+    "total_progress": 20,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101129,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101130,
+    "task_type": "成长任务",
+    "desc": "等级提升至222级",
+    "condition": "达到等级",
+    "total_progress": 222,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101131,
+    "task_type": "成长任务",
+    "desc": "升级21块蓝晶土地",
+    "condition": "升级土地",
+    "total_progress": 21,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101132,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101133,
+    "task_type": "成长任务",
+    "desc": "等级提升至228级",
+    "condition": "达到等级",
+    "total_progress": 228,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101134,
+    "task_type": "成长任务",
+    "desc": "升级22块蓝晶土地",
+    "condition": "升级土地",
+    "total_progress": 22,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101135,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101136,
+    "task_type": "成长任务",
+    "desc": "等级提升至234级",
+    "condition": "达到等级",
+    "total_progress": 234,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101137,
+    "task_type": "成长任务",
+    "desc": "升级23块蓝晶土地",
+    "condition": "升级土地",
+    "total_progress": 23,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101138,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101139,
+    "task_type": "成长任务",
+    "desc": "等级提升至240级",
+    "condition": "达到等级",
+    "total_progress": 240,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101140,
+    "task_type": "成长任务",
+    "desc": "升级24块蓝晶土地",
+    "condition": "升级土地",
+    "total_progress": 24,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 101141,
+    "task_type": "成长任务",
+    "desc": "完成48次收获",
+    "condition": "收获自己N次",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 200001,
+    "task_type": "每日任务",
+    "desc": "每日登录游戏",
+    "condition": "每日登录N次",
+    "total_progress": 1,
+    "group": 1,
+    "is_show_text": 0
+  },
+  {
+    "id": 200002,
+    "task_type": "每日任务",
+    "desc": "采摘1次果实",
+    "condition": "收获或者偷菜N次",
+    "total_progress": 1,
+    "group": 2,
+    "is_show_text": 0
+  },
+  {
+    "id": 200003,
+    "task_type": "每日任务",
+    "desc": "在1个好友农场进行互动",
+    "condition": "好友农场交互",
+    "total_progress": 1,
+    "group": 3,
+    "is_show_text": 0
+  },
+  {
+    "id": 200004,
+    "task_type": "每日任务",
+    "desc": "每日登录游戏",
+    "condition": "每日登录N次",
+    "total_progress": 1,
+    "group": 1,
+    "is_show_text": 0
+  },
+  {
+    "id": 200005,
+    "task_type": "每日任务",
+    "desc": "采摘1次果实",
+    "condition": "收获或者偷菜N次",
+    "total_progress": 1,
+    "group": 2,
+    "is_show_text": 0
+  },
+  {
+    "id": 200006,
+    "task_type": "每日任务",
+    "desc": "在1个好友农场进行互动",
+    "condition": "好友农场交互",
+    "total_progress": 1,
+    "group": 3,
+    "is_show_text": 0
+  },
+  {
+    "id": 200007,
+    "task_type": "每日任务",
+    "desc": "每日登录游戏",
+    "condition": "每日登录N次",
+    "total_progress": 1,
+    "group": 1,
+    "is_show_text": 0
+  },
+  {
+    "id": 200008,
+    "task_type": "每日任务",
+    "desc": "采摘1次果实",
+    "condition": "收获或者偷菜N次",
+    "total_progress": 1,
+    "group": 2,
+    "is_show_text": 0
+  },
+  {
+    "id": 200009,
+    "task_type": "每日任务",
+    "desc": "在1个好友农场进行互动",
+    "condition": "好友农场交互",
+    "total_progress": 1,
+    "group": 3,
+    "is_show_text": 0
+  },
+  {
+    "id": 200010,
+    "task_type": "每日任务",
+    "desc": "每日登录游戏",
+    "condition": "每日登录N次",
+    "total_progress": 1,
+    "group": 1,
+    "is_show_text": 0
+  },
+  {
+    "id": 200011,
+    "task_type": "每日任务",
+    "desc": "采摘1次果实",
+    "condition": "收获或者偷菜N次",
+    "total_progress": 1,
+    "group": 2,
+    "is_show_text": 0
+  },
+  {
+    "id": 200012,
+    "task_type": "每日任务",
+    "desc": "在1个好友农场进行互动",
+    "condition": "好友农场交互",
+    "total_progress": 1,
+    "group": 3,
+    "is_show_text": 0
+  },
+  {
+    "id": 200013,
+    "task_type": "每日任务",
+    "desc": "每日登录游戏",
+    "condition": "每日登录N次",
+    "total_progress": 1,
+    "group": 1,
+    "is_show_text": 0
+  },
+  {
+    "id": 200014,
+    "task_type": "每日任务",
+    "desc": "采摘1次果实",
+    "condition": "收获或者偷菜N次",
+    "total_progress": 1,
+    "group": 2,
+    "is_show_text": 0
+  },
+  {
+    "id": 200015,
+    "task_type": "每日任务",
+    "desc": "在1个好友农场进行互动",
+    "condition": "好友农场交互",
+    "total_progress": 1,
+    "group": 3,
+    "is_show_text": 0
+  },
+  {
+    "id": 200016,
+    "task_type": "每日任务",
+    "desc": "每日登录游戏",
+    "condition": "每日登录N次",
+    "total_progress": 1,
+    "group": 1,
+    "is_show_text": 0
+  },
+  {
+    "id": 200017,
+    "task_type": "每日任务",
+    "desc": "采摘1次果实",
+    "condition": "收获或者偷菜N次",
+    "total_progress": 1,
+    "group": 2,
+    "is_show_text": 0
+  },
+  {
+    "id": 200018,
+    "task_type": "每日任务",
+    "desc": "在1个好友农场进行互动",
+    "condition": "好友农场交互",
+    "total_progress": 1,
+    "group": 3,
+    "is_show_text": 0
+  },
+  {
+    "id": 200019,
+    "task_type": "每日任务",
+    "desc": "每日登录游戏",
+    "condition": "每日登录N次",
+    "total_progress": 1,
+    "group": 1,
+    "is_show_text": 0
+  },
+  {
+    "id": 200020,
+    "task_type": "每日任务",
+    "desc": "采摘1次果实",
+    "condition": "收获或者偷菜N次",
+    "total_progress": 1,
+    "group": 2,
+    "is_show_text": 0
+  },
+  {
+    "id": 200021,
+    "task_type": "每日任务",
+    "desc": "在1个好友农场进行互动",
+    "condition": "好友农场交互",
+    "total_progress": 1,
+    "group": 3,
+    "is_show_text": 0
+  },
+  {
+    "id": 300001,
+    "task_type": "家园成长任务",
+    "desc": "领养鸡幼崽3个",
+    "condition": "购买道具",
+    "total_progress": 3,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300002,
+    "task_type": "家园成长任务",
+    "desc": "饲养鸡幼崽3个",
+    "condition": "领养X幼崽N个",
+    "total_progress": 3,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300003,
+    "task_type": "家园成长任务",
+    "desc": "给牧草机添加牧草",
+    "condition": "给自己牧草机添加N份食材",
+    "total_progress": 10,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300004,
+    "task_type": "家园成长任务",
+    "desc": "生产3次",
+    "condition": "生产N次",
+    "total_progress": 3,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300005,
+    "task_type": "家园成长任务",
+    "desc": "收获鸡蛋9个",
+    "condition": "收获X产物N次",
+    "total_progress": 9,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300006,
+    "task_type": "家园成长任务",
+    "desc": "出售鸡蛋",
+    "condition": "出售X产物N次",
+    "total_progress": 3,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300007,
+    "task_type": "家园成长任务",
+    "desc": "收获整鸡3次",
+    "condition": "收获X产物N次",
+    "total_progress": 3,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300008,
+    "task_type": "家园成长任务",
+    "desc": "打开好友面板",
+    "condition": "客户端上报进度",
+    "total_progress": 1,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300009,
+    "task_type": "家园成长任务",
+    "desc": "领养鸭幼崽3个",
+    "condition": "购买道具",
+    "total_progress": 3,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300010,
+    "task_type": "家园成长任务",
+    "desc": "等级提升至4级",
+    "condition": "达到牧场等级",
+    "total_progress": 4,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300011,
+    "task_type": "家园成长任务",
+    "desc": "生产3次",
+    "condition": "生产N次",
+    "total_progress": 3,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300012,
+    "task_type": "家园成长任务",
+    "desc": "等级提升至5级",
+    "condition": "达到牧场等级",
+    "total_progress": 5,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300013,
+    "task_type": "家园成长任务",
+    "desc": "等级提升至6级",
+    "condition": "达到牧场等级",
+    "total_progress": 6,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300014,
+    "task_type": "家园成长任务",
+    "desc": "收获鸭蛋30个",
+    "condition": "收获X产物N次",
+    "total_progress": 30,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300015,
+    "task_type": "家园成长任务",
+    "desc": "等级提升至7级",
+    "condition": "达到牧场等级",
+    "total_progress": 7,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300016,
+    "task_type": "家园成长任务",
+    "desc": "收获鸭3个",
+    "condition": "收获X产物N次",
+    "total_progress": 3,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300017,
+    "task_type": "家园成长任务",
+    "desc": "等级提升至8级",
+    "condition": "达到牧场等级",
+    "total_progress": 8,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300018,
+    "task_type": "家园成长任务",
+    "desc": "窝升级至2级",
+    "condition": "拥有X建筑N等级",
+    "total_progress": 2,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300019,
+    "task_type": "家园成长任务",
+    "desc": "领养4个幼崽",
+    "condition": "购买N个幼崽",
+    "total_progress": 4,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300020,
+    "task_type": "家园成长任务",
+    "desc": "等级提升至9级",
+    "condition": "达到牧场等级",
+    "total_progress": 9,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300021,
+    "task_type": "家园成长任务",
+    "desc": "完成4次收获",
+    "condition": "收获 N 次（主副都算）",
+    "total_progress": 4,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300022,
+    "task_type": "家园成长任务",
+    "desc": "等级提升至10级",
+    "condition": "达到牧场等级",
+    "total_progress": 10,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300023,
+    "task_type": "家园成长任务",
+    "desc": "牧草机升至2级",
+    "condition": "拥有X建筑N等级",
+    "total_progress": 2,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300024,
+    "task_type": "家园成长任务",
+    "desc": "等级提升至11级",
+    "condition": "达到牧场等级",
+    "total_progress": 11,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300025,
+    "task_type": "家园成长任务",
+    "desc": "领养4个幼崽",
+    "condition": "购买N个幼崽",
+    "total_progress": 4,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300026,
+    "task_type": "家园成长任务",
+    "desc": "等级提升至12级",
+    "condition": "达到牧场等级",
+    "total_progress": 12,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300027,
+    "task_type": "家园成长任务",
+    "desc": "生产4次",
+    "condition": "生产N次",
+    "total_progress": 4,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300028,
+    "task_type": "家园成长任务",
+    "desc": "等级提升至13级",
+    "condition": "达到牧场等级",
+    "total_progress": 13,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300029,
+    "task_type": "家园成长任务",
+    "desc": "完成4次收获",
+    "condition": "收获 N 次（主副都算）",
+    "total_progress": 4,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300030,
+    "task_type": "家园成长任务",
+    "desc": "等级提升至14级",
+    "condition": "达到牧场等级",
+    "total_progress": 14,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300031,
+    "task_type": "家园成长任务",
+    "desc": "生产4次",
+    "condition": "生产N次",
+    "total_progress": 4,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300032,
+    "task_type": "家园成长任务",
+    "desc": "等级提升至15级",
+    "condition": "达到牧场等级",
+    "total_progress": 15,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300033,
+    "task_type": "家园成长任务",
+    "desc": "领养4个幼崽",
+    "condition": "购买N个幼崽",
+    "total_progress": 4,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300034,
+    "task_type": "家园成长任务",
+    "desc": "等级提升至16级",
+    "condition": "达到牧场等级",
+    "total_progress": 16,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300035,
+    "task_type": "家园成长任务",
+    "desc": "窝升级至3级",
+    "condition": "拥有X建筑N等级",
+    "total_progress": 3,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300036,
+    "task_type": "家园成长任务",
+    "desc": "等级提升至17级",
+    "condition": "达到牧场等级",
+    "total_progress": 17,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300037,
+    "task_type": "家园成长任务",
+    "desc": "完成5次收获",
+    "condition": "收获 N 次（主副都算）",
+    "total_progress": 5,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300038,
+    "task_type": "家园成长任务",
+    "desc": "等级提升至18级",
+    "condition": "达到牧场等级",
+    "total_progress": 18,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300039,
+    "task_type": "家园成长任务",
+    "desc": "牧草机升至3级",
+    "condition": "拥有X建筑N等级",
+    "total_progress": 3,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300040,
+    "task_type": "家园成长任务",
+    "desc": "等级提升至19级",
+    "condition": "达到牧场等级",
+    "total_progress": 19,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300041,
+    "task_type": "家园成长任务",
+    "desc": "领养5个幼崽",
+    "condition": "购买N个幼崽",
+    "total_progress": 5,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300042,
+    "task_type": "家园成长任务",
+    "desc": "等级提升至20级",
+    "condition": "达到牧场等级",
+    "total_progress": 20,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300043,
+    "task_type": "家园成长任务",
+    "desc": "生产5次",
+    "condition": "生产N次",
+    "total_progress": 5,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300044,
+    "task_type": "家园成长任务",
+    "desc": "完成5次收获",
+    "condition": "收获 N 次（主副都算）",
+    "total_progress": 5,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300045,
+    "task_type": "家园成长任务",
+    "desc": "等级提升至21级",
+    "condition": "达到牧场等级",
+    "total_progress": 21,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300046,
+    "task_type": "家园成长任务",
+    "desc": "解锁\"棚\"",
+    "condition": "拥有X建筑N座",
+    "total_progress": 1,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300047,
+    "task_type": "家园成长任务",
+    "desc": "等级提升至22级",
+    "condition": "达到牧场等级",
+    "total_progress": 22,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300048,
+    "task_type": "家园成长任务",
+    "desc": "完成5次收获",
+    "condition": "收获 N 次（主副都算）",
+    "total_progress": 5,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300049,
+    "task_type": "家园成长任务",
+    "desc": "等级提升至23级",
+    "condition": "达到牧场等级",
+    "total_progress": 23,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300050,
+    "task_type": "家园成长任务",
+    "desc": "完成5次收获",
+    "condition": "收获 N 次（主副都算）",
+    "total_progress": 5,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300051,
+    "task_type": "家园成长任务",
+    "desc": "等级提升至24级",
+    "condition": "达到牧场等级",
+    "total_progress": 24,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300052,
+    "task_type": "家园成长任务",
+    "desc": "窝升级至4级",
+    "condition": "拥有X建筑N等级",
+    "total_progress": 4,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300053,
+    "task_type": "家园成长任务",
+    "desc": "完成6次收获",
+    "condition": "收获 N 次（主副都算）",
+    "total_progress": 6,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300054,
+    "task_type": "家园成长任务",
+    "desc": "等级提升至25级",
+    "condition": "达到牧场等级",
+    "total_progress": 25,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300055,
+    "task_type": "家园成长任务",
+    "desc": "棚升至2级",
+    "condition": "拥有X建筑N等级",
+    "total_progress": 2,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300056,
+    "task_type": "家园成长任务",
+    "desc": "等级提升至26级",
+    "condition": "达到牧场等级",
+    "total_progress": 26,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300057,
+    "task_type": "家园成长任务",
+    "desc": "牧草机升至4级",
+    "condition": "拥有X建筑N等级",
+    "total_progress": 4,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300058,
+    "task_type": "家园成长任务",
+    "desc": "解锁\"动物培育所\"",
+    "condition": "拥有X建筑N座",
+    "total_progress": 1,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300059,
+    "task_type": "家园成长任务",
+    "desc": "等级提升至27级",
+    "condition": "达到牧场等级",
+    "total_progress": 27,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300060,
+    "task_type": "家园成长任务",
+    "desc": "完成6次收获",
+    "condition": "收获 N 次（主副都算）",
+    "total_progress": 6,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300061,
+    "task_type": "家园成长任务",
+    "desc": "等级提升至28级",
+    "condition": "达到牧场等级",
+    "total_progress": 28,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300062,
+    "task_type": "家园成长任务",
+    "desc": "棚升至3级",
+    "condition": "拥有X建筑N等级",
+    "total_progress": 3,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300063,
+    "task_type": "家园成长任务",
+    "desc": "完成6次收获",
+    "condition": "收获 N 次（主副都算）",
+    "total_progress": 6,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300064,
+    "task_type": "家园成长任务",
+    "desc": "等级提升至29级",
+    "condition": "达到牧场等级",
+    "total_progress": 29,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300065,
+    "task_type": "家园成长任务",
+    "desc": "完成6次收获",
+    "condition": "收获 N 次（主副都算）",
+    "total_progress": 6,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300066,
+    "task_type": "家园成长任务",
+    "desc": "等级提升至30级",
+    "condition": "达到牧场等级",
+    "total_progress": 30,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300067,
+    "task_type": "家园成长任务",
+    "desc": "完成6次收获",
+    "condition": "收获 N 次（主副都算）",
+    "total_progress": 6,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300068,
+    "task_type": "家园成长任务",
+    "desc": "等级提升至31级",
+    "condition": "达到牧场等级",
+    "total_progress": 31,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300069,
+    "task_type": "家园成长任务",
+    "desc": "棚升至4级",
+    "condition": "拥有X建筑N等级",
+    "total_progress": 4,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300070,
+    "task_type": "家园成长任务",
+    "desc": "等级提升至32级",
+    "condition": "达到牧场等级",
+    "total_progress": 32,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300071,
+    "task_type": "家园成长任务",
+    "desc": "窝升级至5级",
+    "condition": "拥有X建筑N等级",
+    "total_progress": 5,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300072,
+    "task_type": "家园成长任务",
+    "desc": "完成6次收获",
+    "condition": "收获 N 次（主副都算）",
+    "total_progress": 6,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300073,
+    "task_type": "家园成长任务",
+    "desc": "等级提升至33级",
+    "condition": "达到牧场等级",
+    "total_progress": 33,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300074,
+    "task_type": "家园成长任务",
+    "desc": "完成6次收获",
+    "condition": "收获 N 次（主副都算）",
+    "total_progress": 6,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300075,
+    "task_type": "家园成长任务",
+    "desc": "等级提升至34级",
+    "condition": "达到牧场等级",
+    "total_progress": 34,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300076,
+    "task_type": "家园成长任务",
+    "desc": "牧草机升至5级",
+    "condition": "拥有X建筑N等级",
+    "total_progress": 5,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300077,
+    "task_type": "家园成长任务",
+    "desc": "完成6次收获",
+    "condition": "收获 N 次（主副都算）",
+    "total_progress": 6,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300078,
+    "task_type": "家园成长任务",
+    "desc": "等级提升至35级",
+    "condition": "达到牧场等级",
+    "total_progress": 35,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300079,
+    "task_type": "家园成长任务",
+    "desc": "完成6次收获",
+    "condition": "收获 N 次（主副都算）",
+    "total_progress": 6,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300080,
+    "task_type": "家园成长任务",
+    "desc": "等级提升至36级",
+    "condition": "达到牧场等级",
+    "total_progress": 36,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300081,
+    "task_type": "家园成长任务",
+    "desc": "棚升至5级",
+    "condition": "拥有X建筑N等级",
+    "total_progress": 5,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300082,
+    "task_type": "家园成长任务",
+    "desc": "完成6次收获",
+    "condition": "收获 N 次（主副都算）",
+    "total_progress": 6,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300083,
+    "task_type": "家园成长任务",
+    "desc": "等级提升至37级",
+    "condition": "达到牧场等级",
+    "total_progress": 37,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300084,
+    "task_type": "家园成长任务",
+    "desc": "完成6次收获",
+    "condition": "收获 N 次（主副都算）",
+    "total_progress": 6,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300085,
+    "task_type": "家园成长任务",
+    "desc": "等级提升至38级",
+    "condition": "达到牧场等级",
+    "total_progress": 38,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300086,
+    "task_type": "家园成长任务",
+    "desc": "完成6次收获",
+    "condition": "收获 N 次（主副都算）",
+    "total_progress": 6,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300087,
+    "task_type": "家园成长任务",
+    "desc": "等级提升至39级",
+    "condition": "达到牧场等级",
+    "total_progress": 39,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300088,
+    "task_type": "家园成长任务",
+    "desc": "完成6次收获",
+    "condition": "收获 N 次（主副都算）",
+    "total_progress": 6,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300089,
+    "task_type": "家园成长任务",
+    "desc": "等级提升至40级",
+    "condition": "达到牧场等级",
+    "total_progress": 40,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300090,
+    "task_type": "家园成长任务",
+    "desc": "窝升级至6级",
+    "condition": "拥有X建筑N等级",
+    "total_progress": 6,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300091,
+    "task_type": "家园成长任务",
+    "desc": "完成6次收获",
+    "condition": "收获 N 次（主副都算）",
+    "total_progress": 6,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300092,
+    "task_type": "家园成长任务",
+    "desc": "等级提升至42级",
+    "condition": "达到牧场等级",
+    "total_progress": 42,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300093,
+    "task_type": "家园成长任务",
+    "desc": "牧草机升至6级",
+    "condition": "拥有X建筑N等级",
+    "total_progress": 6,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300094,
+    "task_type": "家园成长任务",
+    "desc": "完成6次收获",
+    "condition": "收获 N 次（主副都算）",
+    "total_progress": 6,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300095,
+    "task_type": "家园成长任务",
+    "desc": "等级提升至44级",
+    "condition": "达到牧场等级",
+    "total_progress": 44,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300096,
+    "task_type": "家园成长任务",
+    "desc": "棚升至6级",
+    "condition": "拥有X建筑N等级",
+    "total_progress": 6,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300097,
+    "task_type": "家园成长任务",
+    "desc": "完成6次收获",
+    "condition": "收获 N 次（主副都算）",
+    "total_progress": 6,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300098,
+    "task_type": "家园成长任务",
+    "desc": "等级提升至46级",
+    "condition": "达到牧场等级",
+    "total_progress": 46,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300099,
+    "task_type": "家园成长任务",
+    "desc": "领养6个幼崽",
+    "condition": "购买N个幼崽",
+    "total_progress": 6,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300100,
+    "task_type": "家园成长任务",
+    "desc": "完成6次收获",
+    "condition": "收获 N 次（主副都算）",
+    "total_progress": 6,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300101,
+    "task_type": "家园成长任务",
+    "desc": "等级提升至48级",
+    "condition": "达到牧场等级",
+    "total_progress": 48,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300102,
+    "task_type": "家园成长任务",
+    "desc": "窝升级至7级",
+    "condition": "拥有X建筑N等级",
+    "total_progress": 7,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300103,
+    "task_type": "家园成长任务",
+    "desc": "完成6次收获",
+    "condition": "收获 N 次（主副都算）",
+    "total_progress": 6,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300104,
+    "task_type": "家园成长任务",
+    "desc": "等级提升至50级",
+    "condition": "达到牧场等级",
+    "total_progress": 50,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300105,
+    "task_type": "家园成长任务",
+    "desc": "领养10个幼崽",
+    "condition": "购买N个幼崽",
+    "total_progress": 10,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300106,
+    "task_type": "家园成长任务",
+    "desc": "牧草机升至7级",
+    "condition": "拥有X建筑N等级",
+    "total_progress": 7,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300107,
+    "task_type": "家园成长任务",
+    "desc": "完成6次收获",
+    "condition": "收获 N 次（主副都算）",
+    "total_progress": 6,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300108,
+    "task_type": "家园成长任务",
+    "desc": "等级提升至52级",
+    "condition": "达到牧场等级",
+    "total_progress": 52,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300109,
+    "task_type": "家园成长任务",
+    "desc": "棚升至7级",
+    "condition": "拥有X建筑N等级",
+    "total_progress": 7,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300110,
+    "task_type": "家园成长任务",
+    "desc": "完成6次收获",
+    "condition": "收获 N 次（主副都算）",
+    "total_progress": 6,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300111,
+    "task_type": "家园成长任务",
+    "desc": "等级提升至54级",
+    "condition": "达到牧场等级",
+    "total_progress": 54,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300112,
+    "task_type": "家园成长任务",
+    "desc": "领养6个幼崽",
+    "condition": "购买N个幼崽",
+    "total_progress": 6,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300113,
+    "task_type": "家园成长任务",
+    "desc": "完成6次收获",
+    "condition": "收获 N 次（主副都算）",
+    "total_progress": 6,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300114,
+    "task_type": "家园成长任务",
+    "desc": "等级提升至56级",
+    "condition": "达到牧场等级",
+    "total_progress": 56,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300115,
+    "task_type": "家园成长任务",
+    "desc": "完成6次收获",
+    "condition": "收获 N 次（主副都算）",
+    "total_progress": 6,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300116,
+    "task_type": "家园成长任务",
+    "desc": "窝升级至8级",
+    "condition": "拥有X建筑N等级",
+    "total_progress": 8,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300117,
+    "task_type": "家园成长任务",
+    "desc": "等级提升至58级",
+    "condition": "达到牧场等级",
+    "total_progress": 58,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300118,
+    "task_type": "家园成长任务",
+    "desc": "领养6个幼崽",
+    "condition": "购买N个幼崽",
+    "total_progress": 6,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300119,
+    "task_type": "家园成长任务",
+    "desc": "完成6次收获",
+    "condition": "收获 N 次（主副都算）",
+    "total_progress": 6,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300120,
+    "task_type": "家园成长任务",
+    "desc": "等级提升至60级",
+    "condition": "达到牧场等级",
+    "total_progress": 60,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300121,
+    "task_type": "家园成长任务",
+    "desc": "牧草机升至8级",
+    "condition": "拥有X建筑N等级",
+    "total_progress": 8,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300122,
+    "task_type": "家园成长任务",
+    "desc": "完成6次收获",
+    "condition": "收获 N 次（主副都算）",
+    "total_progress": 6,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300123,
+    "task_type": "家园成长任务",
+    "desc": "等级提升至62级",
+    "condition": "达到牧场等级",
+    "total_progress": 62,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300124,
+    "task_type": "家园成长任务",
+    "desc": "领养6个幼崽",
+    "condition": "购买N个幼崽",
+    "total_progress": 6,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300125,
+    "task_type": "家园成长任务",
+    "desc": "完成6次收获",
+    "condition": "收获 N 次（主副都算）",
+    "total_progress": 6,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300126,
+    "task_type": "家园成长任务",
+    "desc": "棚升至8级",
+    "condition": "拥有X建筑N等级",
+    "total_progress": 8,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300127,
+    "task_type": "家园成长任务",
+    "desc": "等级提升至64级",
+    "condition": "达到牧场等级",
+    "total_progress": 64,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300128,
+    "task_type": "家园成长任务",
+    "desc": "完成6次收获",
+    "condition": "收获 N 次（主副都算）",
+    "total_progress": 6,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300129,
+    "task_type": "家园成长任务",
+    "desc": "等级提升至66级",
+    "condition": "达到牧场等级",
+    "total_progress": 66,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300130,
+    "task_type": "家园成长任务",
+    "desc": "完成6次收获",
+    "condition": "收获 N 次（主副都算）",
+    "total_progress": 6,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300131,
+    "task_type": "家园成长任务",
+    "desc": "窝升级至9级",
+    "condition": "拥有X建筑N等级",
+    "total_progress": 9,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300132,
+    "task_type": "家园成长任务",
+    "desc": "等级提升至68级",
+    "condition": "达到牧场等级",
+    "total_progress": 68,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300133,
+    "task_type": "家园成长任务",
+    "desc": "完成6次收获",
+    "condition": "收获 N 次（主副都算）",
+    "total_progress": 6,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300134,
+    "task_type": "家园成长任务",
+    "desc": "等级提升至70级",
+    "condition": "达到牧场等级",
+    "total_progress": 70,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300135,
+    "task_type": "家园成长任务",
+    "desc": "完成6次收获",
+    "condition": "收获 N 次（主副都算）",
+    "total_progress": 6,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300136,
+    "task_type": "家园成长任务",
+    "desc": "牧草机升级至9级",
+    "condition": "拥有X建筑N等级",
+    "total_progress": 9,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300137,
+    "task_type": "家园成长任务",
+    "desc": "等级提升至72级",
+    "condition": "达到牧场等级",
+    "total_progress": 72,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300138,
+    "task_type": "家园成长任务",
+    "desc": "完成6次收获",
+    "condition": "收获 N 次（主副都算）",
+    "total_progress": 6,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300139,
+    "task_type": "家园成长任务",
+    "desc": "棚升级至9级",
+    "condition": "拥有X建筑N等级",
+    "total_progress": 9,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300140,
+    "task_type": "家园成长任务",
+    "desc": "等级提升至74级",
+    "condition": "达到牧场等级",
+    "total_progress": 74,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300141,
+    "task_type": "家园成长任务",
+    "desc": "完成6次收获",
+    "condition": "收获 N 次（主副都算）",
+    "total_progress": 6,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300142,
+    "task_type": "家园成长任务",
+    "desc": "等级提升至76级",
+    "condition": "达到牧场等级",
+    "total_progress": 76,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300143,
+    "task_type": "家园成长任务",
+    "desc": "完成6次收获",
+    "condition": "收获 N 次（主副都算）",
+    "total_progress": 6,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300144,
+    "task_type": "家园成长任务",
+    "desc": "窝升级至10级",
+    "condition": "拥有X建筑N等级",
+    "total_progress": 10,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300145,
+    "task_type": "家园成长任务",
+    "desc": "等级提升至78级",
+    "condition": "达到牧场等级",
+    "total_progress": 78,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300146,
+    "task_type": "家园成长任务",
+    "desc": "完成6次收获",
+    "condition": "收获 N 次（主副都算）",
+    "total_progress": 6,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300147,
+    "task_type": "家园成长任务",
+    "desc": "等级提升至80级",
+    "condition": "达到牧场等级",
+    "total_progress": 80,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300148,
+    "task_type": "家园成长任务",
+    "desc": "完成6次收获",
+    "condition": "收获 N 次（主副都算）",
+    "total_progress": 6,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300149,
+    "task_type": "家园成长任务",
+    "desc": "牧草机升至10级",
+    "condition": "拥有X建筑N等级",
+    "total_progress": 10,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300150,
+    "task_type": "家园成长任务",
+    "desc": "等级提升至82级",
+    "condition": "达到牧场等级",
+    "total_progress": 82,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300151,
+    "task_type": "家园成长任务",
+    "desc": "完成6次收获",
+    "condition": "收获 N 次（主副都算）",
+    "total_progress": 6,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300152,
+    "task_type": "家园成长任务",
+    "desc": "棚升至10级",
+    "condition": "拥有X建筑N等级",
+    "total_progress": 10,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300153,
+    "task_type": "家园成长任务",
+    "desc": "等级提升至84级",
+    "condition": "达到牧场等级",
+    "total_progress": 84,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300154,
+    "task_type": "家园成长任务",
+    "desc": "完成6次收获",
+    "condition": "收获 N 次（主副都算）",
+    "total_progress": 6,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300155,
+    "task_type": "家园成长任务",
+    "desc": "等级提升至86级",
+    "condition": "达到牧场等级",
+    "total_progress": 86,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300156,
+    "task_type": "家园成长任务",
+    "desc": "完成6次收获",
+    "condition": "收获 N 次（主副都算）",
+    "total_progress": 6,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300157,
+    "task_type": "家园成长任务",
+    "desc": "等级提升至88级",
+    "condition": "达到牧场等级",
+    "total_progress": 88,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300158,
+    "task_type": "家园成长任务",
+    "desc": "完成6次收获",
+    "condition": "收获 N 次（主副都算）",
+    "total_progress": 6,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300159,
+    "task_type": "家园成长任务",
+    "desc": "等级提升至90级",
+    "condition": "达到牧场等级",
+    "total_progress": 90,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 300160,
+    "task_type": "家园成长任务",
+    "desc": "完成6次收获",
+    "condition": "收获 N 次（主副都算）",
+    "total_progress": 6,
+    "group": 2001,
+    "is_show_text": 0
+  },
+  {
+    "id": 400001,
+    "task_type": "家园每日任务",
+    "desc": "完成1次生产",
+    "condition": "任意生产N次(主客态)",
+    "total_progress": 1,
+    "group": 1001,
+    "is_show_text": 0
+  },
+  {
+    "id": 400002,
+    "task_type": "家园每日任务",
+    "desc": "清理1次牧场",
+    "condition": "任意清理N次(主客态)",
+    "total_progress": 1,
+    "group": 1002,
+    "is_show_text": 0
+  },
+  {
+    "id": 400003,
+    "task_type": "家园每日任务",
+    "desc": "完成1次收获",
+    "condition": "任意收获N次(主客态)",
+    "total_progress": 1,
+    "group": 1003,
+    "is_show_text": 0
+  },
+  {
+    "id": 400004,
+    "task_type": "家园每日任务",
+    "desc": "每日登录游戏",
+    "condition": "每日登录N次",
+    "total_progress": 1,
+    "group": 1001,
+    "is_show_text": 0
+  },
+  {
+    "id": 400005,
+    "task_type": "家园每日任务",
+    "desc": "收取1次产物",
+    "condition": "任意收获N次(主客态)",
+    "total_progress": 1,
+    "group": 1002,
+    "is_show_text": 0
+  },
+  {
+    "id": 400006,
+    "task_type": "家园每日任务",
+    "desc": "在1个好友牧场进行互动",
+    "condition": "好友牧场交互N次",
+    "total_progress": 1,
+    "group": 1003,
+    "is_show_text": 0
+  },
+  {
+    "id": 500001,
+    "task_type": "餐厅成长任务",
+    "desc": "为餐厅备料5份",
+    "condition": "采购或补充食材",
+    "total_progress": 5,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500002,
+    "task_type": "餐厅成长任务",
+    "desc": "1名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500003,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至2级",
+    "condition": "达到餐厅等级",
+    "total_progress": 2,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500004,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放第3套桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 3,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500005,
+    "task_type": "餐厅成长任务",
+    "desc": "使用1次外卖",
+    "condition": "使用外卖道具",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500006,
+    "task_type": "餐厅成长任务",
+    "desc": "为餐厅备料5份",
+    "condition": "采购或补充食材",
+    "total_progress": 5,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500007,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至3级",
+    "condition": "达到餐厅等级",
+    "total_progress": 3,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500008,
+    "task_type": "餐厅成长任务",
+    "desc": "掌握2道主菜",
+    "condition": "掌握菜谱",
+    "total_progress": 2,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500009,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放第4套桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 4,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500010,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至4级",
+    "condition": "达到餐厅等级",
+    "total_progress": 4,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500011,
+    "task_type": "餐厅成长任务",
+    "desc": "3名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 3,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500012,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至5级",
+    "condition": "达到餐厅等级",
+    "total_progress": 5,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500013,
+    "task_type": "餐厅成长任务",
+    "desc": "雇佣1位员工",
+    "condition": "雇佣员工",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500014,
+    "task_type": "餐厅成长任务",
+    "desc": "掌握5级主菜",
+    "condition": "掌握X级菜谱",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500015,
+    "task_type": "餐厅成长任务",
+    "desc": "3名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 3,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500016,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放第5套桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 5,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500017,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至6级",
+    "condition": "达到餐厅等级",
+    "total_progress": 6,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500018,
+    "task_type": "餐厅成长任务",
+    "desc": "3名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 3,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500019,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至7级",
+    "condition": "达到餐厅等级",
+    "total_progress": 7,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500020,
+    "task_type": "餐厅成长任务",
+    "desc": "掌握7级主菜",
+    "condition": "掌握X级菜谱",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500021,
+    "task_type": "餐厅成长任务",
+    "desc": "4名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 4,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500022,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放第6套桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 6,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500023,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至8级",
+    "condition": "达到餐厅等级",
+    "total_progress": 8,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500024,
+    "task_type": "餐厅成长任务",
+    "desc": "4名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 4,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500025,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至9级",
+    "condition": "达到餐厅等级",
+    "total_progress": 9,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500026,
+    "task_type": "餐厅成长任务",
+    "desc": "掌握9级主菜",
+    "condition": "掌握X级菜谱",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500027,
+    "task_type": "餐厅成长任务",
+    "desc": "4名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 4,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500028,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放第7套桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 7,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500029,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至10级",
+    "condition": "达到餐厅等级",
+    "total_progress": 10,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500030,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放第2个灶台",
+    "condition": "摆放N个指定家具",
+    "total_progress": 2,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500031,
+    "task_type": "餐厅成长任务",
+    "desc": "雇佣1位员工",
+    "condition": "雇佣员工",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500032,
+    "task_type": "餐厅成长任务",
+    "desc": "5名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 5,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500033,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至11级",
+    "condition": "达到餐厅等级",
+    "total_progress": 11,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500034,
+    "task_type": "餐厅成长任务",
+    "desc": "掌握11级主菜",
+    "condition": "掌握X级菜谱",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500035,
+    "task_type": "餐厅成长任务",
+    "desc": "5名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 5,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500036,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至12级",
+    "condition": "达到餐厅等级",
+    "total_progress": 12,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500037,
+    "task_type": "餐厅成长任务",
+    "desc": "5名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 5,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500038,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放第8套桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 8,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500039,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放1张2级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500040,
+    "task_type": "餐厅成长任务",
+    "desc": "完成1次扩建",
+    "condition": "完成餐厅扩建",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500041,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至13级",
+    "condition": "达到餐厅等级",
+    "total_progress": 13,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500042,
+    "task_type": "餐厅成长任务",
+    "desc": "掌握13级主菜",
+    "condition": "掌握X级菜谱",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500043,
+    "task_type": "餐厅成长任务",
+    "desc": "6名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 6,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500044,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至14级",
+    "condition": "达到餐厅等级",
+    "total_progress": 14,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500045,
+    "task_type": "餐厅成长任务",
+    "desc": "6名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 6,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500046,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放2张2级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 2,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500047,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至15级",
+    "condition": "达到餐厅等级",
+    "total_progress": 15,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500048,
+    "task_type": "餐厅成长任务",
+    "desc": "掌握15级主菜",
+    "condition": "掌握X级菜谱",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500049,
+    "task_type": "餐厅成长任务",
+    "desc": "6名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 6,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500050,
+    "task_type": "餐厅成长任务",
+    "desc": "雇佣1位员工",
+    "condition": "雇佣员工",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500051,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放第9套桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 9,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500052,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放1个2级炉灶",
+    "condition": "摆放N个指定家具",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500053,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至16级",
+    "condition": "达到餐厅等级",
+    "total_progress": 16,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500054,
+    "task_type": "餐厅成长任务",
+    "desc": "7名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 7,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500055,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放3张2级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 3,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500056,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至17级",
+    "condition": "达到餐厅等级",
+    "total_progress": 17,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500057,
+    "task_type": "餐厅成长任务",
+    "desc": "掌握17级主菜",
+    "condition": "掌握X级菜谱",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500058,
+    "task_type": "餐厅成长任务",
+    "desc": "7名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 7,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500059,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至18级",
+    "condition": "达到餐厅等级",
+    "total_progress": 18,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500060,
+    "task_type": "餐厅成长任务",
+    "desc": "7名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 7,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500061,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放第10套桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 10,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500062,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放4张2级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 4,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500063,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至19级",
+    "condition": "达到餐厅等级",
+    "total_progress": 19,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500064,
+    "task_type": "餐厅成长任务",
+    "desc": "掌握19级主菜",
+    "condition": "掌握X级菜谱",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500065,
+    "task_type": "餐厅成长任务",
+    "desc": "8名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 8,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500066,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至20级",
+    "condition": "达到餐厅等级",
+    "total_progress": 20,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500067,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放第3个灶台",
+    "condition": "摆放N个指定家具",
+    "total_progress": 3,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500068,
+    "task_type": "餐厅成长任务",
+    "desc": "雇佣1位员工",
+    "condition": "雇佣员工",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500069,
+    "task_type": "餐厅成长任务",
+    "desc": "8名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 8,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500070,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放5张2级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 5,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500071,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至21级",
+    "condition": "达到餐厅等级",
+    "total_progress": 21,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500072,
+    "task_type": "餐厅成长任务",
+    "desc": "掌握21级主菜",
+    "condition": "掌握X级菜谱",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500073,
+    "task_type": "餐厅成长任务",
+    "desc": "8名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 8,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500074,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放第11套桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 11,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500075,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至22级",
+    "condition": "达到餐厅等级",
+    "total_progress": 22,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500076,
+    "task_type": "餐厅成长任务",
+    "desc": "9名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 9,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500077,
+    "task_type": "餐厅成长任务",
+    "desc": "完成1次扩建",
+    "condition": "完成餐厅扩建",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500078,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至23级",
+    "condition": "达到餐厅等级",
+    "total_progress": 23,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500079,
+    "task_type": "餐厅成长任务",
+    "desc": "掌握23级主菜",
+    "condition": "掌握X级菜谱",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500080,
+    "task_type": "餐厅成长任务",
+    "desc": "9名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 9,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500081,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放6张2级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 6,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500082,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至24级",
+    "condition": "达到餐厅等级",
+    "total_progress": 24,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500083,
+    "task_type": "餐厅成长任务",
+    "desc": "9名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 9,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500084,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放第12套桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 12,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500085,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至25级",
+    "condition": "达到餐厅等级",
+    "total_progress": 25,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500086,
+    "task_type": "餐厅成长任务",
+    "desc": "掌握25级主菜",
+    "condition": "掌握X级菜谱",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500087,
+    "task_type": "餐厅成长任务",
+    "desc": "10名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 10,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500088,
+    "task_type": "餐厅成长任务",
+    "desc": "雇佣1位员工",
+    "condition": "雇佣员工",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500089,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放2个2级炉灶",
+    "condition": "摆放N个指定家具",
+    "total_progress": 2,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500090,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至26级",
+    "condition": "达到餐厅等级",
+    "total_progress": 26,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500091,
+    "task_type": "餐厅成长任务",
+    "desc": "10名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 10,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500092,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放7张2级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 7,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500093,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至27级",
+    "condition": "达到餐厅等级",
+    "total_progress": 27,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500094,
+    "task_type": "餐厅成长任务",
+    "desc": "掌握27级主菜",
+    "condition": "掌握X级菜谱",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500095,
+    "task_type": "餐厅成长任务",
+    "desc": "10名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 10,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500096,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放第13套桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 13,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500097,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至28级",
+    "condition": "达到餐厅等级",
+    "total_progress": 28,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500098,
+    "task_type": "餐厅成长任务",
+    "desc": "11名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 11,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500099,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至29级",
+    "condition": "达到餐厅等级",
+    "total_progress": 29,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500100,
+    "task_type": "餐厅成长任务",
+    "desc": "掌握29级主菜",
+    "condition": "掌握X级菜谱",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500101,
+    "task_type": "餐厅成长任务",
+    "desc": "11名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 11,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500102,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放8张2级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 8,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500103,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放2张3级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 2,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500104,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至30级",
+    "condition": "达到餐厅等级",
+    "total_progress": 30,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500105,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放第4个灶台",
+    "condition": "摆放N个指定家具",
+    "total_progress": 4,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500106,
+    "task_type": "餐厅成长任务",
+    "desc": "雇佣1位员工",
+    "condition": "雇佣员工",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500107,
+    "task_type": "餐厅成长任务",
+    "desc": "11名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 11,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500108,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放第14套桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 14,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500109,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放1个3级炉灶",
+    "condition": "摆放N个指定家具",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500110,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至31级",
+    "condition": "达到餐厅等级",
+    "total_progress": 31,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500111,
+    "task_type": "餐厅成长任务",
+    "desc": "掌握31级主菜",
+    "condition": "掌握X级菜谱",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500112,
+    "task_type": "餐厅成长任务",
+    "desc": "100名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 100,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500113,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放3张3级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 3,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500114,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至32级",
+    "condition": "达到餐厅等级",
+    "total_progress": 32,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500115,
+    "task_type": "餐厅成长任务",
+    "desc": "100名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 100,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500116,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放9张2级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 9,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500117,
+    "task_type": "餐厅成长任务",
+    "desc": "完成1次扩建",
+    "condition": "完成餐厅扩建",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500118,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至33级",
+    "condition": "达到餐厅等级",
+    "total_progress": 33,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500119,
+    "task_type": "餐厅成长任务",
+    "desc": "掌握33级主菜",
+    "condition": "掌握X级菜谱",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500120,
+    "task_type": "餐厅成长任务",
+    "desc": "100名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 100,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500121,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放第15套桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 15,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500122,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放4张3级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 4,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500123,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至34级",
+    "condition": "达到餐厅等级",
+    "total_progress": 34,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500124,
+    "task_type": "餐厅成长任务",
+    "desc": "100名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 100,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500125,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至35级",
+    "condition": "达到餐厅等级",
+    "total_progress": 35,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500126,
+    "task_type": "餐厅成长任务",
+    "desc": "掌握35级主菜",
+    "condition": "掌握X级菜谱",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500127,
+    "task_type": "餐厅成长任务",
+    "desc": "雇佣1位员工",
+    "condition": "雇佣员工",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500128,
+    "task_type": "餐厅成长任务",
+    "desc": "100名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 100,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500129,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放10张2级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 10,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500130,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放3个2级炉灶",
+    "condition": "摆放N个指定家具",
+    "total_progress": 3,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500131,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放5张3级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 5,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500132,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至36级",
+    "condition": "达到餐厅等级",
+    "total_progress": 36,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500133,
+    "task_type": "餐厅成长任务",
+    "desc": "110名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 110,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500134,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放第16套桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 16,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500135,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至37级",
+    "condition": "达到餐厅等级",
+    "total_progress": 37,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500136,
+    "task_type": "餐厅成长任务",
+    "desc": "掌握37级主菜",
+    "condition": "掌握X级菜谱",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500137,
+    "task_type": "餐厅成长任务",
+    "desc": "110名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 110,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500138,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至38级",
+    "condition": "达到餐厅等级",
+    "total_progress": 38,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500139,
+    "task_type": "餐厅成长任务",
+    "desc": "110名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 110,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500140,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放11张2级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 11,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500141,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放6张3级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 6,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500142,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至39级",
+    "condition": "达到餐厅等级",
+    "total_progress": 39,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500143,
+    "task_type": "餐厅成长任务",
+    "desc": "掌握39级主菜",
+    "condition": "掌握X级菜谱",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500144,
+    "task_type": "餐厅成长任务",
+    "desc": "110名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 110,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500145,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放第17套桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 17,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500146,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至40级",
+    "condition": "达到餐厅等级",
+    "total_progress": 40,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500147,
+    "task_type": "餐厅成长任务",
+    "desc": "雇佣1位员工",
+    "condition": "雇佣员工",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500148,
+    "task_type": "餐厅成长任务",
+    "desc": "销售菜品获得金币",
+    "condition": "餐厅销售金币",
+    "total_progress": 40000,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500149,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放第5个灶台",
+    "condition": "摆放N个指定家具",
+    "total_progress": 5,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500150,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放2个3级炉灶",
+    "condition": "摆放N个指定家具",
+    "total_progress": 2,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500151,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至41级",
+    "condition": "达到餐厅等级",
+    "total_progress": 41,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500152,
+    "task_type": "餐厅成长任务",
+    "desc": "掌握41级主菜",
+    "condition": "掌握X级菜谱",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500153,
+    "task_type": "餐厅成长任务",
+    "desc": "销售菜品获得金币",
+    "condition": "餐厅销售金币",
+    "total_progress": 40000,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500154,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放12张2级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 12,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500155,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放7张3级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 7,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500156,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至42级",
+    "condition": "达到餐厅等级",
+    "total_progress": 42,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500157,
+    "task_type": "餐厅成长任务",
+    "desc": "销售菜品获得金币",
+    "condition": "餐厅销售金币",
+    "total_progress": 40000,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500158,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放第18套桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 18,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500159,
+    "task_type": "餐厅成长任务",
+    "desc": "完成1次扩建",
+    "condition": "完成餐厅扩建",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500160,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至43级",
+    "condition": "达到餐厅等级",
+    "total_progress": 43,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500161,
+    "task_type": "餐厅成长任务",
+    "desc": "掌握43级主菜",
+    "condition": "掌握X级菜谱",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500162,
+    "task_type": "餐厅成长任务",
+    "desc": "销售菜品获得金币",
+    "condition": "餐厅销售金币",
+    "total_progress": 40000,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500163,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至44级",
+    "condition": "达到餐厅等级",
+    "total_progress": 44,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500164,
+    "task_type": "餐厅成长任务",
+    "desc": "销售菜品获得金币",
+    "condition": "餐厅销售金币",
+    "total_progress": 50000,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500165,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放13张2级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 13,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500166,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放8张3级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 8,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500167,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放2张4级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 2,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500168,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至45级",
+    "condition": "达到餐厅等级",
+    "total_progress": 45,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500169,
+    "task_type": "餐厅成长任务",
+    "desc": "掌握45级主菜",
+    "condition": "掌握X级菜谱",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500170,
+    "task_type": "餐厅成长任务",
+    "desc": "雇佣1位员工",
+    "condition": "雇佣员工",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500171,
+    "task_type": "餐厅成长任务",
+    "desc": "销售菜品获得金币",
+    "condition": "餐厅销售金币",
+    "total_progress": 50000,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500172,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放第19套桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 19,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500173,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放4个2级炉灶",
+    "condition": "摆放N个指定家具",
+    "total_progress": 4,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500174,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放1个4级炉灶",
+    "condition": "摆放N个指定家具",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500175,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至46级",
+    "condition": "达到餐厅等级",
+    "total_progress": 46,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500176,
+    "task_type": "餐厅成长任务",
+    "desc": "销售菜品获得金币",
+    "condition": "餐厅销售金币",
+    "total_progress": 60000,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500177,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放3张4级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 3,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500178,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至47级",
+    "condition": "达到餐厅等级",
+    "total_progress": 47,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500179,
+    "task_type": "餐厅成长任务",
+    "desc": "掌握47级主菜",
+    "condition": "掌握X级菜谱",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500180,
+    "task_type": "餐厅成长任务",
+    "desc": "销售菜品获得金币",
+    "condition": "餐厅销售金币",
+    "total_progress": 60000,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500181,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放14张2级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 14,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500182,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放9张3级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 9,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500183,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至48级",
+    "condition": "达到餐厅等级",
+    "total_progress": 48,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500184,
+    "task_type": "餐厅成长任务",
+    "desc": "销售菜品获得金币",
+    "condition": "餐厅销售金币",
+    "total_progress": 60000,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500185,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放第20套桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 20,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500186,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放4张4级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 4,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500187,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至49级",
+    "condition": "达到餐厅等级",
+    "total_progress": 49,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500188,
+    "task_type": "餐厅成长任务",
+    "desc": "掌握49级主菜",
+    "condition": "掌握X级菜谱",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500189,
+    "task_type": "餐厅成长任务",
+    "desc": "销售菜品获得金币",
+    "condition": "餐厅销售金币",
+    "total_progress": 60000,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500190,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至50级",
+    "condition": "达到餐厅等级",
+    "total_progress": 50,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500191,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放第6个灶台",
+    "condition": "摆放N个指定家具",
+    "total_progress": 6,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500192,
+    "task_type": "餐厅成长任务",
+    "desc": "雇佣1位员工",
+    "condition": "雇佣员工",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500193,
+    "task_type": "餐厅成长任务",
+    "desc": "130名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 130,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500194,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放15张2级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 15,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500195,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放10张3级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 10,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500196,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放3个3级炉灶",
+    "condition": "摆放N个指定家具",
+    "total_progress": 3,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500197,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放5张4级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 5,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500198,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至51级",
+    "condition": "达到餐厅等级",
+    "total_progress": 51,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500199,
+    "task_type": "餐厅成长任务",
+    "desc": "掌握51级主菜",
+    "condition": "掌握X级菜谱",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500200,
+    "task_type": "餐厅成长任务",
+    "desc": "140名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 140,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500201,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放第21套桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 21,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500202,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至52级",
+    "condition": "达到餐厅等级",
+    "total_progress": 52,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500203,
+    "task_type": "餐厅成长任务",
+    "desc": "140名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 140,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500204,
+    "task_type": "餐厅成长任务",
+    "desc": "完成1次扩建",
+    "condition": "完成餐厅扩建",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500205,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至53级",
+    "condition": "达到餐厅等级",
+    "total_progress": 53,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500206,
+    "task_type": "餐厅成长任务",
+    "desc": "掌握53级主菜",
+    "condition": "掌握X级菜谱",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500207,
+    "task_type": "餐厅成长任务",
+    "desc": "140名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 140,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500208,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放16张2级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 16,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500209,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放11张3级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 11,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500210,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放6张4级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 6,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500211,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至54级",
+    "condition": "达到餐厅等级",
+    "total_progress": 54,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500212,
+    "task_type": "餐厅成长任务",
+    "desc": "140名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 140,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500213,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放第22套桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 22,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500214,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至55级",
+    "condition": "达到餐厅等级",
+    "total_progress": 55,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500215,
+    "task_type": "餐厅成长任务",
+    "desc": "掌握55级主菜",
+    "condition": "掌握X级菜谱",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500216,
+    "task_type": "餐厅成长任务",
+    "desc": "雇佣1位员工",
+    "condition": "雇佣员工",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500217,
+    "task_type": "餐厅成长任务",
+    "desc": "140名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 140,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500218,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放5个2级炉灶",
+    "condition": "摆放N个指定家具",
+    "total_progress": 5,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500219,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放2个4级炉灶",
+    "condition": "摆放N个指定家具",
+    "total_progress": 2,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500220,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至56级",
+    "condition": "达到餐厅等级",
+    "total_progress": 56,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500221,
+    "task_type": "餐厅成长任务",
+    "desc": "140名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 140,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500222,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放17张2级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 17,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500223,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放12张3级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 12,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500224,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放7张4级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 7,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500225,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至57级",
+    "condition": "达到餐厅等级",
+    "total_progress": 57,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500226,
+    "task_type": "餐厅成长任务",
+    "desc": "掌握57级主菜",
+    "condition": "掌握X级菜谱",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500227,
+    "task_type": "餐厅成长任务",
+    "desc": "150名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 150,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500228,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放第23套桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 23,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500229,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至58级",
+    "condition": "达到餐厅等级",
+    "total_progress": 58,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500230,
+    "task_type": "餐厅成长任务",
+    "desc": "150名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 150,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500231,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至59级",
+    "condition": "达到餐厅等级",
+    "total_progress": 59,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500232,
+    "task_type": "餐厅成长任务",
+    "desc": "掌握59级主菜",
+    "condition": "掌握X级菜谱",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500233,
+    "task_type": "餐厅成长任务",
+    "desc": "150名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 150,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500234,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放18张2级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 18,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500235,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放13张3级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 13,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500236,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放8张4级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 8,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500237,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放2张5级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 2,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500238,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至60级",
+    "condition": "达到餐厅等级",
+    "total_progress": 60,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500239,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放第7个灶台",
+    "condition": "摆放N个指定家具",
+    "total_progress": 7,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500240,
+    "task_type": "餐厅成长任务",
+    "desc": "雇佣1位员工",
+    "condition": "雇佣员工",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500241,
+    "task_type": "餐厅成长任务",
+    "desc": "销售菜品获得金币",
+    "condition": "餐厅销售金币",
+    "total_progress": 90000,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500242,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放第24套桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 24,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500243,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放4个3级炉灶",
+    "condition": "摆放N个指定家具",
+    "total_progress": 4,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500244,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放1个5级炉灶",
+    "condition": "摆放N个指定家具",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500245,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至61级",
+    "condition": "达到餐厅等级",
+    "total_progress": 61,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500246,
+    "task_type": "餐厅成长任务",
+    "desc": "掌握61级主菜",
+    "condition": "掌握X级菜谱",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500247,
+    "task_type": "餐厅成长任务",
+    "desc": "销售菜品获得金币",
+    "condition": "餐厅销售金币",
+    "total_progress": 100000,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500248,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放3张5级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 3,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500249,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至62级",
+    "condition": "达到餐厅等级",
+    "total_progress": 62,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500250,
+    "task_type": "餐厅成长任务",
+    "desc": "销售菜品获得金币",
+    "condition": "餐厅销售金币",
+    "total_progress": 100000,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500251,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放19张2级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 19,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500252,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放14张3级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 14,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500253,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放9张4级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 9,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500254,
+    "task_type": "餐厅成长任务",
+    "desc": "完成1次扩建",
+    "condition": "完成餐厅扩建",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500255,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至63级",
+    "condition": "达到餐厅等级",
+    "total_progress": 63,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500256,
+    "task_type": "餐厅成长任务",
+    "desc": "掌握63级主菜",
+    "condition": "掌握X级菜谱",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500257,
+    "task_type": "餐厅成长任务",
+    "desc": "销售菜品获得金币",
+    "condition": "餐厅销售金币",
+    "total_progress": 100000,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500258,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放第25套桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 25,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500259,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放4张5级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 4,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500260,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至64级",
+    "condition": "达到餐厅等级",
+    "total_progress": 64,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500261,
+    "task_type": "餐厅成长任务",
+    "desc": "销售菜品获得金币",
+    "condition": "餐厅销售金币",
+    "total_progress": 100000,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500262,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至65级",
+    "condition": "达到餐厅等级",
+    "total_progress": 65,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500263,
+    "task_type": "餐厅成长任务",
+    "desc": "掌握65级主菜",
+    "condition": "掌握X级菜谱",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500264,
+    "task_type": "餐厅成长任务",
+    "desc": "雇佣1位员工",
+    "condition": "雇佣员工",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500265,
+    "task_type": "餐厅成长任务",
+    "desc": "销售菜品获得金币",
+    "condition": "餐厅销售金币",
+    "total_progress": 120000,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500266,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放20张2级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 20,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500267,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放6个2级炉灶",
+    "condition": "摆放N个指定家具",
+    "total_progress": 6,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500268,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放15张3级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 15,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500269,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放10张4级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 10,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500270,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放3个4级炉灶",
+    "condition": "摆放N个指定家具",
+    "total_progress": 3,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500271,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放5张5级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 5,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500272,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至66级",
+    "condition": "达到餐厅等级",
+    "total_progress": 66,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500273,
+    "task_type": "餐厅成长任务",
+    "desc": "销售菜品获得金币",
+    "condition": "餐厅销售金币",
+    "total_progress": 120000,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500274,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放第26套桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 26,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500275,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至67级",
+    "condition": "达到餐厅等级",
+    "total_progress": 67,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500276,
+    "task_type": "餐厅成长任务",
+    "desc": "掌握67级主菜",
+    "condition": "掌握X级菜谱",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500277,
+    "task_type": "餐厅成长任务",
+    "desc": "销售菜品获得金币",
+    "condition": "餐厅销售金币",
+    "total_progress": 120000,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500278,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至68级",
+    "condition": "达到餐厅等级",
+    "total_progress": 68,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500279,
+    "task_type": "餐厅成长任务",
+    "desc": "销售菜品获得金币",
+    "condition": "餐厅销售金币",
+    "total_progress": 130000,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500280,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放21张2级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 21,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500281,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放16张3级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 16,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500282,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放11张4级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 11,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500283,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放6张5级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 6,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500284,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至69级",
+    "condition": "达到餐厅等级",
+    "total_progress": 69,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500285,
+    "task_type": "餐厅成长任务",
+    "desc": "掌握69级主菜",
+    "condition": "掌握X级菜谱",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500286,
+    "task_type": "餐厅成长任务",
+    "desc": "销售菜品获得金币",
+    "condition": "餐厅销售金币",
+    "total_progress": 130000,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500287,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放第27套桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 27,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500288,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至70级",
+    "condition": "达到餐厅等级",
+    "total_progress": 70,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500289,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放第8个灶台",
+    "condition": "摆放N个指定家具",
+    "total_progress": 8,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500290,
+    "task_type": "餐厅成长任务",
+    "desc": "雇佣1位员工",
+    "condition": "雇佣员工",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500291,
+    "task_type": "餐厅成长任务",
+    "desc": "170名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 170,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500292,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放5个3级炉灶",
+    "condition": "摆放N个指定家具",
+    "total_progress": 5,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500293,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放2个5级炉灶",
+    "condition": "摆放N个指定家具",
+    "total_progress": 2,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500294,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至71级",
+    "condition": "达到餐厅等级",
+    "total_progress": 71,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500295,
+    "task_type": "餐厅成长任务",
+    "desc": "掌握71级主菜",
+    "condition": "掌握X级菜谱",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500296,
+    "task_type": "餐厅成长任务",
+    "desc": "170名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 170,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500297,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放22张2级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 22,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500298,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放17张3级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 17,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500299,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放12张4级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 12,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500300,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放7张5级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 7,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500301,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至72级",
+    "condition": "达到餐厅等级",
+    "total_progress": 72,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500302,
+    "task_type": "餐厅成长任务",
+    "desc": "180名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 180,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500303,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放第28套桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 28,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500304,
+    "task_type": "餐厅成长任务",
+    "desc": "完成1次扩建",
+    "condition": "完成餐厅扩建",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500305,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至73级",
+    "condition": "达到餐厅等级",
+    "total_progress": 73,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500306,
+    "task_type": "餐厅成长任务",
+    "desc": "掌握73级主菜",
+    "condition": "掌握X级菜谱",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500307,
+    "task_type": "餐厅成长任务",
+    "desc": "180名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 180,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500308,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至74级",
+    "condition": "达到餐厅等级",
+    "total_progress": 74,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500309,
+    "task_type": "餐厅成长任务",
+    "desc": "180名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 180,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500310,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放23张2级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 23,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500311,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放18张3级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 18,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500312,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放13张4级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 13,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500313,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放8张5级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 8,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500314,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至75级",
+    "condition": "达到餐厅等级",
+    "total_progress": 75,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500315,
+    "task_type": "餐厅成长任务",
+    "desc": "掌握75级主菜",
+    "condition": "掌握X级菜谱",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500316,
+    "task_type": "餐厅成长任务",
+    "desc": "180名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 180,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500317,
+    "task_type": "餐厅成长任务",
+    "desc": "雇佣1位员工",
+    "condition": "雇佣员工",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500318,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放第29套桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 29,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500319,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放7个2级炉灶",
+    "condition": "摆放N个指定家具",
+    "total_progress": 7,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500320,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放4个4级炉灶",
+    "condition": "摆放N个指定家具",
+    "total_progress": 4,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500321,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至76级",
+    "condition": "达到餐厅等级",
+    "total_progress": 76,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500322,
+    "task_type": "餐厅成长任务",
+    "desc": "180名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 180,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500323,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至77级",
+    "condition": "达到餐厅等级",
+    "total_progress": 77,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500324,
+    "task_type": "餐厅成长任务",
+    "desc": "掌握77级主菜",
+    "condition": "掌握X级菜谱",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500325,
+    "task_type": "餐厅成长任务",
+    "desc": "180名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 180,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500326,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放24张2级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 24,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500327,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放19张3级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 19,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500328,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放14张4级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 14,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500329,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放9张5级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 9,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500330,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至78级",
+    "condition": "达到餐厅等级",
+    "total_progress": 78,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500331,
+    "task_type": "餐厅成长任务",
+    "desc": "190名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 190,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500332,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放第30套桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 30,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500333,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至79级",
+    "condition": "达到餐厅等级",
+    "total_progress": 79,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500334,
+    "task_type": "餐厅成长任务",
+    "desc": "掌握79级主菜",
+    "condition": "掌握X级菜谱",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500335,
+    "task_type": "餐厅成长任务",
+    "desc": "190名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 190,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500336,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至80级",
+    "condition": "达到餐厅等级",
+    "total_progress": 80,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500337,
+    "task_type": "餐厅成长任务",
+    "desc": "销售菜品获得金币",
+    "condition": "餐厅销售金币",
+    "total_progress": 170000,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500338,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放25张2级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 25,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500339,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放20张3级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 20,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500340,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放6个3级炉灶",
+    "condition": "摆放N个指定家具",
+    "total_progress": 6,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500341,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放15张4级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 15,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500342,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放10张5级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 10,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500343,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放3个5级炉灶",
+    "condition": "摆放N个指定家具",
+    "total_progress": 3,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500344,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至81级",
+    "condition": "达到餐厅等级",
+    "total_progress": 81,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500345,
+    "task_type": "餐厅成长任务",
+    "desc": "掌握81级主菜",
+    "condition": "掌握X级菜谱",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500346,
+    "task_type": "餐厅成长任务",
+    "desc": "销售菜品获得金币",
+    "condition": "餐厅销售金币",
+    "total_progress": 180000,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500347,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至82级",
+    "condition": "达到餐厅等级",
+    "total_progress": 82,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500348,
+    "task_type": "餐厅成长任务",
+    "desc": "销售菜品获得金币",
+    "condition": "餐厅销售金币",
+    "total_progress": 180000,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500349,
+    "task_type": "餐厅成长任务",
+    "desc": "完成1次扩建",
+    "condition": "完成餐厅扩建",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500350,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至83级",
+    "condition": "达到餐厅等级",
+    "total_progress": 83,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500351,
+    "task_type": "餐厅成长任务",
+    "desc": "掌握83级主菜",
+    "condition": "掌握X级菜谱",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500352,
+    "task_type": "餐厅成长任务",
+    "desc": "销售菜品获得金币",
+    "condition": "餐厅销售金币",
+    "total_progress": 180000,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500353,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放26张2级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 26,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500354,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放21张3级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 21,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500355,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放16张4级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 16,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500356,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放11张5级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 11,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500357,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至84级",
+    "condition": "达到餐厅等级",
+    "total_progress": 84,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500358,
+    "task_type": "餐厅成长任务",
+    "desc": "销售菜品获得金币",
+    "condition": "餐厅销售金币",
+    "total_progress": 190000,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500359,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至85级",
+    "condition": "达到餐厅等级",
+    "total_progress": 85,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500360,
+    "task_type": "餐厅成长任务",
+    "desc": "掌握85级主菜",
+    "condition": "掌握X级菜谱",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500361,
+    "task_type": "餐厅成长任务",
+    "desc": "销售菜品获得金币",
+    "condition": "餐厅销售金币",
+    "total_progress": 190000,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500362,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放8个2级炉灶",
+    "condition": "摆放N个指定家具",
+    "total_progress": 8,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500363,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放5个4级炉灶",
+    "condition": "摆放N个指定家具",
+    "total_progress": 5,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500364,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至86级",
+    "condition": "达到餐厅等级",
+    "total_progress": 86,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500365,
+    "task_type": "餐厅成长任务",
+    "desc": "销售菜品获得金币",
+    "condition": "餐厅销售金币",
+    "total_progress": 190000,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500366,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放27张2级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 27,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500367,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放22张3级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 22,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500368,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放17张4级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 17,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500369,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放12张5级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 12,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500370,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至87级",
+    "condition": "达到餐厅等级",
+    "total_progress": 87,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500371,
+    "task_type": "餐厅成长任务",
+    "desc": "掌握87级主菜",
+    "condition": "掌握X级菜谱",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500372,
+    "task_type": "餐厅成长任务",
+    "desc": "销售菜品获得金币",
+    "condition": "餐厅销售金币",
+    "total_progress": 200000,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500373,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至88级",
+    "condition": "达到餐厅等级",
+    "total_progress": 88,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500374,
+    "task_type": "餐厅成长任务",
+    "desc": "销售菜品获得金币",
+    "condition": "餐厅销售金币",
+    "total_progress": 200000,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500375,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至89级",
+    "condition": "达到餐厅等级",
+    "total_progress": 89,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500376,
+    "task_type": "餐厅成长任务",
+    "desc": "掌握89级主菜",
+    "condition": "掌握X级菜谱",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500377,
+    "task_type": "餐厅成长任务",
+    "desc": "销售菜品获得金币",
+    "condition": "餐厅销售金币",
+    "total_progress": 200000,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500378,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放28张2级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 28,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500379,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放23张3级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 23,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500380,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放18张4级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 18,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500381,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放13张5级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 13,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500382,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至90级",
+    "condition": "达到餐厅等级",
+    "total_progress": 90,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500383,
+    "task_type": "餐厅成长任务",
+    "desc": "190名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 190,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500384,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放7个3级炉灶",
+    "condition": "摆放N个指定家具",
+    "total_progress": 7,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500385,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放4个5级炉灶",
+    "condition": "摆放N个指定家具",
+    "total_progress": 4,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500386,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至91级",
+    "condition": "达到餐厅等级",
+    "total_progress": 91,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500387,
+    "task_type": "餐厅成长任务",
+    "desc": "掌握91级主菜",
+    "condition": "掌握X级菜谱",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500388,
+    "task_type": "餐厅成长任务",
+    "desc": "190名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 190,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500389,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至92级",
+    "condition": "达到餐厅等级",
+    "total_progress": 92,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500390,
+    "task_type": "餐厅成长任务",
+    "desc": "190名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 190,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500391,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放29张2级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 29,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500392,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放24张3级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 24,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500393,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放19张4级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 19,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500394,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放14张5级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 14,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500395,
+    "task_type": "餐厅成长任务",
+    "desc": "完成1次扩建",
+    "condition": "完成餐厅扩建",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500396,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至93级",
+    "condition": "达到餐厅等级",
+    "total_progress": 93,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500397,
+    "task_type": "餐厅成长任务",
+    "desc": "掌握93级主菜",
+    "condition": "掌握X级菜谱",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500398,
+    "task_type": "餐厅成长任务",
+    "desc": "190名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 190,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500399,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至94级",
+    "condition": "达到餐厅等级",
+    "total_progress": 94,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500400,
+    "task_type": "餐厅成长任务",
+    "desc": "190名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 190,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500401,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至95级",
+    "condition": "达到餐厅等级",
+    "total_progress": 95,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500402,
+    "task_type": "餐厅成长任务",
+    "desc": "掌握95级主菜",
+    "condition": "掌握X级菜谱",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500403,
+    "task_type": "餐厅成长任务",
+    "desc": "190名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 190,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500404,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放30张2级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 30,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500405,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放25张3级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 25,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500406,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放20张4级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 20,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500407,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放6个4级炉灶",
+    "condition": "摆放N个指定家具",
+    "total_progress": 6,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500408,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放15张5级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 15,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500409,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至96级",
+    "condition": "达到餐厅等级",
+    "total_progress": 96,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500410,
+    "task_type": "餐厅成长任务",
+    "desc": "190名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 190,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500411,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至97级",
+    "condition": "达到餐厅等级",
+    "total_progress": 97,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500412,
+    "task_type": "餐厅成长任务",
+    "desc": "掌握97级主菜",
+    "condition": "掌握X级菜谱",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500413,
+    "task_type": "餐厅成长任务",
+    "desc": "190名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 190,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500414,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至98级",
+    "condition": "达到餐厅等级",
+    "total_progress": 98,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500415,
+    "task_type": "餐厅成长任务",
+    "desc": "190名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 190,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500416,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放26张3级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 26,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500417,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放21张4级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 21,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500418,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放16张5级桌椅",
+    "condition": "摆放N个指定家具",
+    "total_progress": 16,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500419,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至99级",
+    "condition": "达到餐厅等级",
+    "total_progress": 99,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500420,
+    "task_type": "餐厅成长任务",
+    "desc": "掌握99级主菜",
+    "condition": "掌握X级菜谱",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500421,
+    "task_type": "餐厅成长任务",
+    "desc": "190名顾客完成用餐",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 190,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500422,
+    "task_type": "餐厅成长任务",
+    "desc": "餐厅提升至100级",
+    "condition": "达到餐厅等级",
+    "total_progress": 100,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500423,
+    "task_type": "餐厅成长任务",
+    "desc": "销售菜品获得金币",
+    "condition": "餐厅销售金币",
+    "total_progress": 240000,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500424,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放8个3级炉灶",
+    "condition": "摆放N个指定家具",
+    "total_progress": 8,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500425,
+    "task_type": "餐厅成长任务",
+    "desc": "摆放5个5级炉灶",
+    "condition": "摆放N个指定家具",
+    "total_progress": 5,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 500426,
+    "task_type": "餐厅成长任务",
+    "desc": "完成1次扩建",
+    "condition": "完成餐厅扩建",
+    "total_progress": 1,
+    "group": null,
+    "is_show_text": 0
+  },
+  {
+    "id": 600001,
+    "task_type": "餐厅每日任务",
+    "desc": "进入自家餐厅",
+    "condition": "进入餐厅",
+    "total_progress": 1,
+    "group": 3001,
+    "is_show_text": 0
+  },
+  {
+    "id": 600002,
+    "task_type": "餐厅每日任务",
+    "desc": "接待5名顾客",
+    "condition": "完成餐厅销售N单",
+    "total_progress": 5,
+    "group": 3002,
+    "is_show_text": 0
+  },
+  {
+    "id": 600003,
+    "task_type": "餐厅每日任务",
+    "desc": "在好友餐厅进行1次互动",
+    "condition": "好友餐厅互动",
+    "total_progress": 1,
+    "group": 3003,
+    "is_show_text": 0
+  }
+]

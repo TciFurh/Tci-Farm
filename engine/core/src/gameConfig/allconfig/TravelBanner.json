@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "cond_type": 1,
+    "cond_param": 3600,
+    "priority": 10,
+    "text": "宠物出发1小时内可发起同游",
+    "show_mode": 2,
+    "scroll_speed": 60,
+    "loop_gap": 3
+  },
+  {
+    "id": 2,
+    "cond_type": 1,
+    "cond_param": 3600,
+    "priority": 10,
+    "text": "同游可以获得探险经验加成",
+    "show_mode": 2,
+    "scroll_speed": 60,
+    "loop_gap": 3
+  },
+  {
+    "id": 3,
+    "cond_type": 1,
+    "cond_param": 3600,
+    "priority": 10,
+    "text": "同游时日记会记录两只狗狗的趣事哦",
+    "show_mode": 2,
+    "scroll_speed": 60,
+    "loop_gap": 3
+  },
+  {
+    "id": 4,
+    "cond_type": 2,
+    "cond_param": 3600,
+    "priority": 20,
+    "text": "狗狗有概率带回明信片和文创藏品",
+    "show_mode": 2,
+    "scroll_speed": 60,
+    "loop_gap": 3
+  },
+  {
+    "id": 5,
+    "cond_type": 2,
+    "cond_param": 3600,
+    "priority": 20,
+    "text": "狗狗有概率会给主人寄信哦",
+    "show_mode": 2,
+    "scroll_speed": 60,
+    "loop_gap": 3
+  },
+  {
+    "id": 6,
+    "cond_type": 2,
+    "cond_param": 3600,
+    "priority": 20,
+    "text": "食物的数量决定了出行的时间",
+    "show_mode": 2,
+    "scroll_speed": 60,
+    "loop_gap": 3
+  },
+  {
+    "id": 7,
+    "cond_type": 2,
+    "cond_param": 3600,
+    "priority": 20,
+    "text": "食物品质越高旅行伴手礼越丰富",
+    "show_mode": 2,
+    "scroll_speed": 60,
+    "loop_gap": 3
+  },
+  {
+    "id": 8,
+    "cond_type": 2,
+    "cond_param": 3600,
+    "priority": 20,
+    "text": "带上玩具的狗狗会遇到趣事",
+    "show_mode": 2,
+    "scroll_speed": 60,
+    "loop_gap": 3
+  }
+]

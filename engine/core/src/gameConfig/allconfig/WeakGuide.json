@@ -1,0 +1,225 @@
+[
+  {
+    "id": 100,
+    "version": null,
+    "trigger": "open",
+    "GuideType": 1,
+    "param": null,
+    "stepIds": [
+      1
+    ]
+  },
+  {
+    "id": 101,
+    "version": null,
+    "trigger": "open",
+    "GuideType": 1,
+    "param": null,
+    "stepIds": [
+      2
+    ]
+  },
+  {
+    "id": 102,
+    "version": null,
+    "trigger": "open",
+    "GuideType": 1,
+    "param": null,
+    "stepIds": [
+      3
+    ],
+    "check": null
+  },
+  {
+    "id": 103,
+    "version": null,
+    "trigger": null,
+    "GuideType": 2,
+    "param": null,
+    "stepIds": null,
+    "check": null,
+    "title": "神奇变异，惊喜连连",
+    "icon": "gui/texture/icon/img_mutationWeakGuide_v2/spriteFrame",
+    "subTitle": null,
+    "desc": "作物生长过程中有概率发生变异，令作物产量更高，售价翻倍。每一次变异都是一次幸运暴击！"
+  },
+  {
+    "id": 104,
+    "version": null,
+    "trigger": null,
+    "GuideType": 0
+  },
+  {
+    "id": 105,
+    "version": null,
+    "trigger": "open",
+    "GuideType": 4,
+    "param": null,
+    "stepIds": [
+      1
+    ]
+  },
+  {
+    "id": 106,
+    "version": null,
+    "trigger": "open",
+    "GuideType": 3
+  },
+  {
+    "id": 107,
+    "version": null,
+    "trigger": "open",
+    "GuideType": 5,
+    "param": null,
+    "stepIds": [
+      4
+    ]
+  },
+  {
+    "id": 108,
+    "version": null,
+    "trigger": "open",
+    "GuideType": 6,
+    "param": null,
+    "stepIds": [
+      1
+    ],
+    "check": null,
+    "title": "虫草常在，好友相伴",
+    "icon": "gui/texture/weakGuide/icon_interactiveWeakGuide/spriteFrame",
+    "subTitle": null,
+    "desc": "每天都可以获得虫、草，快去好友家使坏试试吧！"
+  },
+  {
+    "id": 109,
+    "version": null,
+    "trigger": "open",
+    "GuideType": 7,
+    "param": null,
+    "stepIds": [
+      5
+    ]
+  },
+  {
+    "id": 110,
+    "version": null,
+    "trigger": "open",
+    "GuideType": 8,
+    "param": null,
+    "stepIds": [
+      1
+    ]
+  },
+  {
+    "id": 111,
+    "version": null,
+    "trigger": "open",
+    "GuideType": 9,
+    "param": null,
+    "stepIds": [
+      5
+    ]
+  },
+  {
+    "id": 112,
+    "version": null,
+    "trigger": "open",
+    "GuideType": 9,
+    "param": null,
+    "stepIds": [
+      1
+    ]
+  },
+  {
+    "id": 113,
+    "version": null,
+    "trigger": "open",
+    "GuideType": 9,
+    "param": null,
+    "stepIds": [
+      1
+    ]
+  },
+  {
+    "id": 114,
+    "version": null,
+    "trigger": "open",
+    "GuideType": 9,
+    "param": null,
+    "stepIds": [
+      1
+    ]
+  },
+  {
+    "id": 115,
+    "version": null,
+    "trigger": "open",
+    "GuideType": 9,
+    "param": null,
+    "stepIds": [
+      1
+    ]
+  },
+  {
+    "id": 116,
+    "version": null,
+    "trigger": "open",
+    "GuideType": 9,
+    "param": null,
+    "stepIds": [
+      1
+    ]
+  },
+  {
+    "id": 117,
+    "version": null,
+    "trigger": "open",
+    "GuideType": 9,
+    "param": null,
+    "stepIds": [
+      1
+    ]
+  },
+  {
+    "id": 118,
+    "version": null,
+    "trigger": "open",
+    "GuideType": 10,
+    "param": null,
+    "stepIds": [
+      5
+    ]
+  },
+  {
+    "id": 119,
+    "version": null,
+    "trigger": "open",
+    "GuideType": 11,
+    "param": null,
+    "stepIds": [
+      1
+    ]
+  },
+  {
+    "id": 120,
+    "version": null,
+    "trigger": "open",
+    "GuideType": 12,
+    "param": null,
+    "stepIds": [
+      1
+    ]
+  },
+  {
+    "id": 900,
+    "version": null,
+    "trigger": "open",
+    "GuideType": 99
+  },
+  {
+    "id": 901,
+    "version": null,
+    "trigger": "open",
+    "GuideType": 100
+  }
+]

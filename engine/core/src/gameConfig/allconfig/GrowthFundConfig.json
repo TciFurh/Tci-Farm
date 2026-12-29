@@ -1,0 +1,17 @@
+[
+  {
+    "activity_id": 2026110103,
+    "convert_factor_bp": null,
+    "exp_per_diamond": 12
+  },
+  {
+    "activity_id": 2026122501,
+    "convert_factor_bp": 10000,
+    "exp_per_diamond": 10
+  },
+  {
+    "activity_id": 2026123001,
+    "convert_factor_bp": 10000,
+    "exp_per_diamond": 10
+  }
+]

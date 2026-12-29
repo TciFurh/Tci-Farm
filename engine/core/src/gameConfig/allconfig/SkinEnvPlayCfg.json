@@ -1,0 +1,263 @@
+[
+  {
+    "id": 1,
+    "skin_id": 201008,
+    "environment_id": 1,
+    "enter_play_id": 109,
+    "exit_play_id": 110,
+    "is_active": true,
+    "environment_idle": 111
+  },
+  {
+    "id": 2,
+    "skin_id": 202007,
+    "environment_id": 1,
+    "enter_play_id": 109,
+    "exit_play_id": 110,
+    "is_active": true,
+    "environment_idle": 111
+  },
+  {
+    "id": 3,
+    "skin_id": 203008,
+    "environment_id": 1,
+    "enter_play_id": 109,
+    "exit_play_id": 110,
+    "is_active": true,
+    "environment_idle": 111
+  },
+  {
+    "id": 4,
+    "skin_id": 205007,
+    "environment_id": 1,
+    "enter_play_id": 109,
+    "exit_play_id": 110,
+    "is_active": true,
+    "environment_idle": 111
+  },
+  {
+    "id": 5,
+    "skin_id": 206007,
+    "environment_id": 1,
+    "enter_play_id": 109,
+    "exit_play_id": 110,
+    "is_active": true,
+    "environment_idle": 111
+  },
+  {
+    "id": 6,
+    "skin_id": 207008,
+    "environment_id": 1,
+    "enter_play_id": 109,
+    "exit_play_id": 110,
+    "is_active": true,
+    "environment_idle": 111
+  },
+  {
+    "id": 7,
+    "skin_id": 208008,
+    "environment_id": 1,
+    "enter_play_id": 109,
+    "exit_play_id": 110,
+    "is_active": true,
+    "environment_idle": 111
+  },
+  {
+    "id": 8,
+    "skin_id": 201009,
+    "environment_id": 1,
+    "enter_play_id": 109,
+    "exit_play_id": 110,
+    "is_active": true,
+    "environment_idle": 111
+  },
+  {
+    "id": 9,
+    "skin_id": 202008,
+    "environment_id": 1,
+    "enter_play_id": 109,
+    "exit_play_id": 110,
+    "is_active": true,
+    "environment_idle": 111
+  },
+  {
+    "id": 10,
+    "skin_id": 203009,
+    "environment_id": 1,
+    "enter_play_id": 109,
+    "exit_play_id": 110,
+    "is_active": true,
+    "environment_idle": 111
+  },
+  {
+    "id": 11,
+    "skin_id": 205008,
+    "environment_id": 1,
+    "enter_play_id": 109,
+    "exit_play_id": 110,
+    "is_active": true,
+    "environment_idle": 111
+  },
+  {
+    "id": 12,
+    "skin_id": 206008,
+    "environment_id": 1,
+    "enter_play_id": 109,
+    "exit_play_id": 110,
+    "is_active": true,
+    "environment_idle": 111
+  },
+  {
+    "id": 13,
+    "skin_id": 207009,
+    "environment_id": 1,
+    "enter_play_id": 109,
+    "exit_play_id": 110,
+    "is_active": true,
+    "environment_idle": 111
+  },
+  {
+    "id": 14,
+    "skin_id": 208009,
+    "environment_id": 1,
+    "enter_play_id": 109,
+    "exit_play_id": 110,
+    "is_active": true,
+    "environment_idle": 111
+  },
+  {
+    "id": 15,
+    "skin_id": 201011,
+    "environment_id": 1,
+    "enter_play_id": 109,
+    "exit_play_id": 110,
+    "is_active": true,
+    "environment_idle": 111
+  },
+  {
+    "id": 16,
+    "skin_id": 202010,
+    "environment_id": 1,
+    "enter_play_id": 109,
+    "exit_play_id": 110,
+    "is_active": true,
+    "environment_idle": 111
+  },
+  {
+    "id": 17,
+    "skin_id": 203011,
+    "environment_id": 1,
+    "enter_play_id": 109,
+    "exit_play_id": 110,
+    "is_active": true,
+    "environment_idle": 111
+  },
+  {
+    "id": 18,
+    "skin_id": 205010,
+    "environment_id": 1,
+    "enter_play_id": 109,
+    "exit_play_id": 110,
+    "is_active": true,
+    "environment_idle": 111
+  },
+  {
+    "id": 19,
+    "skin_id": 206010,
+    "environment_id": 1,
+    "enter_play_id": 109,
+    "exit_play_id": 110,
+    "is_active": true,
+    "environment_idle": 111
+  },
+  {
+    "id": 20,
+    "skin_id": 207011,
+    "environment_id": 1,
+    "enter_play_id": 109,
+    "exit_play_id": 110,
+    "is_active": true,
+    "environment_idle": 111
+  },
+  {
+    "id": 21,
+    "skin_id": 208011,
+    "environment_id": 1,
+    "enter_play_id": 109,
+    "exit_play_id": 110,
+    "is_active": true,
+    "environment_idle": 111
+  },
+  {
+    "id": 22,
+    "skin_id": 201014,
+    "environment_id": 1,
+    "enter_play_id": 109,
+    "exit_play_id": 110,
+    "is_active": true,
+    "environment_idle": 111
+  },
+  {
+    "id": 23,
+    "skin_id": 202014,
+    "environment_id": 1,
+    "enter_play_id": 109,
+    "exit_play_id": 110,
+    "is_active": true,
+    "environment_idle": 111
+  },
+  {
+    "id": 24,
+    "skin_id": 203014,
+    "environment_id": 1,
+    "enter_play_id": 109,
+    "exit_play_id": 110,
+    "is_active": true,
+    "environment_idle": 111
+  },
+  {
+    "id": 25,
+    "skin_id": 205014,
+    "environment_id": 1,
+    "enter_play_id": 109,
+    "exit_play_id": 110,
+    "is_active": true,
+    "environment_idle": 111
+  },
+  {
+    "id": 26,
+    "skin_id": 206014,
+    "environment_id": 1,
+    "enter_play_id": 109,
+    "exit_play_id": 110,
+    "is_active": true,
+    "environment_idle": 111
+  },
+  {
+    "id": 27,
+    "skin_id": 207014,
+    "environment_id": 1,
+    "enter_play_id": 109,
+    "exit_play_id": 110,
+    "is_active": true,
+    "environment_idle": 111
+  },
+  {
+    "id": 28,
+    "skin_id": 208014,
+    "environment_id": 1,
+    "enter_play_id": 109,
+    "exit_play_id": 110,
+    "is_active": true,
+    "environment_idle": 111
+  },
+  {
+    "id": 29,
+    "skin_id": 209003,
+    "environment_id": 1,
+    "enter_play_id": 109,
+    "exit_play_id": 110,
+    "is_active": true,
+    "environment_idle": 111
+  }
+]

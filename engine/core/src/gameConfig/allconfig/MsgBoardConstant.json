@@ -1,0 +1,53 @@
+[
+  {
+    "key": "DEFAULT_MESSAGE_LOAD_COUNT",
+    "desc": "默认加载留言数量 - 页面初始化时加载的留言条数",
+    "int_val": 10
+  },
+  {
+    "key": "SINGLE_MESSAGE_LOAD_COUNT",
+    "desc": "单次加载留言数量 - 点击\"加载更多\"时每次加载的留言条数",
+    "int_val": 50
+  },
+  {
+    "key": "MAX_MESSAGE_CONTENT_LENGTH",
+    "desc": "留言内容最大长度（字符数）",
+    "int_val": 50
+  },
+  {
+    "key": "MAX_WELCOME_MESSAGE_LENGTH",
+    "desc": "欢迎语最大长度（字符数）",
+    "int_val": 20
+  },
+  {
+    "key": "DEFAULT_WELCOME_MESSAGE",
+    "desc": "默认欢迎语文案（主人未设置时展示）",
+    "int_val": 0,
+    "str_val": "田园闲居，作物渐熟，欢迎常来串门照料~"
+  },
+  {
+    "key": "DEFAULT_NOTIFICATION_COUNT",
+    "desc": "默认通知数量 - 页面初始化时加载的通知条数",
+    "int_val": 10
+  },
+  {
+    "key": "SINGLE_NOTIFICATION_LOAD_COUNT",
+    "desc": "单次加载数量 - 通知列表点击\"加载更多\"时每次加载的条数",
+    "int_val": 50
+  },
+  {
+    "key": "ENABLE_FRIEND_ONLY",
+    "desc": "是否开启\"仅好友可留言\"校验，1=开 0=关",
+    "int_val": 1
+  },
+  {
+    "key": "POST_MESSAGE_DAILY_LIMIT",
+    "desc": "每日留言上限（0=关闭限流，默认100）",
+    "int_val": 100
+  },
+  {
+    "key": "POST_MESSAGE_MINUTE_LIMIT",
+    "desc": "每分钟留言上限（0=关闭限流，默认20）",
+    "int_val": 20
+  }
+]

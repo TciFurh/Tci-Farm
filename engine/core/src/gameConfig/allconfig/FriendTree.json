@@ -1,0 +1,127 @@
+[
+  {
+    "level": 1,
+    "process": 0,
+    "friend_condition": null,
+    "friend_help": null,
+    "help_reward": null,
+    "help_cost": null,
+    "daily_reward": "1013:5",
+    "share_times": 2,
+    "share_reward": "1013:5"
+  },
+  {
+    "level": 2,
+    "process": 20,
+    "friend_condition": null,
+    "friend_help": 1,
+    "help_reward": "100004:2;90004:1",
+    "help_cost": "1001:10000",
+    "daily_reward": "1013:5",
+    "share_times": 2,
+    "share_reward": "1013:5"
+  },
+  {
+    "level": 3,
+    "process": 80,
+    "friend_condition": null,
+    "friend_help": 2,
+    "help_reward": "100004:2;90004:1",
+    "help_cost": "1001:10000",
+    "daily_reward": "1013:5",
+    "share_times": 2,
+    "share_reward": "1013:5"
+  },
+  {
+    "level": 4,
+    "process": 150,
+    "friend_condition": null,
+    "friend_help": 3,
+    "help_reward": "100004:2;90004:1",
+    "help_cost": "1001:10000",
+    "daily_reward": "1013:10",
+    "share_times": 5,
+    "share_reward": "1013:20"
+  },
+  {
+    "level": 5,
+    "process": 800,
+    "friend_condition": null,
+    "friend_help": 5,
+    "help_reward": "100004:2;90004:1",
+    "help_cost": "1001:10000",
+    "daily_reward": "1013:20",
+    "share_times": 7,
+    "share_reward": "1013:40"
+  },
+  {
+    "level": 6,
+    "process": 2000,
+    "friend_condition": {
+      "level": 6,
+      "num": 2
+    },
+    "friend_help": 5,
+    "help_reward": "100004:2;90004:1",
+    "help_cost": "1001:10000",
+    "daily_reward": "1013:30",
+    "share_times": 9,
+    "share_reward": "1013:80"
+  },
+  {
+    "level": 7,
+    "process": 4000,
+    "friend_condition": {
+      "level": 7,
+      "num": 2
+    },
+    "friend_help": 5,
+    "help_reward": "100004:2;90004:1",
+    "help_cost": "1001:10000",
+    "daily_reward": "1013:40",
+    "share_times": 11,
+    "share_reward": "1013:110"
+  },
+  {
+    "level": 8,
+    "process": 10000,
+    "friend_condition": {
+      "level": 8,
+      "num": 2
+    },
+    "friend_help": 5,
+    "help_reward": "100004:2;90004:1",
+    "help_cost": "1001:10000",
+    "daily_reward": "1013:50",
+    "share_times": 13,
+    "share_reward": "1013:160"
+  },
+  {
+    "level": 9,
+    "process": 24000,
+    "friend_condition": {
+      "level": 9,
+      "num": 2
+    },
+    "friend_help": 5,
+    "help_reward": "100004:2;90004:1",
+    "help_cost": "1001:10000",
+    "daily_reward": "1013:60",
+    "share_times": 15,
+    "share_reward": "1013:210"
+  },
+  {
+    "level": 10,
+    "process": 40000,
+    "friend_condition": {
+      "level": 9,
+      "num": 5
+    },
+    "friend_help": 5,
+    "help_reward": "100004:2;90004:1",
+    "help_cost": "1001:10000",
+    "daily_reward": "1013:70",
+    "share_times": 17,
+    "share_reward": "1013:280"
+  }
+]

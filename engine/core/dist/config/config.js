@@ -2,12 +2,12 @@
 Object.defineProperty(exports, "__esModule", { value: true });
 // ============ 设备预设 ============
 // clientVersion 由 CONFIG.clientVersion 动态获取，不写死在预设中
-// QQ 客户端最新版本：1.17.0.6_20261117（2026-11-24 更新）
-const DEFAULT_CLIENT_VERSION = '1.17.0.6_20261117';
-const DEFAULT_CLIENT_VERSION_UPDATED_AT = 1795520814053;
+// QQ 客户端最新版本：1.19.0.8_20261228（2026-12-29 更新）
+const DEFAULT_CLIENT_VERSION = '1.19.0.8_20261228';
+const DEFAULT_CLIENT_VERSION_UPDATED_AT = 1798573652279;
 // Independently verified from the official WeChat package 82 configuration on 2026-11-17.
-const DEFAULT_WX_CLIENT_VERSION = '1.17.0.4_20261117';
-const DEFAULT_WX_CLIENT_VERSION_UPDATED_AT = 1794891946317;
+const DEFAULT_WX_CLIENT_VERSION = '1.18.2.25_20261218';
+const DEFAULT_WX_CLIENT_VERSION_UPDATED_AT = 1798573652279;
 const DEFAULT_TIME_ZONE = 'Asia/Shanghai';
 function resolveClientVersion(savedVersion, savedUpdatedAt, platform = 'qq') {
     const isWechat = ['wx', 'wechat'].includes(platform);

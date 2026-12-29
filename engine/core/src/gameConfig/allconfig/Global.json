@@ -1,0 +1,456 @@
+[
+  {
+    "key": "MAX_BAG_GRID_NUM",
+    "desc": "背包最大格子数",
+    "int_val": 210,
+    "int_arr_val": null,
+    "str_val": null
+  },
+  {
+    "key": "DEFAULT_NICK_NAME",
+    "desc": "默认玩家昵称",
+    "int_val": null,
+    "int_arr_val": null,
+    "str_val": "小小农夫"
+  },
+  {
+    "key": "MAX_STEAL_PERCENT",
+    "desc": "最大摘菜果实比例",
+    "int_val": 30,
+    "int_arr_val": null,
+    "str_val": null
+  },
+  {
+    "key": "MAX_PLANT_DRY_NUM",
+    "desc": "每个植物同时最多干裂个数",
+    "int_val": 1,
+    "int_arr_val": null,
+    "str_val": null
+  },
+  {
+    "key": "MAX_PLANT_WEEDS_NUM",
+    "desc": "每个植物同时最多杂草个数",
+    "int_val": 1,
+    "int_arr_val": null,
+    "str_val": null
+  },
+  {
+    "key": "MAX_PLANT_INSECTS_NUM",
+    "desc": "每个植物同时最多害虫个数",
+    "int_val": 1,
+    "int_arr_val": null,
+    "str_val": null
+  },
+  {
+    "key": "NEW_QI_PAO_HIDE_TIME",
+    "desc": "新好友气泡隐藏时间（单位s）",
+    "int_val": 120,
+    "int_arr_val": null,
+    "str_val": null
+  },
+  {
+    "key": "UI_ACTIVATION_DWELL_TIME",
+    "desc": "UI 界面打开的停留时间（单位s）",
+    "int_val": 1,
+    "int_arr_val": null,
+    "str_val": null
+  },
+  {
+    "key": "MUSIC_DEFAULT",
+    "desc": "背景音乐默认开关：1开 0关",
+    "int_val": 1,
+    "int_arr_val": null,
+    "str_val": null
+  },
+  {
+    "key": "MAX_STEAL_TIEMS_NUM",
+    "desc": "每个植物被摘次数上限",
+    "int_val": 500,
+    "int_arr_val": null,
+    "str_val": null
+  },
+  {
+    "key": "MAX_INORG_FERT_TIEMS_NUM",
+    "desc": "每个植物最多使用无机化肥次数",
+    "int_val": 1,
+    "int_arr_val": null,
+    "str_val": null
+  },
+  {
+    "key": "MAX_SLICE_HARVEST_TIEMS",
+    "desc": "每个植物最多切水果收获次数",
+    "int_val": 4,
+    "int_arr_val": null,
+    "str_val": null
+  },
+  {
+    "key": "FARM_SINGLE_OPERATION_INTERVAL",
+    "desc": "一键扫荡时间间隔（毫秒）",
+    "int_val": 100,
+    "int_arr_val": null,
+    "str_val": null
+  },
+  {
+    "key": "PLANT_BATCH_OPERATION_LEVEL",
+    "desc": "一键扫荡种植等级限制",
+    "int_val": 1,
+    "int_arr_val": null,
+    "str_val": null
+  },
+  {
+    "key": "MUTAN_COLOR_MULS",
+    "desc": "变异色值倍率分段数组",
+    "int_val": null,
+    "int_arr_val": null,
+    "str_val": "[0,1,100,1000,5000]"
+  },
+  {
+    "key": "MUTANT_MAXNUM",
+    "desc": "作物变异数量基础上限",
+    "int_val": 4,
+    "int_arr_val": null,
+    "str_val": null
+  },
+  {
+    "key": "WX_APPLY_LIMIT",
+    "desc": "微信好友申请上限",
+    "int_val": 100,
+    "int_arr_val": null,
+    "str_val": null
+  },
+  {
+    "key": "QQ_VIP_AVATAR_FRAME_ITEM_ID",
+    "desc": "QQ会员头像框道具ID",
+    "int_val": 2120,
+    "int_arr_val": null,
+    "str_val": null
+  },
+  {
+    "key": "QQ_VIP_SKIN_ITEM_IDS",
+    "desc": "QQ会员装扮道具ID",
+    "int_val": null,
+    "int_arr_val": null,
+    "str_val": "201004,202003,203004,205003,206003,207004,208004"
+  },
+  {
+    "key": "QQ_VIP_DAILY_GIFT_REWARDS",
+    "desc": "QQ会员每日礼包",
+    "int_val": null,
+    "int_arr_val": null,
+    "str_val": "80011:5,101301:1,101302:1"
+  },
+  {
+    "key": "VISITOR1",
+    "desc": "离线记录提示语1",
+    "int_val": null,
+    "int_arr_val": null,
+    "str_val": "您的好友摘走了部分作物，快去收菜吧！"
+  },
+  {
+    "key": "VISITOR2",
+    "desc": "离线记录提示语2",
+    "int_val": null,
+    "int_arr_val": null,
+    "str_val": "您的好友帮忙把作物照料的很好，快去看看吧！"
+  },
+  {
+    "key": "VISITOR3",
+    "desc": "离线记录提示语3",
+    "int_val": null,
+    "int_arr_val": null,
+    "str_val": "您的农场来了一群捣蛋鬼！带上虫草去回访他们吧~"
+  },
+  {
+    "key": "FRIEND_BLOCK_TIP1",
+    "desc": "黑名单拉黑确认框提示",
+    "int_val": null,
+    "int_arr_val": null,
+    "str_val": "<b><size=28>确定拉黑<color=#72b138>{0}</color>吗？</size>\n<size=24><color=#aa8063>(拉黑后将解除<color=#EB9021>游戏好友</color>关系，对方无法再次添加你为好友，可在<color=#EB9021>设置-黑名单列表</color>解除拉黑)</color></size></b>"
+  },
+  {
+    "key": "FRIEND_BLOCK_TIP2",
+    "desc": "黑名单拉黑成功提示",
+    "int_val": null,
+    "int_arr_val": null,
+    "str_val": "成功将{0}列入黑名单"
+  },
+  {
+    "key": "FRIEND_BLOCK_TIP3",
+    "desc": "黑名单解除成功提示",
+    "int_val": null,
+    "int_arr_val": null,
+    "str_val": "成功将{0}移出黑名单"
+  },
+  {
+    "key": "FRIEND_BLOCK_TIP4",
+    "desc": "边界情况提示（拉黑好友提示）",
+    "int_val": null,
+    "int_arr_val": null,
+    "str_val": "你已被对方加入黑名单，将自动离开！"
+  },
+  {
+    "key": "FRIEND_BLOCK_TIP5",
+    "desc": "边界情况提示（拉黑好友提示）",
+    "int_val": null,
+    "int_arr_val": null,
+    "str_val": "对方不是你的好友，无法拜访！"
+  },
+  {
+    "key": "FRIEND_DETELE_TIP1",
+    "desc": "好友删除确认框提示",
+    "int_val": null,
+    "int_arr_val": null,
+    "str_val": "删除后，<color=#72b138>{0}</color>将从好友列表中移除"
+  },
+  {
+    "key": "FRIEND_DETELE_TIP2",
+    "desc": "边界情况提示（删除好友提示）",
+    "int_val": null,
+    "int_arr_val": null,
+    "str_val": "对方解除了与你的游戏好友关系。"
+  },
+  {
+    "key": "FRIEND_DETELE_TIP3",
+    "desc": "边界情况提示（删除好友提示）",
+    "int_val": null,
+    "int_arr_val": null,
+    "str_val": "对方不是你的好友，无法拜访！"
+  },
+  {
+    "key": "MUTAN_TIPS",
+    "desc": "变异概率前置文案",
+    "int_val": null,
+    "int_arr_val": null,
+    "str_val": "<b><color=#54BF0C>基础变异概率*{0}</color><br/>覆盖{1}<br/>触发基础变异时有<color=#54BF0C>16.7%</color>概率为晶辉变异</b>"
+  },
+  {
+    "key": "ZIJING_TIPS",
+    "desc": "紫晶共鸣文案",
+    "int_val": null,
+    "int_arr_val": null,
+    "str_val": "<b>{0}上的任意变异作物经验<color=#54BF0C>+{1}</color></b>"
+  },
+  {
+    "key": "block_cooldown_seconds",
+    "desc": "拉黑冷却时间(秒)",
+    "int_val": 259200,
+    "int_arr_val": null,
+    "str_val": "拉黑冷却中，{{days}} 天后可再次拉黑。"
+  },
+  {
+    "key": "FRIEND_RECOMMEND_TIP1",
+    "desc": "推荐好友的提示",
+    "int_val": null,
+    "int_arr_val": null,
+    "str_val": "可添加微信小游戏的互动好友为同玩好友"
+  },
+  {
+    "key": "FRIEND_RECOMMEND_TIP2",
+    "desc": "推荐好友的授权提示",
+    "int_val": null,
+    "int_arr_val": null,
+    "str_val": "<b>授权后，会自动添加微信小游戏<br/>的互动好友为游戏同玩好友。<br/>(可在“胶囊-设置”中关闭该功能)</b>"
+  },
+  {
+    "key": "MUTAN_TIPS1",
+    "desc": "变异规则文案",
+    "int_val": null,
+    "int_arr_val": null,
+    "str_val": "[\"作物变异概率可通过【变异宝典-概率展示】查看。种植天工作物时，会有保底机制，具体规则如下：<br/>\",\"种植可触发装扮变异的天工作物时，会累计该作物对应变异的1点心愿值。\",\"心愿进度首次达到指定心愿值后，将在符合条件的变异判定中触发对应变异。<br/>\",\"若同一次种植同时达到多个变异的心愿进度，将优先触发更珍稀的变异效果；其余已达到进度的变异不会消失，会在后续继续种植该作物时继续生效。<br/>\",\"在蓝晶土地上种植符合条件的作物时，有概率触发藏品变异，各系列综合概率可在【变异宝典-藏品】中查看；达到对应档位的保底次数时，必定触发藏品变异。各档位的保底进度独立累计，互不影响。<br/>触发藏品变异后，将从该作物已解锁的藏品中随机抽取一个款式。正常收获时额外获得1件藏品，且藏品不可被好友偷取。藏品变异可与常规变异同时生效，常规变异只影响原作物收益，不会增加藏品数量。\"]"
+  },
+  {
+    "key": "MUTAN_TIPS2",
+    "desc": "心愿进度文案",
+    "int_val": null,
+    "int_arr_val": null,
+    "str_val": "进度满必然触发对应变异（仅生效一次），未满时概率触发对应变异"
+  },
+  {
+    "key": "GIFT_DAILY_DROP_LIMIT",
+    "desc": "赠礼每人每日掉落总上限",
+    "int_val": 5
+  },
+  {
+    "key": "GIFT_REDEEM_DAILY_LIMIT",
+    "desc": "赠礼兑换码每日获取上限",
+    "int_val": 3
+  },
+  {
+    "key": "GIFT_EXPIRE_HOURS",
+    "desc": "\t赠礼默认过期小时数",
+    "int_val": 720
+  },
+  {
+    "key": "GIFT_MAX_TOKEN_COUNT",
+    "desc": "赠礼背包最大持有数",
+    "int_val": 13
+  },
+  {
+    "key": "GIFT_DEFAULT_WISH_MESSAGE",
+    "desc": "赠礼微信蓝包默认祝福语\t",
+    "int_val": null,
+    "int_arr_val": null,
+    "str_val": "恭喜获得好礼！"
+  },
+  {
+    "key": "SMART_SHARE_BTN_TIME",
+    "desc": "好友偷菜分享按钮动效每x秒闪动1次",
+    "int_val": null,
+    "int_arr_val": null,
+    "str_val": "2,7,17"
+  },
+  {
+    "key": "FRIEND_RECALL_COOLDOWN_SEC",
+    "desc": "召回发送冷却时间（秒）",
+    "int_val": 86400
+  },
+  {
+    "key": "GUIDE_SKIP_TIME",
+    "desc": "引导跳过按钮n秒后显示",
+    "int_val": 1
+  },
+  {
+    "key": "EMPTY_LAND_GUIDE_TIME",
+    "desc": "空白土地弱指引时间，单位秒",
+    "int_val": 10
+  },
+  {
+    "key": "WEAK_GUIDE_TASK",
+    "desc": "任务弱指引",
+    "int_val": null,
+    "int_arr_val": null,
+    "str_val": "{\"level\":11,\"intervalTime\":10}"
+  },
+  {
+    "key": "MAX_SLIDE_GUIDE_NUM",
+    "desc": "滑动弱引导次数上限",
+    "int_val": 4
+  },
+  {
+    "key": "GAME_APP_ID",
+    "desc": "游戏APPId",
+    "int_val": 1112386029
+  },
+  {
+    "key": "AUDIO_ACTIVITY_DB",
+    "desc": "打开活动界面对背景音乐音量的减少至DB",
+    "int_val": 40,
+    "int_arr_val": null,
+    "str_val": null
+  },
+  {
+    "key": "SHANDIAN_TIPS",
+    "desc": "雨落成诗-闪电变异概率提示",
+    "int_val": null,
+    "int_arr_val": null,
+    "str_val": "[\"<b><color=#82442a>加成：闪电变异概率</color><outline color=#82442a width=2 ><color=#fbfbf3>18%</color></outline></b>\",\"<b><color=#82442a>加成：闪电变异概率</color><outline color=#82442a width=2 ><color=#fbfbf3>20%</color></outline></b>\",\"<b><color=#82442a>加成：闪电变异概率</color><outline color=#82442a width=2 ><color=#fbfbf3>22%</color></outline></b>\"]"
+  },
+  {
+    "key": "homestead_default_gift_items",
+    "desc": "家园默认赠送物品[str_val](20001:10;20002:5)",
+    "int_val": null,
+    "int_arr_val": null,
+    "str_val": "7001:100;1007:20000"
+  },
+  {
+    "key": "BIG_FARM_BAG_GRID_NUM",
+    "desc": "家园背包最大格子数",
+    "int_val": 210
+  },
+  {
+    "key": "BAG_LOCKABLE_ITEM_TYPES",
+    "desc": "仓库可以加锁物品类型",
+    "int_val": null,
+    "int_arr_val": "5;6;17;105;106;107;108"
+  },
+  {
+    "key": "FEED_MACHINE_LOW_THRESHOLD",
+    "desc": "牧草机提示草量较低百分比",
+    "int_val": 20
+  },
+  {
+    "key": "RANCH_GIANT_SHARE_DAILY_LIMIT",
+    "desc": "巨无霸分享弹窗每日上限",
+    "int_val": 20
+  },
+  {
+    "key": "RANCH_WEIGHT_SCORE_CALC_MODE",
+    "desc": "牧场体重评分计分规则：1=每物种最高档分 2=各档分累加 3=养出过各档分累加",
+    "int_val": 1
+  },
+  {
+    "key": "MCMUTAN_TIPS1",
+    "desc": "牧场变异规则文案",
+    "int_val": null,
+    "int_arr_val": null,
+    "str_val": "[\"牧场动物有两种变异：一种是巨大化，动物越长越大，长成远超同类的庞然大物，产出专属产物；另一种是闪耀，动物换上一身稀有配色，收获后成为闪耀动物，可以摆进牧场展示。两种变异的概率都能在【变异宝典-概率展示】中查看。<br/>\",\n\"动物在饲养过程中，就有可能发生巨大化变异。变异的动物会越长越大，长大后产出和普通动物完全不同的专属产物。<br/>\",\n\"好友来你的牧场做客时，可以照料你的动物。照料有几率让它直接变异成巨大化，照料的好友也会获得一只这种动物的巨大化幼崽作为谢礼。不过每个好友对同一只动物只能照料一次，每只动物一生能被照料的次数也有限，不论是否触发变异都会消耗次数，请把照料的机会留给最有缘的动物吧。<br/>\",\n\"巨大化幼崽带进牧场后必定养出巨大化动物，不用担心落空。这种幼崽只能通过照料好友获得，快去好友家串门吧！<br/>\",\n\"巨大化动物最终的体重是随机的，从轻到重分为匀称、超重、极重、巨无霸四档。养出巨大动物会收录进【巨大图鉴】，积累图鉴评分还能领取丰厚奖励。<br/>\",\n\"闪耀变异来自动物培育所。培育结算出现时，会带回一只闪耀幼崽；它带着闪耀资格入栏，到成熟的那一刻才知道真正的颜色。<br/>\",\n\"闪耀成什么样，由色系与成色两层结果叠加而成。色系分为黄金、紫晶、蓝晶、白晶、黑晶五种；成色决定同一色系里的浓淡明暗，由浅到深分为微光、流光、耀光、璀璨、极曜五档。<br/>\",\n\"成熟收获进仓库后，可以在牧场底部的【装扮】面板里把它放置到场景。<br/>\",\n\"放置中的闪耀动物会在牧场里散步，每隔一段时间在身旁掉落资源供你拾取，同时按色系为全牧场提供一条光环：黄金加金券收益、紫晶加经验收益、蓝晶缩短全阶段时间、白晶增加副产品数量、黑晶提升变异触发概率。同一色系在场的只数越多，光环档位越高；牧场能同时放置的数量有限。<br/>\",\n\"闪耀动物可以随时收回仓库，也可以直接出售。它的色系与成色会被【闪耀图鉴】永久记录，按每个色系达到过的最高档位计分，与巨大图鉴共用同一份变异总评分与奖励。<br/>\",\n\"两种变异相互独立，同一只动物可以同时具备巨大化与闪耀，养成一只又大又闪的动物，是牧场里最招眼的存在。\"]"
+  },
+  {
+    "key": "RANCH_NEWBIE_BULID_UNLOCK_TIPS1",
+    "desc": "牧场新手建筑解锁条件提示",
+    "int_val": null,
+    "int_arr_val": null,
+    "str_val": "牧场等级达到21级解锁"
+  },
+  {
+    "key": "TRAVEL_DOG_NO_OWENED",
+    "desc": "农场旅行页签没有拥有狗的提示",
+    "int_val": null,
+    "int_arr_val": null,
+    "str_val": "当前没有拥有宠物"
+  },
+  {
+    "key": "TRAVEL_DOG_NO_ACTIVATED",
+    "desc": "农场旅行页签没有激活狗的提示",
+    "int_val": null,
+    "int_arr_val": null,
+    "str_val": "当前没有激活宠物"
+  },
+  {
+    "key": "ANIMAL_MUTANT_MAXNUM",
+    "desc": "牧场动物变异叠加数量上限",
+    "int_val": 4,
+    "int_arr_val": null,
+    "str_val": null
+  },
+  {
+    "key": "ANIMAL_SHINE_BAG_TAB_ID",
+    "desc": "闪耀动物专属仓库页签ID",
+    "int_val": 9,
+    "int_arr_val": null,
+    "str_val": null
+  },
+  {
+    "key": "RANCH_SHINE_SLOT_COUNT",
+    "desc": "牧场闪耀动物场景投放名额上限",
+    "int_val": 3,
+    "int_arr_val": null,
+    "str_val": null
+  },
+  {
+    "key": "RANCH_SHINE_CELL_SCORE",
+    "desc": "闪耀图鉴单个异色进度分值（单动物25进度满100分）",
+    "int_val": 4,
+    "int_arr_val": null,
+    "str_val": null
+  },
+  {
+    "key": "RESTAURANT_BAG_GRID_NUM",
+    "desc": "餐厅最大格子数",
+    "int_val": 210,
+    "int_arr_val": null,
+    "str_val": null
+  },
+  {
+    "key": "restaurant_default_gift_items",
+    "desc": "餐厅初始赠送资源",
+    "int_val": null,
+    "int_arr_val": null,
+    "str_val": "1034:10000"
+  },
+  {
+    "key": "RSTREUNION_COOLDOWN_SEC",
+    "desc": "餐厅相聚召回发送冷却时间（秒）",
+    "int_val": 86400
+  }
+]

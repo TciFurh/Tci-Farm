@@ -1,0 +1,530 @@
+[
+  {
+    "id": 1001,
+    "mystery_shop_id": 1,
+    "item_id": 20112,
+    "quality": 2
+  },
+  {
+    "id": 1002,
+    "mystery_shop_id": 1,
+    "item_id": 20025,
+    "quality": 2
+  },
+  {
+    "id": 1003,
+    "mystery_shop_id": 1,
+    "item_id": 20121,
+    "quality": 2
+  },
+  {
+    "id": 1004,
+    "mystery_shop_id": 1,
+    "item_id": 20109,
+    "quality": 2
+  },
+  {
+    "id": 1005,
+    "mystery_shop_id": 1,
+    "item_id": 20224,
+    "quality": 3
+  },
+  {
+    "id": 1006,
+    "mystery_shop_id": 1,
+    "item_id": 20249,
+    "quality": 3
+  },
+  {
+    "id": 1007,
+    "mystery_shop_id": 1,
+    "item_id": 21135,
+    "quality": 2
+  },
+  {
+    "id": 1008,
+    "mystery_shop_id": 1,
+    "item_id": 20184,
+    "quality": 2
+  },
+  {
+    "id": 1009,
+    "mystery_shop_id": 1,
+    "item_id": 20193,
+    "quality": 2
+  },
+  {
+    "id": 1010,
+    "mystery_shop_id": 1,
+    "item_id": 20256,
+    "quality": 2
+  },
+  {
+    "id": 1011,
+    "mystery_shop_id": 1,
+    "item_id": 20261,
+    "quality": 2
+  },
+  {
+    "id": 1012,
+    "mystery_shop_id": 1,
+    "item_id": 20257,
+    "quality": 3
+  },
+  {
+    "id": 1013,
+    "mystery_shop_id": 1,
+    "item_id": 20258,
+    "quality": 3
+  },
+  {
+    "id": 1014,
+    "mystery_shop_id": 1,
+    "item_id": 20304,
+    "quality": 3
+  },
+  {
+    "id": 1015,
+    "mystery_shop_id": 1,
+    "item_id": 20167,
+    "quality": 2
+  },
+  {
+    "id": 1021,
+    "mystery_shop_id": 1,
+    "item_id": 20046,
+    "quality": 4
+  },
+  {
+    "id": 1022,
+    "mystery_shop_id": 1,
+    "item_id": 20416,
+    "quality": 4
+  },
+  {
+    "id": 1023,
+    "mystery_shop_id": 1,
+    "item_id": 20416,
+    "quality": 4
+  },
+  {
+    "id": 1031,
+    "mystery_shop_id": 1,
+    "item_id": 20185,
+    "quality": 2
+  },
+  {
+    "id": 1032,
+    "mystery_shop_id": 1,
+    "item_id": 20133,
+    "quality": 2
+  },
+  {
+    "id": 1033,
+    "mystery_shop_id": 1,
+    "item_id": 20176,
+    "quality": 2
+  },
+  {
+    "id": 1034,
+    "mystery_shop_id": 1,
+    "item_id": 20186,
+    "quality": 2
+  },
+  {
+    "id": 1035,
+    "mystery_shop_id": 1,
+    "item_id": 20251,
+    "quality": 2
+  },
+  {
+    "id": 1036,
+    "mystery_shop_id": 1,
+    "item_id": 20267,
+    "quality": 3
+  },
+  {
+    "id": 1037,
+    "mystery_shop_id": 1,
+    "item_id": 21044,
+    "quality": 3
+  },
+  {
+    "id": 1038,
+    "mystery_shop_id": 1,
+    "item_id": 21038,
+    "quality": 3
+  },
+  {
+    "id": 1039,
+    "mystery_shop_id": 1,
+    "item_id": 21474,
+    "quality": 3
+  },
+  {
+    "id": 1040,
+    "mystery_shop_id": 1,
+    "item_id": 20243,
+    "quality": 3
+  },
+  {
+    "id": 1041,
+    "mystery_shop_id": 1,
+    "item_id": 21134,
+    "quality": 3
+  },
+  {
+    "id": 1042,
+    "mystery_shop_id": 1,
+    "item_id": 26127,
+    "quality": 3
+  },
+  {
+    "id": 1043,
+    "mystery_shop_id": 1,
+    "item_id": 21032,
+    "quality": 4
+  },
+  {
+    "id": 1051,
+    "mystery_shop_id": 1,
+    "item_id": 20264,
+    "quality": 2
+  },
+  {
+    "id": 1052,
+    "mystery_shop_id": 1,
+    "item_id": 20108,
+    "quality": 2
+  },
+  {
+    "id": 1053,
+    "mystery_shop_id": 1,
+    "item_id": 26032,
+    "quality": 2
+  },
+  {
+    "id": 1054,
+    "mystery_shop_id": 1,
+    "item_id": 21251,
+    "quality": 2
+  },
+  {
+    "id": 1055,
+    "mystery_shop_id": 1,
+    "item_id": 21404,
+    "quality": 3
+  },
+  {
+    "id": 1056,
+    "mystery_shop_id": 1,
+    "item_id": 21037,
+    "quality": 3
+  },
+  {
+    "id": 1057,
+    "mystery_shop_id": 1,
+    "item_id": 21050,
+    "quality": 3
+  },
+  {
+    "id": 1058,
+    "mystery_shop_id": 1,
+    "item_id": 21353,
+    "quality": 3
+  },
+  {
+    "id": 1059,
+    "mystery_shop_id": 1,
+    "item_id": 21380,
+    "quality": 3
+  },
+  {
+    "id": 1060,
+    "mystery_shop_id": 1,
+    "item_id": 20129,
+    "quality": 3
+  },
+  {
+    "id": 1061,
+    "mystery_shop_id": 1,
+    "item_id": 20375,
+    "quality": 3
+  },
+  {
+    "id": 1062,
+    "mystery_shop_id": 1,
+    "item_id": 29003,
+    "quality": 4
+  },
+  {
+    "id": 2001,
+    "mystery_shop_id": 2,
+    "item_id": 20112,
+    "quality": 2
+  },
+  {
+    "id": 2002,
+    "mystery_shop_id": 2,
+    "item_id": 20025,
+    "quality": 2
+  },
+  {
+    "id": 2003,
+    "mystery_shop_id": 2,
+    "item_id": 20121,
+    "quality": 2
+  },
+  {
+    "id": 2004,
+    "mystery_shop_id": 2,
+    "item_id": 20109,
+    "quality": 2
+  },
+  {
+    "id": 2005,
+    "mystery_shop_id": 2,
+    "item_id": 20224,
+    "quality": 3
+  },
+  {
+    "id": 2006,
+    "mystery_shop_id": 2,
+    "item_id": 20249,
+    "quality": 3
+  },
+  {
+    "id": 2007,
+    "mystery_shop_id": 2,
+    "item_id": 21135,
+    "quality": 2
+  },
+  {
+    "id": 2008,
+    "mystery_shop_id": 2,
+    "item_id": 20184,
+    "quality": 2
+  },
+  {
+    "id": 2009,
+    "mystery_shop_id": 2,
+    "item_id": 20193,
+    "quality": 2
+  },
+  {
+    "id": 2010,
+    "mystery_shop_id": 2,
+    "item_id": 20256,
+    "quality": 2
+  },
+  {
+    "id": 2011,
+    "mystery_shop_id": 2,
+    "item_id": 20261,
+    "quality": 2
+  },
+  {
+    "id": 2012,
+    "mystery_shop_id": 2,
+    "item_id": 20257,
+    "quality": 3
+  },
+  {
+    "id": 2013,
+    "mystery_shop_id": 2,
+    "item_id": 20258,
+    "quality": 3
+  },
+  {
+    "id": 2014,
+    "mystery_shop_id": 2,
+    "item_id": 20304,
+    "quality": 3
+  },
+  {
+    "id": 2015,
+    "mystery_shop_id": 2,
+    "item_id": 20167,
+    "quality": 2
+  },
+  {
+    "id": 2021,
+    "mystery_shop_id": 2,
+    "item_id": 20046,
+    "quality": 4
+  },
+  {
+    "id": 2023,
+    "mystery_shop_id": 2,
+    "item_id": 20416,
+    "quality": 4
+  },
+  {
+    "id": 2101,
+    "mystery_shop_id": 2,
+    "item_id": 80001,
+    "quality": 2
+  },
+  {
+    "id": 2105,
+    "mystery_shop_id": 2,
+    "item_id": 80011,
+    "quality": 3
+  },
+  {
+    "id": 2201,
+    "mystery_shop_id": 2,
+    "item_id": 301101,
+    "quality": 2
+  },
+  {
+    "id": 2031,
+    "mystery_shop_id": 2,
+    "item_id": 20185,
+    "quality": 2
+  },
+  {
+    "id": 2032,
+    "mystery_shop_id": 2,
+    "item_id": 20133,
+    "quality": 2
+  },
+  {
+    "id": 2033,
+    "mystery_shop_id": 2,
+    "item_id": 20176,
+    "quality": 2
+  },
+  {
+    "id": 2034,
+    "mystery_shop_id": 2,
+    "item_id": 20186,
+    "quality": 2
+  },
+  {
+    "id": 2035,
+    "mystery_shop_id": 2,
+    "item_id": 20251,
+    "quality": 2
+  },
+  {
+    "id": 2036,
+    "mystery_shop_id": 2,
+    "item_id": 20267,
+    "quality": 3
+  },
+  {
+    "id": 2037,
+    "mystery_shop_id": 2,
+    "item_id": 21044,
+    "quality": 3
+  },
+  {
+    "id": 2038,
+    "mystery_shop_id": 2,
+    "item_id": 21038,
+    "quality": 3
+  },
+  {
+    "id": 2039,
+    "mystery_shop_id": 2,
+    "item_id": 21474,
+    "quality": 3
+  },
+  {
+    "id": 2040,
+    "mystery_shop_id": 2,
+    "item_id": 20243,
+    "quality": 3
+  },
+  {
+    "id": 2041,
+    "mystery_shop_id": 2,
+    "item_id": 21134,
+    "quality": 3
+  },
+  {
+    "id": 2042,
+    "mystery_shop_id": 2,
+    "item_id": 26127,
+    "quality": 3
+  },
+  {
+    "id": 2043,
+    "mystery_shop_id": 2,
+    "item_id": 21032,
+    "quality": 4
+  },
+  {
+    "id": 2051,
+    "mystery_shop_id": 2,
+    "item_id": 20264,
+    "quality": 2
+  },
+  {
+    "id": 2052,
+    "mystery_shop_id": 2,
+    "item_id": 20108,
+    "quality": 2
+  },
+  {
+    "id": 2053,
+    "mystery_shop_id": 2,
+    "item_id": 26032,
+    "quality": 2
+  },
+  {
+    "id": 2054,
+    "mystery_shop_id": 2,
+    "item_id": 21251,
+    "quality": 2
+  },
+  {
+    "id": 2055,
+    "mystery_shop_id": 2,
+    "item_id": 21404,
+    "quality": 3
+  },
+  {
+    "id": 2056,
+    "mystery_shop_id": 2,
+    "item_id": 21037,
+    "quality": 3
+  },
+  {
+    "id": 2057,
+    "mystery_shop_id": 2,
+    "item_id": 21050,
+    "quality": 3
+  },
+  {
+    "id": 2058,
+    "mystery_shop_id": 2,
+    "item_id": 21353,
+    "quality": 3
+  },
+  {
+    "id": 2059,
+    "mystery_shop_id": 2,
+    "item_id": 21380,
+    "quality": 3
+  },
+  {
+    "id": 2060,
+    "mystery_shop_id": 2,
+    "item_id": 20129,
+    "quality": 3
+  },
+  {
+    "id": 2061,
+    "mystery_shop_id": 2,
+    "item_id": 20375,
+    "quality": 3
+  },
+  {
+    "id": 2062,
+    "mystery_shop_id": 2,
+    "item_id": 29003,
+    "quality": 4
+  }
+]

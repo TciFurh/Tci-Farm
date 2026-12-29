@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "effect_res_type": 3,
+    "resources_type": "PLANT_EFFECT",
+    "audio_types": "ACT_SOW"
+  },
+  {
+    "id": 2,
+    "effect_res_type": 3,
+    "resources_type": "HARVEST_ANIMATION",
+    "audio_types": "ACT_GET"
+  },
+  {
+    "id": 3,
+    "effect_res_type": 2,
+    "resources_type": "FERTILIZER_ANIM",
+    "audio_types": "ACT_FERTILIZE"
+  },
+  {
+    "id": 4,
+    "effect_res_type": 3,
+    "resources_type": "FERTILIZER_LOW",
+    "audio_types": "ACT_FERTILIZE"
+  },
+  {
+    "id": 5,
+    "effect_res_type": 2,
+    "resources_type": "SHOVEL_ANIM",
+    "audio_types": "ACT_ROOTOUT_OLD"
+  },
+  {
+    "id": 6,
+    "effect_res_type": 3,
+    "resources_type": "SHOVEL_LOW",
+    "audio_types": "ACT_ROOTOUT_OLD"
+  },
+  {
+    "id": 7,
+    "effect_res_type": 3,
+    "resources_type": "BUG_LOW",
+    "audio_types": "ACT_WORM"
+  },
+  {
+    "id": 8,
+    "effect_res_type": 3,
+    "resources_type": "GRASS_LOW",
+    "audio_types": "ACT_WEED"
+  },
+  {
+    "id": 9,
+    "effect_res_type": 2,
+    "resources_type": "WATERING_ANIM",
+    "audio_types": "ACT_WATER"
+  },
+  {
+    "id": 10,
+    "effect_res_type": 3,
+    "resources_type": "WATER_LOW",
+    "audio_types": "ACT_WATER"
+  }
+]

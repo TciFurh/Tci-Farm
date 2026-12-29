@@ -1,0 +1,14 @@
+[
+  {
+    "id": 0,
+    "effect_id": 6001,
+    "activity_redb": 100,
+    "bg_db": 100
+  },
+  {
+    "id": 1,
+    "effect_id": 6002,
+    "activity_redb": 40,
+    "bg_db": 25
+  }
+]

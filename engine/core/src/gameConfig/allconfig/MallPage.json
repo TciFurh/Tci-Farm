@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "name": "充值商店",
+    "order": 4,
+    "index": 3,
+    "is_display": true,
+    "type": 1,
+    "explain": "{\"tips\": {\n  \"title\": \"功能说明\",\n  \"txt\": [\n    \"<b>【功能说明】</b>\",\"每个充值档位首次充值时，将根据档位赠送一定数量的钻石。<br/>\",\n    \"<b>【温馨提示】</b>\",\"部分地区（中国香港）可能不支持1元档位充值，敬请谅解。\"\n]}}",
+    "global_scene_ids": "1;2;3",
+    "show_name": "充值商店",
+    "shelf_kind": 0
+  },
+  {
+    "id": 2,
+    "name": "月卡商店",
+    "order": 3,
+    "index": 2,
+    "is_display": true,
+    "type": 1,
+    "explain": null,
+    "global_scene_ids": "1;2",
+    "show_name": "月卡商店",
+    "shelf_kind": 0
+  },
+  {
+    "id": 3,
+    "name": "礼包商店",
+    "order": 2,
+    "index": 1,
+    "is_display": true,
+    "type": 1,
+    "explain": null,
+    "global_scene_ids": 1,
+    "show_name": "礼包商店",
+    "shelf_kind": 1
+  },
+  {
+    "id": 4,
+    "name": "限时商店",
+    "order": 1,
+    "index": 0,
+    "is_display": true,
+    "type": 1,
+    "explain": null,
+    "global_scene_ids": 1,
+    "show_name": "限时商店",
+    "shelf_kind": 2
+  },
+  {
+    "id": 5,
+    "name": "QQ会员商城",
+    "order": 10,
+    "index": 4,
+    "is_display": true,
+    "type": 2,
+    "explain": null,
+    "global_scene_ids": "1;2",
+    "show_name": "QQ会员商城",
+    "shelf_kind": 0
+  },
+  {
+    "id": 6,
+    "name": "牧场礼包商店",
+    "order": 5,
+    "index": 1,
+    "is_display": true,
+    "type": 1,
+    "explain": null,
+    "global_scene_ids": 2,
+    "show_name": "礼包商店",
+    "shelf_kind": 1
+  },
+  {
+    "id": 7,
+    "name": "牧场限时商店",
+    "order": 6,
+    "index": 0,
+    "is_display": true,
+    "type": 1,
+    "explain": null,
+    "global_scene_ids": 2,
+    "show_name": "限时商店",
+    "shelf_kind": 2
+  },
+  {
+    "id": 8,
+    "name": "餐厅礼包商店",
+    "order": 11,
+    "index": 1,
+    "is_display": true,
+    "type": 1,
+    "explain": null,
+    "global_scene_ids": 3,
+    "show_name": "礼包商店",
+    "shelf_kind": 1
+  },
+  {
+    "id": 9,
+    "name": "餐厅限时商店",
+    "order": 12,
+    "index": 0,
+    "is_display": true,
+    "type": 1,
+    "explain": null,
+    "global_scene_ids": 3,
+    "show_name": "限时商店",
+    "shelf_kind": 2
+  }
+]

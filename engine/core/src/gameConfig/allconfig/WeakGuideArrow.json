@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "prefab": "gui/prefab/weakGuide/GuideHandArrow",
+    "panel": null,
+    "aniType": 1,
+    "offsetX": null,
+    "offsetY": null,
+    "scaleX": 1,
+    "layer": 2
+  },
+  {
+    "id": 2,
+    "prefab": "gui/prefab/weakGuide/GuideHandArrow",
+    "panel": "btn_confirm",
+    "aniType": 1,
+    "offsetX": null,
+    "offsetY": null,
+    "scaleX": 1,
+    "layer": 2
+  },
+  {
+    "id": 3,
+    "prefab": "gui/prefab/weakGuide/GuideHandArrow",
+    "panel": null,
+    "aniType": 2,
+    "offsetX": null,
+    "offsetY": null,
+    "scaleX": 1,
+    "layer": 2
+  },
+  {
+    "id": 4,
+    "prefab": "gui/prefab/weakGuide/GuideHandArrow",
+    "panel": null,
+    "aniType": 1,
+    "offsetX": null,
+    "offsetY": null,
+    "scaleX": -1,
+    "layer": 2
+  },
+  {
+    "id": 5,
+    "prefab": "gui/prefab/weakGuide/GuideHandArrow",
+    "panel": null,
+    "aniType": 1,
+    "offsetX": null,
+    "offsetY": null,
+    "scaleX": 1,
+    "layer": 1
+  }
+]
