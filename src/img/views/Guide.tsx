@@ -53,7 +53,7 @@ export function Accounts({ mine, defaultId, offset, total }: AccountList) {
       ) : (
         mine.map((a, i) => (
           <section key={a.id} className={'namecard style' + ((offset + i) % 3)}>
-            <img className="vista" src={valley} alt="" />
+            <img className="vista" src={valley() || undefined} alt="" />
             <span className="index">{offset + i + 1}</span>
             <Avatar src={img(a.avatar || a.status?.avatarUrl)} name={a.name} level={a.status?.level ? String(a.status.level) : undefined} />
             <div className="identity">

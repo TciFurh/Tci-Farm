@@ -1,5 +1,5 @@
 import type { Account, Results } from '@src/infrastructure/engine/client';
-import { img } from '@src/infrastructure/engine/assets';
+import { assets, img } from '@src/infrastructure/engine/assets';
 
 import { SETTINGS, formatValue } from '@src/features/automation/settings';
 
@@ -37,11 +37,11 @@ function shortClock(sec) {
 }
 
 const ICON = {
-  gold: '/game-config/seed_images_named/seed_images/1001.png',
-  coupon: '/game-config/seed_images_named/seed_images/1002.png',
-  diamond: '/game-config/seed_images_named/seed_images/1004.png',
-  goldBean: '/game-config/seed_images_named/seed_images/1005.png',
-  exp: '/game-config/seed_images_named/seed_images/1014.png'
+  gold: 1001,
+  coupon: 1002,
+  diamond: 1004,
+  goldBean: 1005,
+  exp: 1014
 };
 
 // ============================ 概览 ============================
@@ -72,7 +72,7 @@ export function overview(account: Account, st: Results['data.status'], lands: Re
   };
 
   return {
-    icons: Object.fromEntries(Object.entries(ICON).map(([k, v]) => [k, img(v)])),
+    icons: Object.fromEntries(Object.entries(ICON).map(([k, v]) => [k, assets.item(v)])),
     account: {
       name: account.name,
       uin: account.uin || account.wxid || '',
@@ -128,7 +128,7 @@ export function farm(account: Account, data: Results['data.lands']) {
     const mutants = effects
       .map((e) => ({ id: Number(e.id) || 0, name: String(e.name || '').trim() }))
       .filter((m) => m.id > 0)
-      .map((m) => ({ ...m, img: img(`/game-config/seed_images_named/mutant/${m.id}.png`) }));
+      .map((m) => ({ ...m, img: assets.mutant(m.id) }));
 
     return {
       id: l.id ?? index + 1,

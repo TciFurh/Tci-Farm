@@ -87,9 +87,9 @@ after(async () => {
   rmSync(dir, { recursive: true, force: true });
 });
 
-test('ALemonJS 注册七组群聊和私聊路由，仅接受半角斜杠前缀并解析参数', async (t) => {
+test('ALemonJS 注册八组群聊和私聊路由，仅接受半角斜杠前缀并解析参数', async (t) => {
   const routes = plugin.callback.register().response.current.filter((route) => route.selects.length);
-  assert.equal(routes.length, 7);
+  assert.equal(routes.length, 8);
   for (const route of routes) {
     assert.deepEqual(route.selects, ['message.create', 'private.message.create']);
     let skipped = false;

@@ -1,10 +1,8 @@
 import React from 'react';
-import { join } from 'node:path';
-import { root } from '../../app/config';
 import css from '../styles/farm.css';
-import { img } from '../../infrastructure/engine/assets';
+import { assets } from '../../infrastructure/engine/assets';
 
-export const valley = join(root, 'resources', 'valley.png');
+export const valley = assets.background;
 export function Sprout() {
   return (
     <svg viewBox="0 0 68 56" width="62" height="51" fill="none" stroke="#794219" strokeWidth="3" strokeLinecap="round">
@@ -50,7 +48,7 @@ export function Avatar({ src, name, level }: { src?: string; name: string; level
   );
 }
 export function GameIcon({ id }: { id: number }) {
-  return <Art src={img('/game-config/seed_images_named/seed_images/' + id + '.png')} alt="" />;
+  return <Art src={assets.item(id)} alt="" />;
 }
 type Kind = 'overview' | 'land' | 'bag' | 'settings' | 'account' | 'login' | 'help';
 export function Frame({
@@ -82,7 +80,7 @@ export function Frame({
                 ))}
               </div>
             ) : (
-              <img className="scene" src={valley} alt="" />
+              <img className="scene" src={valley() || undefined} alt="" />
             )}
             <div className="sign">
               <Sprout />
@@ -120,7 +118,7 @@ export function Bar({ value, children }: { value: number; children?: React.React
   );
 }
 export function Art({ src, alt }: { src?: string; alt: string }) {
-  return src ? <img className="art" src={src} alt={alt} /> : <span className="art glyph">{alt.slice(0, 1)}</span>;
+  return src ? <img className="art" src={src} alt={alt} /> : <span className="art glyph">{alt.slice(0, 1) || '?'}</span>;
 }
 export function Ribbon({ children }: { children: React.ReactNode }) {
   return (

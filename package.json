@@ -17,7 +17,6 @@
     "engine/runner.cjs",
     "engine/package.json",
     "resources",
-    "docs",
     "README.md",
     "scripts/install-engine.mjs"
   ],
@@ -27,9 +26,13 @@
     "build": "lvy build",
     "typecheck": "tsc --noEmit",
     "lint": "eslint src app.ts",
-    "test": "npm run typecheck && npm run lint && npm run build && node --test test/*.test.mjs",
-    "prepack": "npm run build",
-    "view": "lvy app.ts --jsxp"
+    "test": "npm run materials:check && npm run typecheck && npm run lint && npm run build && node --test test/*.test.mjs",
+    "prepack": "npm run materials:check && npm run build",
+    "view": "lvy app.ts --jsxp",
+    "materials:verify": "npm run build && node --test test/materials.test.mjs",
+    "materials:build": "node scripts/materials/build.mjs --build",
+    "materials:check": "node scripts/materials/build.mjs --check",
+    "materials:bundle": "node scripts/materials/build.mjs --bundle"
   },
   "dependencies": {
     "puppeteer-core": "^24.0.0",
