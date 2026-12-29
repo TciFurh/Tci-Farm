@@ -259,7 +259,7 @@ test('卸载并重新加载后丢弃旧扫码结果', async (t) => {
   await login('u', 'QQ', reply);
   assert.ok(!calls.some(([method]) => method === 'login.code'));
 });
-test('组合消息、拆发、回执不明、拒投回退与会话失效', async (t) => {
+test('QQ 群聊与私聊图键合发、回执不明、拒投回退与会话失效', async () => {
   const sent = [];
   let receipt = [{ code: ResultCode.Ok }];
   const c = {
@@ -273,18 +273,14 @@ test('组合消息、拆发、回执不明、拒投回退与会话失效', async
     }
   };
   const send = (active) => sendCard(c, Promise.resolve(Buffer.from('mock')), [[['刷新', '/农场概览']]], '备用', active);
-  t.mock.method(delivery, 'canCombine', async () => true);
-  await send();
-  assert.deepEqual(
-    sent.pop().map((x) => x.type),
-    ['Image', 'BT.group']
-  );
-  delivery.canCombine.mock.mockImplementation(async () => false);
-  await send();
-  assert.deepEqual(
-    sent.splice(0).map((v) => v.map((x) => x.type)),
-    [['Image'], ['Text', 'BT.group']]
-  );
+  for (const name of ['message.create', 'private.message.create']) {
+    c.e.current.name = name;
+    await send();
+    assert.equal(sent.length, 1);
+    const parts = sent.pop();
+    assert.deepEqual(parts.map((x) => x.type), ['Image', 'BT.group']);
+    assert.equal(parts[1].value[0].value[0].options.data, '/农场概览');
+  }
   receipt = [{ code: 5000, message: 'timeout' }];
   await send();
   assert.equal(sent.splice(0).length, 1);

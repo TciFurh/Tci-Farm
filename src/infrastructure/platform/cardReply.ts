@@ -30,13 +30,6 @@ export const delivery = {
     const [media] = useMedia(e.current);
     const result = await media.upload({ type: 'image', usage: 'message', data });
     return result.code === ResultCode.Ok ? result.data : null;
-  },
-  async canCombine(e: Context['e']) {
-    const event = e.current;
-    if (event.Platform !== 'qq-bot') return true;
-    const [media] = useMedia(event);
-    const capabilities = await media.capabilities();
-    return capabilities?.data?.combinations?.image?.buttonGroup !== false;
   }
 };
 export async function sendCard(
@@ -55,9 +48,9 @@ export async function sendCard(
       keyboard.addButton(label, data, { type: link ? 'link' : 'command', autoEnter: !link, style: i ? 'gray' : 'blue', rawData: {} });
     }
   });
-  const send = (format: Format, buttons = true) => {
+  const send = (format: Format) => {
     if (!active()) return;
-    if (buttons && rows.length) format.addButtonGroup(keyboard);
+    if (rows.length) format.addButtonGroup(keyboard);
     return message.send({ format, replyId: e.current.MessageId });
   };
   const image =
@@ -67,14 +60,10 @@ export async function sendCard(
       return null;
     }));
   if (image && image.length) {
-    const split = rows.length > 0 && !(await delivery.canCombine(e).catch(() => true));
-    const results = await send(Format.create().addImage(image), !split);
+    // 普通卡片将图片和键盘一起交给适配器。私密二维码走 sendLoginQr。
+    const results = await send(Format.create().addImage(image));
     const result = results?.length === 1 ? results[0] : undefined;
-    if (!result) return;
-    if (result.code === ResultCode.Ok) {
-      if (split) await send(Format.create().addText('农场操作'));
-      return;
-    }
+    if (!result || result.code === ResultCode.Ok) return;
     const media = result.media;
     if (
       media?.stage !== 'prepare' &&
