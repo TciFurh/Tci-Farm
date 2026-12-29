@@ -1,9 +1,10 @@
 import { engine } from '@src/infrastructure/engine/client';
-import { closeRender } from '@src/infrastructure/renderer/render';
+import { activateRender, closeRender } from '@src/infrastructure/renderer/render';
 import { activateLogin, stopLogin } from '@src/features/login/command';
 
 export const lifecycle = {
   onCreated() {
+    activateRender();
     engine.activate();
     activateLogin();
   },

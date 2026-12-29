@@ -28,11 +28,14 @@
     "typecheck": "tsc --noEmit",
     "lint": "eslint src app.ts",
     "test": "npm run typecheck && npm run lint && npm run build && node --test test/*.test.mjs",
-    "prepack": "npm run build"
+    "prepack": "npm run build",
+    "view": "lvy app.ts --jsxp"
   },
   "dependencies": {
-    "art-template": "^4.13.2",
-    "puppeteer-core": "^24.0.0"
+    "puppeteer-core": "^24.0.0",
+    "jsxp": "^1.4.0",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5"
   },
   "peerDependencies": {
     "alemonjs": ">=2.1.130"
@@ -55,6 +58,11 @@
     "typescript-eslint": "^8.19.1",
     "eslint": "^9.14.0",
     "@eslint/js": "^9.14.0",
-    "prettier": "^3.5.3"
+    "prettier": "^3.5.3",
+    "lvyjs-plugin-postcss": "^0.2.0",
+    "tailwindcss": "3",
+    "cssnano": "^7.0.6",
+    "@types/react": "^19",
+    "@types/react-dom": "^19"
   }
 }

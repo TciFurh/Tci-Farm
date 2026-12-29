@@ -4,5 +4,5 @@
     "strict": false,
     "paths": { "@src/*": ["./src/*"] }
   },
-  "include": ["src/**/*.ts", "app.ts", "lvy.config.ts"]
+  "include": ["src/**/*.ts", "src/**/*.tsx", "jsxp.config.tsx", "app.ts", "lvy.config.ts"]
 }

@@ -17,8 +17,12 @@ const { getBindings } = await import('../lib/infrastructure/storage/bindings.js'
 const { configure } = await import('../lib/features/automation/command.js');
 const { SETTINGS, parseSetting, findSetting } = await import('../lib/features/automation/settings.js');
 const panels = await import('../lib/features/farm/service.js');
-const { renderCard } = await import('../lib/infrastructure/renderer/render.js');
-const { argsOf, sendPanel, transport } = await import('../lib/infrastructure/platform/message.js');
+const { sendCard, delivery, layout } = await import('../lib/infrastructure/platform/cardReply.js');
+const { accountRef } = await import('../lib/features/account/service.js');
+const { bagPage } = await import('../lib/response/cards.js');
+const { farmButtons } = await import('../lib/features/farm/presentation/buttons.js');
+const { ResultCode } = await import('alemonjs');
+const { argsOf, transport } = await import('../lib/infrastructure/platform/message.js');
 const bindings = path.join(dir, 'bindings.json');
 const accounts = [
   { id: '1', name: '甲', uin: '12345' },
@@ -83,7 +87,7 @@ after(async () => {
   rmSync(dir, { recursive: true, force: true });
 });
 
-test('ALemonJS 注册七组群聊和私聊路由，兼容前缀和参数', async (t) => {
+test('ALemonJS 注册七组群聊和私聊路由，仅接受半角斜杠前缀并解析参数', async (t) => {
   const routes = plugin.callback.register().response.current.filter((route) => route.selects.length);
   assert.equal(routes.length, 7);
   for (const route of routes) {
@@ -96,21 +100,55 @@ test('ALemonJS 注册七组群聊和私聊路由，兼容前缀和参数', async
     });
     assert.ok(skipped);
   }
-  for (const prefix of ['', '#', '/', '／', '!', '！'])
-    assert.equal(argsOf({ MessageText: prefix + '农场设置 2 5 关' }, '农场设置'), '2 5 关');
+  assert.equal(argsOf({ MessageText: '/农场设置 2 5 关' }, '农场设置'), '2 5 关');
   const sent = [];
   t.mock.method(transport, 'message', () => ({ send: async ({ format }) => sent.push(format.value) }));
   for (const [i, cmd] of ['农场帮助', '农场登录', '农场账号 默认 1', '农场概览', '我的农场', '农场背包', '农场设置'].entries()) {
     sent.length = 0;
     const handler = await routes[i].handler();
+    for (const name of routes[i].selects) {
+      for (const prefix of ['', '#', '＃', '／', '!', '！', '//']) {
+        let skipped = false;
+        await handler({ name, Platform: 'test', UserId: 'u', MessageText: prefix + cmd }, () => {
+          skipped = true;
+        });
+        assert.ok(skipped, name + ' ' + prefix + cmd);
+      }
+    }
+    assert.equal(sent.length, 0);
     await handler(
-      { name: i % 2 ? 'private.message.create' : 'message.create', Platform: 'test', UserId: 'u', MessageText: '#' + cmd },
+      { name: i % 2 ? 'private.message.create' : 'message.create', Platform: 'test', UserId: 'u', MessageText: '/' + cmd },
       () => assert.fail('未匹配 ' + cmd)
     );
-    assert.equal(sent.length, i === 1 || i === 2 ? 1 : 2, cmd);
+    assert.equal(sent.length, 1, cmd);
+    for (const row of sent[0][1]?.value ?? []) {
+      for (const button of row.value) assert.match(button.options.data, /^\/(?:农场|我的农场)/);
+    }
+    if (i !== 2)
+      assert.deepEqual(
+        sent[0].map((x) => x.type),
+        ['Image', 'BT.group'],
+        cmd
+      );
   }
   assert.equal(getBindings('u').defaultId, '1');
 });
+test('群内登录只给私聊提示，不回显参数或启动登录', async (t) => {
+  const routes = plugin.callback.register().response.current.filter((route) => route.selects.length);
+  const handle = await routes[1].handler();
+  const sent = [];
+  t.mock.method(transport, 'message', () => ({ send: async ({ format }) => sent.push(format.value) }));
+  for (const arg of ['', ' QQ', ' 微信', ' 续码 12345', ' 输码 secret-login-code']) {
+    await handle({ name: 'message.create', Platform: 'test', UserId: 'u', MessageText: '/农场登录' + arg }, () => assert.fail());
+    const parts = sent.pop();
+    assert.equal(parts.length, 1);
+    assert.equal(parts[0].type, 'Text');
+    assert.match(parts[0].value, /请私聊/);
+    assert.doesNotMatch(parts[0].value, /12345|secret-login-code/);
+  }
+  assert.equal(calls.length, 0);
+});
+
 test('旧绑定可读，默认、切换、解绑和删除不影响其他用户', async () => {
   assert.equal((await pickAccount('u', '')).account.id, '2');
   await assert.rejects(pickAccount('u', '3'), /只绑定了/);
@@ -156,12 +194,7 @@ test('25 个设置项逐项解析，指定账号修改并回读，校验巡查�
   await assert.rejects(configure('u', '24 70'), /不能大于/);
   await assert.rejects(configure('u', '11 10'), /30~3600/);
 });
-test('图片后单独发送快捷按钮', async () => {
-  const sent = [];
-  await sendPanel({ send: async ({ format }) => sent.push(format.value) }, 'base64://aGVsbG8=', 'help');
-  assert.equal(sent.length, 2);
-});
-test('模拟查询及五张卡片真实浏览器渲染', async () => {
+test('农场查询、账户资产及库存分页', async () => {
   const a = accounts[0];
   const farm = await panels.getFarmData(a);
   const overview = await panels.getOverviewData(a);
@@ -171,18 +204,19 @@ test('模拟查询及五张卡片真实浏览器渲染', async () => {
   assert.equal(overview.exp.pct, 50);
   assert.equal(bag.groups[0].total, 6);
   assert.equal(settings.total, 25);
-  for (const [name, data, width] of [
-    ['help', {}, 720],
-    ['overview', overview, 450],
-    ['farm', farm, 690],
-    ['bag', bag, 940],
-    ['settings', settings, 760]
-  ]) {
-    const result = await renderCard(name, data, { width });
-    const png = Buffer.from(result.slice(9), 'base64');
-    assert.equal(png.toString('ascii', 1, 4), 'PNG', name);
-    assert.ok(png.length > 10000 && png.readUInt32BE(20) > 200, name);
-  }
+  const { bag: build } = await import('../lib/features/farm/presentation/panels.js');
+  const data = build(a, {
+    items: Array.from({ length: 49 }, (_, i) => ({
+      category: i < 20 ? 'tool' : i < 40 ? 'fruit' : 'special',
+      name: '物品' + i,
+      count: i + 1
+    }))
+  });
+  const names = [1, 2, 3].flatMap((n) => bagPage(data, n).data.groups.flatMap((g) => g.items.map((i) => i.name)));
+  assert.equal(names.length, 49);
+  assert.equal(new Set(names).size, 49);
+  assert.equal(bagPage(data, 100).page, 3);
+  assert.equal(bagPage(data, 2).data.groups.flatMap((g) => g.items).length, 24);
 });
 
 test('越界的账号序号不得回落到默认账号修改设置', async () => {
@@ -224,4 +258,147 @@ test('卸载并重新加载后丢弃旧扫码结果', async (t) => {
   });
   await login('u', 'QQ', reply);
   assert.ok(!calls.some(([method]) => method === 'login.code'));
+});
+test('组合消息、拆发、回执不明、拒投回退与会话失效', async (t) => {
+  const sent = [];
+  let receipt = [{ code: ResultCode.Ok }];
+  const c = {
+    e: { current: { Platform: 'qq-bot', MessageId: 'm' } },
+    message: {
+      send: async ({ format, replyId }) => {
+        assert.equal(replyId, 'm');
+        sent.push(format.value);
+        return receipt;
+      }
+    }
+  };
+  const send = (active) => sendCard(c, Promise.resolve(Buffer.from('mock')), [[['刷新', '/农场概览']]], '备用', active);
+  t.mock.method(delivery, 'canCombine', async () => true);
+  await send();
+  assert.deepEqual(
+    sent.pop().map((x) => x.type),
+    ['Image', 'BT.group']
+  );
+  delivery.canCombine.mock.mockImplementation(async () => false);
+  await send();
+  assert.deepEqual(
+    sent.splice(0).map((v) => v.map((x) => x.type)),
+    [['Image'], ['Text', 'BT.group']]
+  );
+  receipt = [{ code: 5000, message: 'timeout' }];
+  await send();
+  assert.equal(sent.splice(0).length, 1);
+  receipt = [{ code: 5000, media: { stage: 'prepare' } }];
+  await send();
+  assert.equal(sent.length, 2);
+  assert.equal(sent.pop()[0].value, '备用');
+  sent.length = 0;
+  await send(() => false);
+  assert.equal(sent.length, 0);
+  await sendCard(c, Promise.reject(new Error('模拟浏览器不可用')), [[['帮助', '/农场帮助']]], '文本');
+  assert.deepEqual(
+    sent[0].map((x) => x.type),
+    ['Text', 'BT.group']
+  );
+});
+test('真实路由中点击第二个农场的按钮，账号重排后仍指向原账号，解绑后拒绝', async (t) => {
+  const sent = [];
+  t.mock.method(transport, 'message', () => ({
+    send: async ({ format }) => {
+      sent.push(format.value);
+      return [{ code: ResultCode.Ok }];
+    }
+  }));
+  const routes = plugin.callback.register().response.current.filter((r) => r.selects.length);
+  const run = async (index, MessageText) =>
+    (await routes[index].handler())({ name: 'message.create', Platform: 'test', UserId: 'u', MessageText }, () => assert.fail(MessageText));
+  await run(2, '/农场账号 默认 1');
+  await run(4, '/我的农场 2');
+  const actions = sent.at(-1)[1].value.flatMap((r) => r.value);
+  assert.ok(actions.every((b) => b.options.autoEnter));
+  const command = actions.find((b) => b.value === '背包').options.data;
+  assert.equal(command, '/农场背包 ' + accountRef('u', '2'));
+  writeFileSync(bindings, JSON.stringify({ users: { u: { accounts: ['2', '1'], default: '1' } } }));
+  const care = actions.find((b) => b.value === '待照料').options.data;
+  assert.equal(care, '/我的农场 ' + accountRef('u', '2') + ' 待照料');
+  assert.ok(!actions.some((b) => b.value === '可收获'));
+  await run(4, care);
+  assert.equal(calls.filter(([m]) => m === 'data.lands').at(-1)[1].accountId, '2');
+  const filtered = sent.at(-1)[1].value.flatMap((r) => r.value);
+  assert.equal(filtered.find((b) => b.value === '刷新').options.data, care);
+  assert.equal(filtered.find((b) => b.value === '全部').options.data, '/我的农场 ' + accountRef('u', '2'));
+  await run(5, command);
+  assert.equal(calls.filter(([m]) => m === 'data.bag').at(-1)[1].accountId, '2');
+  await run(6, '/农场设置 ' + accountRef('u', '2'));
+  assert.equal(calls.filter(([m]) => m === 'settings.get').at(-1)[1].accountId, '2');
+  await run(2, '/农场账号 解绑 1');
+  await run(5, command);
+  assert.match(sent.at(-1)[0].value, /失效/);
+  assert.equal(calls.filter(([m]) => m === 'data.bag').length, 1);
+  await run(2, '/农场账号');
+  assert.deepEqual(
+    sent.at(-1).map((x) => x.type),
+    ['Image', 'BT.group']
+  );
+});
+test('翻页保留账号、去重且不超过五行', () => {
+  const rows = layout(farmButtons('bag', '~abc', 2, 3));
+  assert.equal(rows[0][2][1], '/农场背包 ~abc 第3页');
+  assert.ok(rows.length <= 5 && rows.every((r) => r.length <= 5));
+  assert.equal(layout([...rows, rows[0]]).flat().length, rows.flat().length);
+});
+test('QQ 登录临时上传后复核会话，过期二维码不投递', async (t) => {
+  const { sendLoginQr } = await import('../lib/infrastructure/platform/cardReply.js');
+  let active = true;
+  const c = { e: { current: { Platform: 'qq-bot', MessageId: 'qr' } }, message: { send: async () => assert.fail('已失效') } };
+  t.mock.method(delivery, 'uploadQr', async () => {
+    active = false;
+    return Buffer.from('demo');
+  });
+  assert.equal(await sendLoginQr(c, 'demo', '扫码', () => active), false);
+});
+test('JSXP 只接受游戏资源目录内的本地图片', async () => {
+  const { img } = await import('../lib/infrastructure/engine/assets.js');
+  const file = img('/game-config/seed_images_named/seed_images/20001.png');
+  assert.ok(path.isAbsolute(file));
+  assert.equal(img('file:///outside/fake.png'), '');
+  assert.equal(img('/game-config/../foo.png'), '');
+});
+test('农田汇总保留引擎返回的零值，缺项按地块计算，锁地和枯死作物不参与收获', async () => {
+  const { farm } = await import('../lib/features/farm/presentation/panels.js');
+  const view = farm(accounts[0], {
+    summary: { needWater: 0 },
+    lands: [
+      { locked: true, needWater: true },
+      { plantName: '草莓', phaseName: '枯死', matureInSec: 0 },
+      {},
+      { plantName: '玉米', matureInSec: 60, needWater: true, needBug: true },
+      { plantName: '豌豆', matureInSec: 120, needWeed: true }
+    ]
+  });
+  assert.deepEqual(view.summary, { total: 5, ripe: 0, dead: 1, growing: 2, empty: 1, needWater: 0, needBug: 1, needWeed: 1 });
+  assert.equal(view.nextText, '1分0秒');
+  assert.equal(view.lands[1].ripe, false);
+});
+
+test('筛选保留原地号，去掉锁地、枯死作物与空地，同一地块的多项照料只计一次', async () => {
+  const { farm } = await import('../lib/features/farm/presentation/panels.js');
+  const view = farm(accounts[0], {
+    lands: [
+      { plantName: '草莓', locked: true, needWater: true },
+      { plantName: '草莓', status: 'dead', needWater: true },
+      { needWeed: true },
+      { plantName: '玉米', matureInSec: 60, needWater: true, needBug: true },
+      { id: 9, plantName: '白菜', matureInSec: 0 }
+    ]
+  });
+  assert.deepEqual(
+    view.filters.可收获.map((l) => l.id),
+    [9]
+  );
+  assert.deepEqual(
+    view.filters.待照料.map((l) => l.id),
+    [4]
+  );
+  assert.equal(view.filters.待照料[0].careText, '缺水 有虫');
 });

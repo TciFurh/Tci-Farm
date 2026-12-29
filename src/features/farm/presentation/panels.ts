@@ -109,15 +109,16 @@ export function farm(account: Account, data: Results['data.lands']) {
   const SOIL = { 0: '普通', 1: '普通', 2: '红土', 3: '黑土', 4: '金土', 5: '紫金', 6: '蓝晶' };
   const SOIL_CLASS = { 2: 'soil-red', 3: 'soil-black', 4: 'soil-gold', 5: 'soil-purple', 6: 'soil-blue' };
 
-  const rows = lands.map((l) => {
-    const needs = [];
+  const rows = lands.map((l, index) => {
+    const needs: string[] = [];
     if (l.needWater) needs.push('water');
     if (l.needWeed) needs.push('weed');
     if (l.needBug) needs.push('bug');
     const total = Number(l.totalGrowTime) || 0;
     const left = Number(l.matureInSec) || 0;
     const pct = total > 0 ? Math.max(0, Math.min(100, Math.round((1 - left / total) * 100))) : 0;
-    const ripe = !!l.plantName && (left <= 0 || l.phaseName === '成熟');
+    const dead = l.status === 'dead' || l.phaseName === '枯死';
+    const ripe = !l.locked && !dead && !!l.plantName && ((l.matureInSec != null && left <= 0) || l.phaseName === '成熟');
     const effects =
       Array.isArray(l.mutantEffects) && l.mutantEffects.length
         ? l.mutantEffects
@@ -130,7 +131,7 @@ export function farm(account: Account, data: Results['data.lands']) {
       .map((m) => ({ ...m, img: img(`/game-config/seed_images_named/mutant/${m.id}.png`) }));
 
     return {
-      id: l.id,
+      id: l.id ?? index + 1,
       empty: !l.plantName,
       plant: l.plantName || '',
       img: l.seedImage ? img(l.seedImage) : '',
@@ -139,8 +140,9 @@ export function farm(account: Account, data: Results['data.lands']) {
       matureAt: left > 0 && !ripe ? shortClock(left) : '',
       pct,
       ripe,
-      dead: l.status === 'dead' || l.phaseName === '枯死',
-      needs,
+      dead,
+      careText: needs.map((k) => ({ water: '缺水', weed: '有草', bug: '有虫' })[k]).join(' '),
+      needs: l.locked || !l.plantName || dead ? [] : needs,
       soil: SOIL[Number(l.level) || 0] || '普通',
       soilClass: SOIL_CLASS[Number(l.level) || 0] || '',
       locked: !!l.locked,
@@ -151,21 +153,29 @@ export function farm(account: Account, data: Results['data.lands']) {
     };
   });
 
+  const open = rows.filter((l) => !l.locked);
+  const planted = open.filter((l) => !l.empty);
+  const growing = planted.filter((l) => !l.dead && !l.ripe);
+  const need = (key: string) => planted.filter((l) => l.needs.includes(key)).length;
   return {
     account: { name: account.name, uin: account.uin || account.wxid || '', platform: account.platform === 'wx' ? '微信' : 'QQ' },
     summary: {
       total: lands.length,
-      growing: rawNum(s.growing),
-      ripe: rawNum(s.harvestable),
-      empty: rawNum(s.empty),
-      dead: rawNum(s.dead),
-      needWater: rawNum(s.needWater),
-      needWeed: rawNum(s.needWeed),
-      needBug: rawNum(s.needBug)
+      growing: s.growing ?? growing.length,
+      ripe: s.harvestable ?? planted.filter((l) => l.ripe).length,
+      empty: s.empty ?? open.length - planted.length,
+      dead: s.dead ?? planted.filter((l) => l.dead).length,
+      needWater: s.needWater ?? need('water'),
+      needWeed: s.needWeed ?? need('weed'),
+      needBug: s.needBug ?? need('bug')
+    },
+    filters: {
+      可收获: planted.filter((l) => l.ripe),
+      待照料: planted.filter((l) => l.needs.length > 0)
     },
     nextText: (() => {
-      const alive = lands.filter((l) => l.plantName && l.status !== 'dead' && l.phaseName !== '枯死');
-      if (alive.some((l) => Number(l.matureInSec) <= 0 || l.phaseName === '成熟')) return '可收获';
+      const alive = lands.filter((l) => !l.locked && l.plantName && l.status !== 'dead' && l.phaseName !== '枯死');
+      if (planted.some((l) => l.ripe)) return '可收获';
       const soon = alive
         .map((l) => Number(l.matureInSec) || 0)
         .filter((s) => s > 0)
@@ -181,11 +191,11 @@ export function farm(account: Account, data: Results['data.lands']) {
 
 export function bag(account: Account, data: Results['data.bag']) {
   const CAT = { fruit: '果实', seed: '种子', item: '道具', tool: '道具', mutant: '超变' };
-  const ORDER = ['fruit', 'seed', 'item', 'tool', 'mutant'];
+  const ORDER = ['fruit', 'seed', 'item', 'mutant', 'other'];
 
   const list = (data?.items || [])
     .map((i) => {
-      const cat = i.category || 'item';
+      const cat = !i.category || i.category === 'tool' ? 'item' : Object.hasOwn(CAT, i.category) ? i.category : 'other';
       const mutList = Array.isArray(i.mutantTypeNames) ? i.mutantTypeNames.filter(Boolean) : [];
       return {
         name:
@@ -204,7 +214,7 @@ export function bag(account: Account, data: Results['data.bag']) {
     .sort((a, b) => b.count - a.count);
 
   const groups = ORDER.map((cat) => {
-    const items = list.filter((i) => i.cat === cat || (cat === 'item' && i.cat === 'tool'));
+    const items = list.filter((i) => i.cat === cat);
     return { cat, label: CAT[cat] || '其他', count: items.length, total: items.reduce((x, i) => x + i.count, 0), items };
   }).filter((g) => g.items.length);
 

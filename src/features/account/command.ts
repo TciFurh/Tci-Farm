@@ -1,7 +1,8 @@
+import type { Account } from '@src/infrastructure/engine/client';
 import { userAccounts, setDefaultAccount, unbindUser, removeAccount } from './service';
 export interface Reply {
   text(value: string): Promise<unknown>;
-  buttons(): Promise<unknown>;
+  list(mine: Account[], defaultId: string, page: number): Promise<unknown>;
 }
 
 export async function account(uid: string, arg: string, message: Reply) {
@@ -36,24 +37,6 @@ export async function account(uid: string, arg: string, message: Reply) {
     return message.text(`已删除「${acc.name}」并停止挂机`);
   }
 
-  if (!data.mine.length) {
-    return message.text('你还没有绑定农场：\n· QQ：#农场登录 输码 <code>\n· 微信：#农场登录 微信');
-  }
-
-  const lines = ['【我的农场】'];
-  data.mine.forEach((a, i) => {
-    const mark = String(a.id) === String(data.defaultId) ? '（默认）' : '';
-    const state = a.running ? '在线' : '离线';
-    const nickname = a.status?.nickname ? ` · ${a.status.nickname}` : '';
-    lines.push(`${i + 1}. ${a.name}${mark} · ${a.platform === 'wx' ? '微信' : 'QQ'} · ${state}${nickname}`);
-  });
-  lines.push('· 切换查看：#我的农场 2');
-  lines.push('· 管理：#农场账号 默认 2 / 解绑 2 / 删除 2');
-  await message.text(lines.join('\n'));
-  try {
-    await message.buttons();
-  } catch {
-    /* 按钮失败不影响账号列表 */
-  }
-  return;
+  const match = /^第(\d+)页$/.exec(arg);
+  return message.list(data.mine, data.defaultId, match ? Number(match[1]) : 1);
 }

@@ -1,3 +1,14 @@
+import { createHash } from 'node:crypto';
+import type { Account } from '@src/infrastructure/engine/client';
+export function accountRef(uid: string, id: Account['id']) {
+  return (
+    '~' +
+    createHash('sha256')
+      .update(JSON.stringify([uid, String(id)]))
+      .digest('hex')
+      .slice(0, 16)
+  );
+}
 import { call } from '@src/infrastructure/engine/client';
 import * as bindings from '@src/infrastructure/storage/bindings';
 /** 引擎账号列表 + 用户绑定 */
@@ -20,8 +31,14 @@ export async function userAccounts(uid: string) {
  */
 export async function pickAccount(uid: string, text) {
   const { mine, defaultId } = await userAccounts(uid);
-  if (!mine.length) throw new Error('你还没有绑定农场\n· QQ 扫码：#农场登录 QQ\n· QQ 输码：#农场登录 输码 <code>\n· 微信：#农场登录 微信');
+  if (!mine.length) throw new Error('你还没有绑定农场，请私聊机器人发送 /农场登录');
   const t = String(text || '').trim();
+  if (t.startsWith('~')) {
+    const [ref, ...args] = t.split(/\s+/);
+    const account = mine.find((a) => accountRef(uid, a.id) === ref);
+    if (!account) throw new Error('此卡片已失效或不属于你，请重新发送 /农场账号');
+    return { account, list: mine, rest: args.join(' ') };
+  }
   const m = /^(\d{1,2})(?:\s+|$)/.exec(t);
   let idx = 0;
   let rest = t;

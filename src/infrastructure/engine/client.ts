@@ -11,7 +11,7 @@ export interface Account {
   qq?: string;
   wxid?: string;
   avatar?: string;
-  status?: { nickname?: string; uin?: string };
+  status?: { nickname?: string; uin?: string; avatarUrl?: string; level?: number };
 }
 type LoginResult = Account & { started: boolean; nickname?: string };
 export type Settings = {

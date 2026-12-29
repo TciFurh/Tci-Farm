@@ -222,20 +222,20 @@ export function parseSetting(item: Setting, cur: Settings, valueStr: string) {
     const min = Number(cur.intervals?.farmMin) || 0;
     const max = Number(cur.intervals?.farmMax) || 0;
     if (item.no === 24 && value > max)
-      throw new Error(`「农场巡查最小」不能大于最大巡查（当前 ${max} 分钟），请先调大：#农场设置 25 ${value}`);
+      throw new Error(`「农场巡查最小」不能大于最大巡查（当前 ${max} 分钟），请先调大：/农场设置 25 ${value}`);
     if (item.no === 25 && value < min)
-      throw new Error(`「农场巡查最大」不能小于最小巡查（当前 ${min} 分钟），请先调小：#农场设置 24 ${value}`);
+      throw new Error(`「农场巡查最大」不能小于最小巡查（当前 ${min} 分钟），请先调小：/农场设置 24 ${value}`);
   }
 
   return value;
 }
 /**
- * #农场设置                 → 默认账号设置图
- * #农场设置 2               → 第 2 个绑定账号设置图
- * #农场设置 5 关             → 默认账号第 5 项
- * #农场设置 施肥策略 不施肥    → 默认账号按名称
- * #农场设置 2 5 关           → 第 2 个账号第 5 项
- * #农场设置 2 施肥策略 不施肥  → 第 2 个账号按名称
+ * /农场设置                 → 默认账号设置图
+ * /农场设置 2               → 第 2 个绑定账号设置图
+ * /农场设置 5 关             → 默认账号第 5 项
+ * /农场设置 施肥策略 不施肥    → 默认账号按名称
+ * /农场设置 2 5 关           → 第 2 个账号第 5 项
+ * /农场设置 2 施肥策略 不施肥  → 第 2 个账号按名称
  */
 export function resolveTarget(mine: Account[], defaultId: string, tokens: string[]) {
   const fallback = mine.find((a) => String(a.id) === String(defaultId)) || mine[0];

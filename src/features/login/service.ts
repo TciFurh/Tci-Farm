@@ -5,7 +5,7 @@ export async function renewalTarget(uid: string, arg: string): Promise<Account> 
   const { mine } = await userAccounts(uid);
   const list = mine.filter((a) => (a.platform || 'qq') === 'qq');
   const requested = arg.trim().split(/\s+/).slice(1).join(' ');
-  if (requested && !/^\d{5,12}$/.test(requested)) throw new Error('请使用 #农场登录 续码 [QQ号]');
+  if (requested && !/^\d{5,12}$/.test(requested)) throw new Error('请使用 /农场登录 续码 [QQ号]');
   if (requested) {
     const match = list.find((a) => qqNumber(a) === requested);
     if (!match) throw new Error('该 QQ 未绑定到你的农场，请先扫码登录');
@@ -14,10 +14,10 @@ export async function renewalTarget(uid: string, arg: string): Promise<Account> 
   const offline = list.filter((a) => !a.running);
   if (offline.length > 1)
     throw new Error(
-      '有多个离线 QQ 账号，请指定：#农场登录 续码 <QQ号>\n' + offline.map((a) => '· ' + a.name + '（' + qqNumber(a) + '）').join('\n')
+      '有多个离线 QQ 账号，请指定：/农场登录 续码 <QQ号>\n' + offline.map((a) => '· ' + a.name + '（' + qqNumber(a) + '）').join('\n')
     );
   const target = offline[0] || (list.length === 1 ? list[0] : null);
-  if (!target || !qqNumber(target)) throw new Error('未找到可续码的 QQ 账号，请发 #农场登录 续码 <QQ号>');
+  if (!target || !qqNumber(target)) throw new Error('未找到可续码的 QQ 账号，请发 /农场登录 续码 <QQ号>');
   return target;
 }
 export { qqNumber };

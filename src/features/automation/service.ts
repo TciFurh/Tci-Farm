@@ -3,7 +3,7 @@ import { findSetting, formatValue, parseSetting } from './settings';
 /** 应用单项设置，返回 { no, name, valueText } */
 export async function applySetting(accountId: Account['id'], nameOrNo: string, valueStr: string) {
   const item = findSetting(nameOrNo);
-  if (!item) throw new Error(`没有「${nameOrNo}」这项，发 #农场设置 看编号`);
+  if (!item) throw new Error(`没有「${nameOrNo}」这项，发 /农场设置 看编号`);
   const cur = await call('settings.get', { accountId });
   const value = parseSetting(item, cur, valueStr);
   const patch = item.patch(value);
