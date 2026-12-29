@@ -1,6 +1,6 @@
 {
   "name": "tci-farm",
-  "version": "0.0.4",
+  "version": "0.0.5",
   "description": "QQ 农场助手",
   "type": "module",
   "main": "./lib/index.js",
@@ -45,5 +45,5 @@
     "qq-farm"
   ],
   "license": "MIT",
-  "gitHead": "fd36478c87f5418f62dad6e9108d844c66022269"
+  "gitHead": "d17cc69962c81d264af2f11104a5b0302b425fea"
 }
