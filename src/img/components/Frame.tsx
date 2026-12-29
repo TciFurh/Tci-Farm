@@ -50,7 +50,7 @@ export function Avatar({ src, name, level }: { src?: string; name: string; level
 export function GameIcon({ id }: { id: number }) {
   return <Art src={assets.item(id)} alt="" />;
 }
-type Kind = 'overview' | 'land' | 'bag' | 'settings' | 'account' | 'login' | 'help';
+type Kind = 'overview' | 'land' | 'bag' | 'settings' | 'account' | 'login' | 'help' | 'materials';
 export function Frame({
   kind,
   title,

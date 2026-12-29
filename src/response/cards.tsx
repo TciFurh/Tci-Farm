@@ -6,14 +6,18 @@ import { pickAccount, accountRef } from '../features/account/service';
 import { getBagData, getFarmData, getOverviewData } from '../features/farm/service';
 import { configure } from '../features/automation/command';
 import { accountButtons, farmButtons, guideButtons, landButtons, pages, type Page } from '../features/farm/presentation/buttons';
-import { Guide, Accounts, guides } from '../img/views/Guide';
+import { Materials, type MaterialPanel } from '../img/views/Materials';
+import { Guide, Accounts, guideSections } from '../img/views/Guide';
 import { Bag, Land, Overview, Settings } from '../img/views/Farm';
 import type { Account } from '../infrastructure/engine/client';
 
 type Context = ReturnType<typeof ctx>;
 export function showGuide(c: Context, kind: 'help' | 'login') {
-  const text = guides[kind].map(([title, ...rows]) => [title, ...rows.map((row) => row.join('　'))].join('\n')).join('\n\n');
-  return sendCard(c, renderCard(<Guide kind={kind} />), guideButtons(kind), text);
+  const master = kind === 'help' && 'IsMaster' in c.e.current && c.e.current.IsMaster === true;
+  const text = guideSections(kind, master)
+    .map(([title, ...rows]) => [title, ...rows.map((row) => row.join('　'))].join('\n'))
+    .join('\n\n');
+  return sendCard(c, renderCard(<Guide kind={kind} master={master} />), guideButtons(kind, master), text);
 }
 export function showAccounts(c: Context, uid: string, all: Account[], defaultId: string, requested: number) {
   const count = Math.max(1, Math.ceil(all.length / 6));
@@ -131,4 +135,32 @@ export function panelHandler(key: Page) {
       return sendText(c.message, '【农场】' + err.message);
     }
   };
+}
+
+export function showMaterials(c: Context, panel: MaterialPanel) {
+  const { packs, missing, title } = panel;
+  const suffix = packs.length === 1 ? ' ' + packs[0].name : '';
+  const text = missing
+    ? missing.map((r) => r.id + ' × ' + r.count).join('\n') || '本次运行暂无缺图记录'
+    : packs
+        .map((p) => [p.name, p.state, p.count + ' 项 / ' + p.images + ' 张', p.version, p.detail].filter(Boolean).join(' · '))
+        .join('\n');
+  return sendCard(
+    c,
+    renderCard(<Materials {...panel} />),
+    [
+      [
+        ['状态', '/农场素材'],
+        ['检查', '/农场检查素材' + suffix],
+        ['缺图', '/农场缺失素材']
+      ],
+      [
+        ['安装', '/农场安装素材' + suffix],
+        ['更新', '/农场更新素材' + suffix],
+        ['修复', '/农场修复素材' + suffix]
+      ],
+      [['帮助', '/农场帮助']]
+    ],
+    '农场素材 · ' + title + '\n' + text
+  );
 }

@@ -1,5 +1,7 @@
 import React from 'react';
 import { defineConfig } from 'jsxp';
+import { Materials } from './src/img/views/Materials';
+import { describePack } from './src/infrastructure/materials/manage';
 import { Guide, Accounts } from './src/img/views/Guide';
 import { Bag, Overview, Land, Settings } from './src/img/views/Farm';
 import * as panel from './src/features/farm/presentation/panels';
@@ -27,6 +29,15 @@ const field = panel.farm(a, {
 });
 export default defineConfig({
   routes: {
+    '/owner': { component: <Guide kind="help" master /> },
+    '/materials': {
+      component: (
+        <Materials
+          title="素材包状态"
+          packs={[describePack('items', '内置'), describePack('mutant', '已安装'), describePack('scene', '内置')]}
+        />
+      )
+    },
     '/help': { component: <Guide kind="help" /> },
     '/login': { component: <Guide kind="login" /> },
     '/account': {

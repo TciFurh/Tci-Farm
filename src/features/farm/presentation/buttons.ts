@@ -12,11 +12,12 @@ export type Page = keyof typeof pages;
 const help: Action = ['帮助', '/农场帮助'],
   login: Action = ['登录', '/农场登录'],
   account: Action = ['账号', '/农场账号'];
-export function guideButtons(kind: 'help' | 'login'): Rows {
+export function guideButtons(kind: 'help' | 'login', master = false): Rows {
   return kind === 'help'
     ? [
         [pages.overview, pages.farm, pages.bag],
-        [pages.settings, account, login]
+        [pages.settings, account, login],
+        ...(master ? [[['素材管理', '/农场素材'] as Action]] : [])
       ]
     : [
         [

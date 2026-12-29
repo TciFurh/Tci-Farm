@@ -14,7 +14,11 @@ export const guides: Record<'login' | 'help', [string, ...[string, string][]][]>
     ['手动登录', ['/农场登录 输码 <code>', '请仅在私聊中输入完整登录码']]
   ]
 };
-export function Guide({ kind }: { kind: keyof typeof guides }) {
+export function guideSections(kind: keyof typeof guides, master = false): typeof guides.help {
+  if (kind !== 'help' || !master) return guides[kind];
+  return [...guides.help, ['主人管理', ['/农场素材', '查看素材包与安装状态'], ['/农场检查素材', '检查图片完整性']]];
+}
+export function Guide({ kind, master = false }: { kind: keyof typeof guides; master?: boolean }) {
   const help = kind === 'help';
   return (
     <Frame
@@ -22,11 +26,11 @@ export function Guide({ kind }: { kind: keyof typeof guides }) {
       title={help ? '农场帮助' : '登录农场'}
       subtitle={help ? '点击下方按钮，或发送对应指令' : '请在私聊中操作，勿转发二维码或登录码'}
     >
-      {guides[kind].map(([title, ...rows], i) => (
+      {guideSections(kind, master).map(([title, ...rows], i) => (
         <section key={title} className={help ? 'chapter' : 'ticket'}>
           {help ? (
             <h2>
-              <GameIcon id={[10002, 10007, 1027][i]} />
+              <GameIcon id={[10002, 10007, 1027, 10001][i]} />
               {title}
               <small>0{i + 1}</small>
             </h2>

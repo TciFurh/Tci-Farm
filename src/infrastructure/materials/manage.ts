@@ -22,10 +22,22 @@ async function ownership(key: Key) {
     await fd.close();
   }
 }
-export async function status(key: Key) {
+export function describePack(key: Key, state: string, detail = '') {
   const pack = catalog[key];
   const count = pack.blobs.reduce((n, b) => n + b.ids.length, 0);
-  return labels[key] + ' · ' + (await ownership(key)) + ' · ' + count + ' 项 / ' + pack.blobs.length + ' 张 · ' + pack.version.slice(0, 8);
+  return {
+    key,
+    name: labels[key],
+    state,
+    detail,
+    count,
+    images: pack.blobs.length,
+    version: pack.version.slice(0, 8),
+    size: (pack.size / 1048576).toFixed(2)
+  };
+}
+export async function status(key: Key, detail = '') {
+  return describePack(key, await ownership(key), detail);
 }
 async function fromBuiltin(key: Key, checkAll = false) {
   const pack = catalog[key],
@@ -95,7 +107,7 @@ export async function manage(key: Key, op: '安装' | '更新' | '修复' | '卸
     const state = await ownership(key);
     if (op === '检查') {
       const { bad } = await fromBuiltin(key, true);
-      return state + ' · 内置异常 ' + bad + ' 项';
+      return bad ? '内置异常 ' + bad + ' 项' : '内置图片校验通过';
     }
     if (op === '卸载') {
       if (state === '内置') return '仅有内置素材';

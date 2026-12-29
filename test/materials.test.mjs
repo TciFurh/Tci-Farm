@@ -23,7 +23,7 @@ test('从内置库按内容去重，安装前后每个 ID 仍映射到原图', a
   assert.equal(existsSync(directory), false);
   execFileSync(process.execPath, ['scripts/materials/build.mjs', '--bundle', bundles]);
   for (const key of keys) {
-    assert.match(await manage(key, '检查'), /内置异常 0 项/);
+    assert.match(await manage(key, '检查'), /内置图片校验通过/);
     for (const blob of catalog[key].blobs) {
       for (const id of blob.ids) assert.equal(sha(readFileSync(material(key, id))), blob.hash);
     }
@@ -48,13 +48,13 @@ test('坏包回退、修复、跨版本更新和非受管文件保护', async ()
   writeFileSync(from, bad);
   assert.match(await manage('mutant', '安装'), /内置/);
   writeFileSync(file, Buffer.concat([header('mutant'), bad]));
-  assert.match(await status('mutant'), /损坏/);
+  assert.match((await status('mutant')).state, /损坏/);
   assert.ok(existsSync(material('mutant', '1')));
   writeFileSync(from, original);
   assert.match(await manage('mutant', '修复'), /离线包/);
-  assert.match(await status('mutant'), /已安装/);
+  assert.match((await status('mutant')).state, /已安装/);
   writeFileSync(file, Buffer.concat([header('mutant', '0'.repeat(64)), original]));
-  assert.match(await status('mutant'), /可更新/);
+  assert.match((await status('mutant')).state, /可更新/);
   assert.match(await manage('mutant', '更新'), /更新完成/);
   writeFileSync(file, 'other');
   for (const op of ['卸载', '安装', '修复']) await assert.rejects(manage('mutant', op), /非受管/);
@@ -91,17 +91,29 @@ test('真实素材路由仅允许主人操作，卸载需要明确目标', async
   t.mock.method(transport, 'message', () => ({ send: async ({ format }) => sent.push(format.value) }));
   async function run(MessageText, IsMaster) {
     await handle({ name: 'private.message.create', Platform: 'test', UserId: 'u', MessageText, IsMaster }, () => assert.fail(MessageText));
+    assert.equal(sent.length, 1);
     return sent.pop();
   }
   assert.match((await run('/农场安装素材 超变', false))[0].value, /仅机器人主人/);
   assert.ok(!existsSync(activeFile('mutant')));
   const reply = await run('/农场素材', true);
-  assert.match(reply[0].value, /作物道具/);
+  assert.equal(reply[0].type, 'Image');
+  assert.equal(reply.length, 2);
   assert.equal(reply[1].type, 'BT.group');
-  assert.match((await run('/农场安装素材 超变', true))[0].value, /安装完成/);
+  const install = await run('/农场安装素材 超变', true);
+  assert.equal(install[0].type, 'Image');
+  assert.ok(install[1].value.flatMap((row) => row.value).some((b) => b.options.data === '/农场检查素材 超变'));
+  for (const cmd of ['/农场检查素材 超变', '/农场缺失素材']) {
+    assert.deepEqual(
+      (await run(cmd, true)).map((x) => x.type),
+      ['Image', 'BT.group']
+    );
+  }
+  assert.ok(existsSync(activeFile('mutant')));
   assert.match((await run('/农场卸载素材', true))[0].value, /请指定/);
   assert.ok(existsSync(activeFile('mutant')));
-  assert.match((await run('/农场卸载素材 超变', true))[0].value, /内置/);
+  assert.equal((await run('/农场卸载素材 超变', true))[0].type, 'Image');
+  assert.ok(!existsSync(activeFile('mutant')));
 });
 test('素材来源全部校验失败时保留原有安装文件', async (t) => {
   const key = 'mutant';
@@ -126,4 +138,26 @@ test('真实 JSXP 帮助卡在安装、卸载前后保持一致', async () => {
   assert.equal(await render(), original);
   for (const key of ['scene', 'items']) await manage(key, '卸载');
   assert.equal(await render(), original);
+});
+
+test('主人帮助图和快捷入口同时出现，普通玩家和登录指南不显示素材管理', async (t) => {
+  const { guideSections } = await import('../lib/img/views/Guide.js');
+  const routes = plugin.callback.register().response.current.filter((r) => r.selects.length);
+  const help = await routes[0].handler();
+  const sent = [];
+  t.mock.method(transport, 'message', () => ({ send: async ({ format }) => sent.push(format.value) }));
+  for (const IsMaster of [true, false]) {
+    await help({ name: 'message.create', Platform: 'qq-bot', UserId: 'u', MessageText: '/农场帮助', IsMaster }, () => assert.fail());
+    assert.equal(sent.length, 1);
+    const parts = sent.pop();
+    assert.deepEqual(
+      parts.map((p) => p.type),
+      ['Image', 'BT.group']
+    );
+    const actions = parts[1].value.flatMap((row) => row.value.map((b) => b.options.data));
+    assert.equal(actions.length, IsMaster ? 7 : 6);
+    assert.equal(actions.includes('/农场素材'), IsMaster);
+    assert.equal(guideSections('help', IsMaster).flat(2).includes('/农场素材'), IsMaster);
+  }
+  assert.ok(!guideSections('login', true).flat(2).includes('/农场素材'));
 });
