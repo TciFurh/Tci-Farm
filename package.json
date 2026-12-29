@@ -1,12 +1,12 @@
 {
   "name": "tci-farm",
-  "version": "0.0.3",
-  "description": "Tci-Farm：自带引擎的 QQ 农场助手（ALemonJS 插件）",
+  "version": "0.0.4",
+  "description": "QQ 农场助手",
   "type": "module",
   "main": "./lib/index.js",
   "exports": {
     ".": "./lib/index.js",
-    "./package.json": "./package.json"
+    "./package": "./package.json"
   },
   "files": [
     "lib",
@@ -33,7 +33,6 @@
     "materials:bundle": "node scripts/materials/build.mjs --bundle"
   },
   "dependencies": {
-    "puppeteer-core": "^24.0.0",
     "jsxp": "^1.4.0",
     "react": "^19.2.5",
     "react-dom": "^19.2.5"
@@ -43,13 +42,8 @@
   },
   "keywords": [
     "alemonjs",
-    "plugin",
-    "qq-farm",
-    "farm"
+    "qq-farm"
   ],
-  "engines": {
-    "node": ">=18"
-  },
   "license": "MIT",
-  "gitHead": "9702aafefaed7ea3df9bab926084a77bb491bcea"
+  "gitHead": "fd36478c87f5418f62dad6e9108d844c66022269"
 }
