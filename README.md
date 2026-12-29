@@ -47,9 +47,9 @@
 | 分支 | 框架 | 入口 |
 |---|---|---|
 | `master` | JiuLi | `index.js`（`export default class extends JiuLiPlugin`） |
-| `alemonx` | ALemonJS | `src/index.js`（`defineChildren` + `defineRouter`） |
+| `main` | ALemonJS | `src/index.ts`（`defineChildren` + `Router.create()`） |
 
-本分支为 **ALemonJS** 适配版，引擎（`engine/`）与模板（`resources/`）与 master 完全一致。
+本分支使用 TypeScript 和 LvyJS。插件由 ALemonJS 加载，运行时入口为 `lib/index.js`。
 
 ## 功能
 
@@ -108,53 +108,46 @@
 #农场设置 2 5 关               第 2 个农场的第 5 项
 ```
 
-## 安装
+## 本地开发
 
-### 方式一：npm 安装（发布后）
-
-```bash
-npm i tci-farm
-```
-
-在你项目的入口注册插件（按 ALemonJS 的插件加载方式）。
-
-### 方式二：本地目录
+建议用 Node.js 22 和 npm。先在仓库根目录运行以下命令。
 
 ```bash
-cd <alemonjs项目>
-npm i /path/to/Tci-Farm
+npm ci
+npm run build
+npm test
 ```
 
-### 通用步骤
+- `npm run dev` 通过 `app.ts` 加载源码。接入机器人时，在本地配置 `alemon.config.yaml`，不要提交凭据。
+- `npm test` 依次执行类型检查、ESLint、构建和 Node 测试。测试使用临时数据目录，覆盖真实引擎启动和浏览器截图。扫码、登录凭据、游戏账号和对外发消息使用模拟数据。
+- 渲染需要本机 Chrome 或 Edge。找不到浏览器时将 `TCI_BROWSER` 设为可执行文件的绝对路径。
 
-1. 安装引擎依赖（首次）：
-   ```bash
-   cd node_modules/tci-farm/engine && npm install
-   ```
-   或直接执行 `node node_modules/tci-farm/scripts/install-engine.mjs`
+## 接入已有机器人
 
-2. 图片渲染使用本机浏览器（Edge / Chrome），无需下载 Chromium：
-   ```bash
-   # 自动查找，找不到时用环境变量指定
-   TCI_BROWSER=/path/to/chrome npm start
-   ```
+宿主需要 ALemonJS 2.1.130 或以上。在本地仓库执行 `npm run build` 后，在宿主项目执行 `npm i /path/to/Tci-Farm`，按宿主的插件加载方式注册 `tci-farm`。安装已发布的版本可直接执行 `npm i tci-farm`。
 
-3. 启动机器人，发 `#农场帮助` 验证。
+安装时会自动执行 `scripts/install-engine.mjs`。如果跳过了安装脚本或引擎依赖安装失败，在插件根目录执行 `node scripts/install-engine.mjs`。启动机器人后发送 `#农场帮助`。
+
+升级时沿用原来的 `TCI_FARM_DATA` 路径。默认在插件根目录的 `data/` 下读取 `bindings.json` 和 `engine/`，无需迁移格式。建议将生产数据放在安装目录之外。续码只允许选择当前用户绑定的 QQ 农场。
 
 ## 目录结构
 
-```
-Tci-Farm/
-├── package.json
-├── src/
-│   ├── index.js             # defineChildren 入口
-│   ├── router.js            # 命令路由
-│   ├── response/            # 7 个命令的响应
-│   ├── model/               # 引擎客户端 / 绑定 / 数据整形 / 设置
-│   └── render/render.js     # 模板渲染 + 系统浏览器截图
-├── resources/farm/          # 图片模板与主题
-├── engine/                  # 内置引擎（无面板 runtime）
-└── scripts/install-engine.mjs
+```text
+app.ts                    本地开发入口
+src/
+├── index.ts              插件注册
+├── router.ts             群聊和私聊的指令路由
+├── app/                  路径配置、启动和卸载
+├── response/             消息事件与回复
+├── features/
+│   ├── account/          账号选择、默认账号、解绑与删除
+│   ├── login/            扫码、输码和续码
+│   ├── automation/       设置规则、参数解析、保存与回读
+│   └── farm/             概览、土地、背包和设置卡片数据
+└── infrastructure/       引擎 IPC、绑定持久化、平台和浏览器适配
+engine/                   原版游戏引擎，独立子进程
+resources/                HTML 模板与样式
+test/                     Node 回归测试
 ```
 
 ## 引擎说明

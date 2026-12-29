@@ -3,27 +3,39 @@
   "version": "1.0.0",
   "description": "Tci-Farm：自带引擎的 QQ 农场助手（ALemonJS 插件）",
   "type": "module",
-  "main": "src/index.js",
+  "main": "./lib/index.js",
   "exports": {
-    ".": "./src/index.js",
+    ".": "./lib/index.js",
     "./package.json": "./package.json"
   },
   "files": [
-    "src",
-    "engine",
+    "lib",
+    "engine/core",
+    "engine/qq-login",
+    "engine/vendor",
+    "!engine/**/node_modules/**",
+    "engine/runner.cjs",
+    "engine/package.json",
     "resources",
     "docs",
-    "README.md"
+    "README.md",
+    "scripts/install-engine.mjs"
   ],
   "scripts": {
-    "postinstall": "node scripts/install-engine.mjs"
+    "postinstall": "node scripts/install-engine.mjs",
+    "dev": "lvy app.ts",
+    "build": "lvy build",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src app.ts",
+    "test": "npm run typecheck && npm run lint && npm run build && node --test test/*.test.mjs",
+    "prepack": "npm run build"
   },
   "dependencies": {
     "art-template": "^4.13.2",
     "puppeteer-core": "^24.0.0"
   },
   "peerDependencies": {
-    "alemonjs": ">=2.1.0"
+    "alemonjs": ">=2.1.130"
   },
   "keywords": [
     "alemonjs",
@@ -36,6 +48,13 @@
   },
   "license": "MIT",
   "devDependencies": {
-    "alemonjs": "^2.1.127"
+    "alemonjs": "^2.1.130",
+    "@types/node": "^26.6.5",
+    "lvyjs": "^0.4.0",
+    "typescript": "npm:@typescript/typescript6@^6.0.2",
+    "typescript-eslint": "^8.19.1",
+    "eslint": "^9.14.0",
+    "@eslint/js": "^9.14.0",
+    "prettier": "^3.5.3"
   }
 }
