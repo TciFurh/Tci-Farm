@@ -1,0 +1,9 @@
+{
+  "name": "tci-farm-plugin",
+  "type": "module",
+  "version": "2.5.4",
+  "description": "",
+  "main": "index.js",
+  "keywords": [],
+  "author": ""
+}
