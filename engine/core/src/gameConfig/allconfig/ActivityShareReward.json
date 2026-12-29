@@ -1,0 +1,20 @@
+[
+  {
+    "id": 161,
+    "uiid": "HappySharePanel;HappyShareRecordPanel;HappyShareArkResultPanel",
+    "share_id": 22,
+    "share_type": 22,
+    "jump_close_uiids": "S3SaijiMainUI",
+    "pack_name": "快乐包",
+    "score_name": "快乐值"
+  },
+  {
+    "id": 154,
+    "uiid": "S4HappySharePanel;S4HappyShareRecordPanel;S4HappyShareArkResultPanel",
+    "share_id": 24,
+    "share_type": 24,
+    "jump_close_uiids": "S4MainUI",
+    "pack_name": "快乐包",
+    "score_name": "快乐值"
+  }
+]

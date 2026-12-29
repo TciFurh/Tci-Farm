@@ -1,0 +1,42 @@
+[
+  {
+    "toy_id": 70110001,
+    "toy_type": "普通玩具",
+    "event_weights": "700004:100;700008:100;700012:100;700016:100;700020:100",
+    "desc": "事件概率提升",
+    "desc_icon": "gui/texture/petdog/petTravel/petTravelRecord/img_petTravelRecord_quality2/spriteFrame",
+    "star": 3
+  },
+  {
+    "toy_id": 70110003,
+    "toy_type": "普通玩具",
+    "event_weights": "700002:30;700003:30;700006:30;700007:30;700010:30;700011:30;700014:30;700015:30;700018:30;700019:30;700022:30;700023:30;700024:30;700025:30;700026:30;700027:30;700028:30;700029:30;700030:30;700031:30",
+    "desc": "事件概率小幅提升",
+    "desc_icon": "gui/texture/petdog/petTravel/petTravelRecord/img_petTravelRecord_quality0/spriteFrame",
+    "star": 1
+  },
+  {
+    "toy_id": 70110004,
+    "toy_type": "普通玩具",
+    "event_weights": "700002:100;700003:100;700006:100;700007:100;700010:100;700011:100;700014:100;700015:100;700018:100;700019:100;700022:100;700023:100;700024:100;700025:100;700026:100;700027:100;700028:100;700029:100;700030:100;700031:100",
+    "desc": "事件概率提升",
+    "desc_icon": "gui/texture/petdog/petTravel/petTravelRecord/img_petTravelRecord_quality0/spriteFrame",
+    "star": 1
+  },
+  {
+    "toy_id": 70110008,
+    "toy_type": "普通玩具",
+    "event_weights": "700001:100;700005:100;700009:100;700013:100;700017:100",
+    "desc": "事件概率提升",
+    "desc_icon": "gui/texture/petdog/petTravel/petTravelRecord/img_petTravelRecord_quality1/spriteFrame",
+    "star": 2
+  },
+  {
+    "toy_id": 70110000,
+    "toy_type": "特殊玩具",
+    "event_weights": null,
+    "desc": "获得藏品的概率提升",
+    "desc_icon": null,
+    "star": 0
+  }
+]

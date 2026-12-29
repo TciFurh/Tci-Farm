@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "unlock_level": 1,
+    "relation_type": 1,
+    "rewards": null
+  },
+  {
+    "id": 2,
+    "unlock_level": 2,
+    "relation_type": 1,
+    "rewards": "2166:1"
+  },
+  {
+    "id": 3,
+    "unlock_level": 3,
+    "relation_type": 1,
+    "rewards": "401009:1"
+  },
+  {
+    "id": 4,
+    "unlock_level": 4,
+    "relation_type": 1,
+    "rewards": null
+  },
+  {
+    "id": 5,
+    "unlock_level": 1,
+    "relation_type": 2,
+    "rewards": null
+  },
+  {
+    "id": 6,
+    "unlock_level": 2,
+    "relation_type": 2,
+    "rewards": "2167:1"
+  },
+  {
+    "id": 7,
+    "unlock_level": 3,
+    "relation_type": 2,
+    "rewards": "401010:1"
+  },
+  {
+    "id": 8,
+    "unlock_level": 4,
+    "relation_type": 2,
+    "rewards": null
+  },
+  {
+    "id": 9,
+    "unlock_level": 1,
+    "relation_type": 3,
+    "rewards": null
+  },
+  {
+    "id": 10,
+    "unlock_level": 2,
+    "relation_type": 3,
+    "rewards": "2168:1"
+  },
+  {
+    "id": 11,
+    "unlock_level": 3,
+    "relation_type": 3,
+    "rewards": "401011:1"
+  },
+  {
+    "id": 12,
+    "unlock_level": 4,
+    "relation_type": 3,
+    "rewards": null
+  },
+  {
+    "id": 13,
+    "unlock_level": 1,
+    "relation_type": 4,
+    "rewards": null
+  },
+  {
+    "id": 14,
+    "unlock_level": 2,
+    "relation_type": 4,
+    "rewards": "2169:1"
+  },
+  {
+    "id": 15,
+    "unlock_level": 3,
+    "relation_type": 4,
+    "rewards": "401012:1"
+  },
+  {
+    "id": 16,
+    "unlock_level": 4,
+    "relation_type": 4,
+    "rewards": null
+  }
+]

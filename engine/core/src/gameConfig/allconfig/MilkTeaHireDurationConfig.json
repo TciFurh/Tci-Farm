@@ -1,0 +1,26 @@
+[
+  {
+    "activity_id": 2026110101,
+    "duration_id": 1,
+    "duration_sec": 14400,
+    "display_order": 1,
+    "duration_cost": "1041:40",
+    "min_remaining_business_sec": 600
+  },
+  {
+    "activity_id": 2026110101,
+    "duration_id": 2,
+    "duration_sec": 43200,
+    "display_order": 2,
+    "duration_cost": "1041:130",
+    "min_remaining_business_sec": 14401
+  },
+  {
+    "activity_id": 2026110101,
+    "duration_id": 3,
+    "duration_sec": 86400,
+    "display_order": 3,
+    "duration_cost": "1041:270",
+    "min_remaining_business_sec": 43201
+  }
+]

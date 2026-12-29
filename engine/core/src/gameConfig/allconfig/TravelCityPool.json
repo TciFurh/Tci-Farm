@@ -1,0 +1,38 @@
+[
+  {
+    "city_pool_id": 1,
+    "area_id": 1,
+    "level": 1,
+    "pool_type": "普通城市池"
+  },
+  {
+    "city_pool_id": 2,
+    "area_id": 1,
+    "level": 2,
+    "pool_type": "普通城市池"
+  },
+  {
+    "city_pool_id": 3,
+    "area_id": 1,
+    "level": 3,
+    "pool_type": "普通城市池"
+  },
+  {
+    "city_pool_id": 4,
+    "area_id": 1,
+    "level": 4,
+    "pool_type": "普通城市池"
+  },
+  {
+    "city_pool_id": 5,
+    "area_id": 1,
+    "level": 5,
+    "pool_type": "普通城市池"
+  },
+  {
+    "city_pool_id": 6,
+    "area_id": 1,
+    "level": 5,
+    "pool_type": "隐藏城市池"
+  }
+]

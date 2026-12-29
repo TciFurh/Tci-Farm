@@ -1,0 +1,114 @@
+[
+  {
+    "id": 1,
+    "phase_name": "新月",
+    "moon_asset": "gui/texture/moon/moon_1/spriteFrame",
+    "moon_position": {
+      "x": 117,
+      "y": 940
+    },
+    "moon_scale": {
+      "x": 1,
+      "y": 1
+    },
+    "parent": "Scene/MidLayer/moonParent"
+  },
+  {
+    "id": 2,
+    "phase_name": "娥眉",
+    "moon_asset": "gui/texture/moon/moon_2/spriteFrame",
+    "moon_position": {
+      "x": 117,
+      "y": 940
+    },
+    "moon_scale": {
+      "x": 1,
+      "y": 1
+    },
+    "parent": "Scene/MidLayer/moonParent"
+  },
+  {
+    "id": 3,
+    "phase_name": "上弦",
+    "moon_asset": "gui/texture/moon/moon_3/spriteFrame",
+    "moon_position": {
+      "x": 117,
+      "y": 940
+    },
+    "moon_scale": {
+      "x": 1,
+      "y": 1
+    },
+    "parent": "Scene/MidLayer/moonParent"
+  },
+  {
+    "id": 4,
+    "phase_name": "盈凸",
+    "moon_asset": "gui/texture/moon/moon_4/spriteFrame",
+    "moon_position": {
+      "x": 117,
+      "y": 940
+    },
+    "moon_scale": {
+      "x": 1,
+      "y": 1
+    },
+    "parent": "Scene/MidLayer/moonParent"
+  },
+  {
+    "id": 5,
+    "phase_name": "满月",
+    "moon_asset": "gui/texture/moon/moon_5/spriteFrame",
+    "moon_position": {
+      "x": 117,
+      "y": 940
+    },
+    "moon_scale": {
+      "x": 1,
+      "y": 1
+    },
+    "parent": "Scene/MidLayer/moonParent"
+  },
+  {
+    "id": 6,
+    "phase_name": "亏凸",
+    "moon_asset": "gui/texture/moon/moon_6/spriteFrame",
+    "moon_position": {
+      "x": 117,
+      "y": 940
+    },
+    "moon_scale": {
+      "x": 1,
+      "y": 1
+    },
+    "parent": "Scene/MidLayer/moonParent"
+  },
+  {
+    "id": 7,
+    "phase_name": "下弦",
+    "moon_asset": "gui/texture/moon/moon_7/spriteFrame",
+    "moon_position": {
+      "x": 117,
+      "y": 940
+    },
+    "moon_scale": {
+      "x": 1,
+      "y": 1
+    },
+    "parent": "Scene/MidLayer/moonParent"
+  },
+  {
+    "id": 8,
+    "phase_name": "残月",
+    "moon_asset": "gui/texture/moon/moon_8/spriteFrame",
+    "moon_position": {
+      "x": 117,
+      "y": 940
+    },
+    "moon_scale": {
+      "x": 1,
+      "y": 1
+    },
+    "parent": "Scene/MidLayer/moonParent"
+  }
+]

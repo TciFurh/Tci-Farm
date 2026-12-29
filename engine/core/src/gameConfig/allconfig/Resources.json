@@ -1,0 +1,613 @@
+[
+  {
+    "id": 1001,
+    "load_priority": 10,
+    "load_bundle": "resources",
+    "level_limit": 1,
+    "lod": null
+  },
+  {
+    "id": 1002,
+    "load_priority": 10,
+    "load_bundle": "resources",
+    "level_limit": 1,
+    "lod": null
+  },
+  {
+    "id": 1003,
+    "load_priority": 10,
+    "load_bundle": "resources",
+    "level_limit": 1,
+    "lod": null
+  },
+  {
+    "id": 1004,
+    "load_priority": 10,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": null
+  },
+  {
+    "id": 1005,
+    "load_priority": 0,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": null
+  },
+  {
+    "id": 1007,
+    "load_priority": 0,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": null
+  },
+  {
+    "id": 1009,
+    "load_priority": 10,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": 1
+  },
+  {
+    "id": 1010,
+    "load_priority": 10,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": 1
+  },
+  {
+    "id": 1011,
+    "load_priority": 10,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": 1
+  },
+  {
+    "id": 1012,
+    "load_priority": 10,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": 1
+  },
+  {
+    "id": 1013,
+    "load_priority": 10,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": 1
+  },
+  {
+    "id": 1015,
+    "load_priority": 10,
+    "load_bundle": "commonRes",
+    "level_limit": 1,
+    "lod": null
+  },
+  {
+    "id": 1016,
+    "load_priority": 4,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": null
+  },
+  {
+    "id": 1017,
+    "load_priority": 10,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": null
+  },
+  {
+    "id": 1019,
+    "load_priority": 10,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": null
+  },
+  {
+    "id": 1021,
+    "load_priority": 3,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": null
+  },
+  {
+    "id": 1022,
+    "load_priority": 0,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": null
+  },
+  {
+    "id": 1023,
+    "load_priority": 10,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": null
+  },
+  {
+    "id": 1024,
+    "load_priority": 10,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": null
+  },
+  {
+    "id": 1025,
+    "load_priority": 5,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": null
+  },
+  {
+    "id": 1026,
+    "load_priority": 10,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": null
+  },
+  {
+    "id": 1040,
+    "load_priority": 20,
+    "load_bundle": "delayRes",
+    "level_limit": 8,
+    "lod": 1
+  },
+  {
+    "id": 1043,
+    "load_priority": 10,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": null
+  },
+  {
+    "id": 1044,
+    "load_priority": 10,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": null
+  },
+  {
+    "id": 1045,
+    "load_priority": 20,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": null
+  },
+  {
+    "id": 1048,
+    "load_priority": 20,
+    "load_bundle": "extraRes",
+    "level_limit": 16,
+    "lod": 1
+  },
+  {
+    "id": 1057,
+    "load_priority": 10,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": null
+  },
+  {
+    "id": 1081,
+    "load_priority": 10,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": null
+  },
+  {
+    "id": 1103,
+    "load_priority": 10,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": null
+  },
+  {
+    "id": 1105,
+    "load_priority": 10,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": null
+  },
+  {
+    "id": 1142,
+    "load_priority": 0,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": null
+  },
+  {
+    "id": 1248,
+    "load_priority": 0,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": null
+  },
+  {
+    "id": 2002,
+    "load_priority": 10,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": null
+  },
+  {
+    "id": 2003,
+    "load_priority": 10,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": null
+  },
+  {
+    "id": 2009,
+    "load_priority": 1,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": null
+  },
+  {
+    "id": 2010,
+    "load_priority": 1,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": null
+  },
+  {
+    "id": 2011,
+    "load_priority": 10,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": null
+  },
+  {
+    "id": 2012,
+    "load_priority": 1,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": null
+  },
+  {
+    "id": 2015,
+    "load_priority": 10,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": null
+  },
+  {
+    "id": 2018,
+    "load_priority": 2,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": null
+  },
+  {
+    "id": 2019,
+    "load_priority": 2,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": null
+  },
+  {
+    "id": 2020,
+    "load_priority": 2,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": null
+  },
+  {
+    "id": 2021,
+    "load_priority": 2,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": null
+  },
+  {
+    "id": 2023,
+    "load_priority": 4,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": null
+  },
+  {
+    "id": 4001,
+    "load_priority": 10,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": null
+  },
+  {
+    "id": 4002,
+    "load_priority": 10,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": 2
+  },
+  {
+    "id": 4003,
+    "load_priority": 10,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": 2
+  },
+  {
+    "id": 4004,
+    "load_priority": 10,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": 2
+  },
+  {
+    "id": 4005,
+    "load_priority": 10,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": 2
+  },
+  {
+    "id": 4011,
+    "load_priority": 10,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": null
+  },
+  {
+    "id": 4012,
+    "load_priority": -1,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": null
+  },
+  {
+    "id": 4013,
+    "load_priority": 6,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": 0
+  },
+  {
+    "id": 4014,
+    "load_priority": 6,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": 0
+  },
+  {
+    "id": 4015,
+    "load_priority": 6,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": 0
+  },
+  {
+    "id": 4016,
+    "load_priority": 2,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": 0
+  },
+  {
+    "id": 4017,
+    "load_priority": 6,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": 0
+  },
+  {
+    "id": 4018,
+    "load_priority": -1,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": null
+  },
+  {
+    "id": 4019,
+    "load_priority": -1,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": 2
+  },
+  {
+    "id": 4020,
+    "load_priority": -1,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": null
+  },
+  {
+    "id": 4024,
+    "load_priority": 2,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": null
+  },
+  {
+    "id": 4026,
+    "load_priority": 2,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": null
+  },
+  {
+    "id": 4035,
+    "load_priority": 7,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": 2
+  },
+  {
+    "id": 4036,
+    "load_priority": 7,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": 2
+  },
+  {
+    "id": 4037,
+    "load_priority": 7,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": 2
+  },
+  {
+    "id": 4038,
+    "load_priority": 20,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": 2
+  },
+  {
+    "id": 4039,
+    "load_priority": 7,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": 2
+  },
+  {
+    "id": 4040,
+    "load_priority": 7,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": null
+  },
+  {
+    "id": 4041,
+    "load_priority": 7,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": null
+  },
+  {
+    "id": 4080,
+    "load_priority": 6,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": 2
+  },
+  {
+    "id": 4081,
+    "load_priority": 6,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": 2
+  },
+  {
+    "id": 4082,
+    "load_priority": 6,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": 2
+  },
+  {
+    "id": 4084,
+    "load_priority": 6,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": 2
+  },
+  {
+    "id": 4085,
+    "load_priority": 6,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": 2
+  },
+  {
+    "id": 4086,
+    "load_priority": 6,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": 2
+  },
+  {
+    "id": 4087,
+    "load_priority": 6,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": 2
+  },
+  {
+    "id": 4088,
+    "load_priority": 6,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": 2
+  },
+  {
+    "id": 4089,
+    "load_priority": 6,
+    "load_bundle": "extraRes",
+    "level_limit": 1,
+    "lod": 2
+  },
+  {
+    "id": 20002,
+    "load_priority": 3,
+    "load_bundle": "plant",
+    "level_limit": 1
+  },
+  {
+    "id": 20003,
+    "load_priority": 3,
+    "load_bundle": "plant",
+    "level_limit": 1
+  },
+  {
+    "id": 20059,
+    "load_priority": 3,
+    "load_bundle": "plant",
+    "level_limit": 1
+  },
+  {
+    "id": 20065,
+    "load_priority": 3,
+    "load_bundle": "plant",
+    "level_limit": 1
+  },
+  {
+    "id": 20064,
+    "load_priority": 3,
+    "load_bundle": "plant",
+    "level_limit": 1
+  },
+  {
+    "id": 20060,
+    "load_priority": 3,
+    "load_bundle": "plant",
+    "level_limit": 1
+  },
+  {
+    "id": 20061,
+    "load_priority": 3,
+    "load_bundle": "plant",
+    "level_limit": 1
+  },
+  {
+    "id": 20004,
+    "load_priority": 3,
+    "load_bundle": "plant",
+    "level_limit": 1
+  },
+  {
+    "id": 20066,
+    "load_priority": 3,
+    "load_bundle": "plant",
+    "level_limit": 1
+  },
+  {
+    "id": 20005,
+    "load_priority": 3,
+    "load_bundle": "plant",
+    "level_limit": 1
+  },
+  {
+    "id": 20071,
+    "load_priority": 3,
+    "load_bundle": "plant",
+    "level_limit": 1
+  },
+  {
+    "id": 20096,
+    "load_priority": 3,
+    "load_bundle": "plant",
+    "level_limit": 1
+  }
+]

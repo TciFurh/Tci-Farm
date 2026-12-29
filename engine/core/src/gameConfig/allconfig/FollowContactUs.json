@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "follow_gift": "80011:5",
+    "platform": 1,
+    "entry_icon_path": null,
+    "title": "关注",
+    "desc": "尽 在 Q Q 经 典 农 场 频 道 等 你 ！",
+    "tab_names": "QQ频道;公众号;小红书",
+    "go_btn_text": "前往",
+    "group_tips": "首次加入官方频道奖励"
+  },
+  {
+    "id": 2,
+    "follow_gift": "80011:5",
+    "platform": 2,
+    "entry_icon_path": "gui/texture/common/btn_contactus_wx/spriteFrame",
+    "title": "关注",
+    "desc": "尽 在 Q Q 经 典 农 场 游 戏 圈 等 你 ！",
+    "tab_names": "游戏圈;公众号;小红书",
+    "go_btn_text": "前往",
+    "group_tips": "首次加入游戏圈奖励"
+  }
+]

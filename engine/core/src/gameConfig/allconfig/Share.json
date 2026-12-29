@@ -1,0 +1,324 @@
+[
+  {
+    "share_id": 1,
+    "share_name": "主界面分享 ",
+    "rewards": "100003:5",
+    "global_scene_ids": "1",
+    "share_type": 1
+  },
+  {
+    "share_id": 2,
+    "share_name": "邀请好友",
+    "rewards": null,
+    "global_scene_ids": "1",
+    "share_type": 1
+  },
+  {
+    "share_id": 3,
+    "share_name": "开地分享",
+    "rewards": null,
+    "global_scene_ids": "1",
+    "share_type": 1
+  },
+  {
+    "share_id": 4,
+    "share_name": "狗活动邀请",
+    "rewards": null,
+    "global_scene_ids": "1",
+    "share_type": 1
+  },
+  {
+    "share_id": 5,
+    "share_name": "任务分享",
+    "rewards": null,
+    "global_scene_ids": "1",
+    "share_type": 1
+  },
+  {
+    "share_id": 6,
+    "share_name": "友谊树邀请",
+    "rewards": null,
+    "global_scene_ids": "1",
+    "share_type": 1
+  },
+  {
+    "share_id": 7,
+    "share_name": "开放域分享",
+    "rewards": null,
+    "global_scene_ids": "1",
+    "share_type": 1
+  },
+  {
+    "share_id": 8,
+    "share_name": "好友界面-邀请-更多好友",
+    "rewards": null,
+    "global_scene_ids": "1",
+    "share_type": 100
+  },
+  {
+    "share_id": 9,
+    "share_name": "微信-胶囊-分享",
+    "rewards": null,
+    "global_scene_ids": "1",
+    "share_type": 1
+  },
+  {
+    "share_id": 10,
+    "share_name": "社区分享",
+    "rewards": null,
+    "global_scene_ids": "1",
+    "share_type": 5
+  },
+  {
+    "share_id": 11,
+    "share_name": "青梅酿酒分享",
+    "rewards": null,
+    "global_scene_ids": "1",
+    "share_type": 6
+  },
+  {
+    "share_id": 12,
+    "share_name": "故友重逢召回",
+    "rewards": null,
+    "global_scene_ids": "1",
+    "share_type": 12
+  },
+  {
+    "share_id": 13,
+    "share_name": "邀好友领红包",
+    "rewards": null,
+    "global_scene_ids": "1",
+    "share_type": 7
+  },
+  {
+    "share_id": 14,
+    "share_name": "赛季游记分享",
+    "rewards": null,
+    "global_scene_ids": "1",
+    "share_type": 8
+  },
+  {
+    "share_id": 15,
+    "share_name": "公益小红花分享",
+    "rewards": "20883:6",
+    "global_scene_ids": "1",
+    "share_type": 15
+  },
+  {
+    "share_id": 17,
+    "share_name": "S3pk胜利",
+    "rewards": null,
+    "global_scene_ids": "1",
+    "share_type": 17
+  },
+  {
+    "share_id": 18,
+    "share_name": "S3pk失败",
+    "rewards": null,
+    "global_scene_ids": "1",
+    "share_type": 18
+  },
+  {
+    "share_id": 19,
+    "share_name": "微信打招呼分享",
+    "rewards": null,
+    "global_scene_ids": "1",
+    "share_type": 19
+  },
+  {
+    "share_id": 20,
+    "share_name": "烟花燃放提醒",
+    "rewards": null,
+    "global_scene_ids": "1",
+    "share_type": 20
+  },
+  {
+    "share_id": 21,
+    "share_name": "商城礼包分享",
+    "rewards": null,
+    "global_scene_ids": "1",
+    "share_type": 21
+  },
+  {
+    "share_id": 22,
+    "share_name": "分享活动分享",
+    "rewards": null,
+    "global_scene_ids": "1",
+    "share_type": 22
+  },
+  {
+    "share_id": 23,
+    "share_name": "第四赛季排行榜炫耀分享",
+    "rewards": null,
+    "global_scene_ids": "1",
+    "share_type": 23
+  },
+  {
+    "share_id": 24,
+    "share_name": "第四赛季分享活动分享",
+    "rewards": null,
+    "global_scene_ids": "1",
+    "share_type": 24
+  },
+  {
+    "share_id": 25,
+    "share_name": "第四赛季工作空闲中分享",
+    "rewards": null,
+    "global_scene_ids": "1",
+    "share_type": 25
+  },
+  {
+    "share_id": 26,
+    "share_name": "第四赛季商城礼包分享",
+    "rewards": null,
+    "global_scene_ids": "1",
+    "share_type": 21
+  },
+  {
+    "share_id": 27,
+    "share_name": "第四赛季群排行榜分享",
+    "rewards": null,
+    "global_scene_ids": "1",
+    "share_type": 27
+  },
+  {
+    "share_id": 28,
+    "share_name": "枫叶市集分享",
+    "rewards": null,
+    "global_scene_ids": "1",
+    "share_type": 28
+  },
+  {
+    "share_id": 29,
+    "share_name": "邀友好礼活动分享",
+    "rewards": null,
+    "global_scene_ids": "1",
+    "share_type": 1
+  },
+  {
+    "share_id": 30,
+    "share_name": "宠物同游好友分享",
+    "rewards": null,
+    "global_scene_ids": "1",
+    "share_type": 29
+  },
+  {
+    "share_id": 31,
+    "share_name": "装扮抽奖-有福同享",
+    "rewards": null,
+    "global_scene_ids": "1",
+    "share_type": 31
+  },
+  {
+    "share_id": 32,
+    "share_name": "琼酿换万金",
+    "rewards": null,
+    "global_scene_ids": "1",
+    "share_type": 32
+  },
+  {
+    "share_id": 101,
+    "share_name": "牧场测试资格分享",
+    "rewards": null,
+    "global_scene_ids": "2",
+    "share_type": 101
+  },
+  {
+    "share_id": 102,
+    "share_name": "牧场每日分享",
+    "rewards": "80021:5",
+    "global_scene_ids": "2",
+    "share_type": 101
+  },
+  {
+    "share_id": 103,
+    "share_name": "牧场任务分享",
+    "rewards": null,
+    "global_scene_ids": "2",
+    "share_type": 101
+  },
+  {
+    "share_id": 104,
+    "share_name": "牧场好友界面-邀请-更多好友",
+    "rewards": null,
+    "global_scene_ids": "2",
+    "share_type": 101
+  },
+  {
+    "share_id": 105,
+    "share_name": "牧场邀请好友",
+    "rewards": null,
+    "global_scene_ids": "2",
+    "share_type": 101
+  },
+  {
+    "share_id": 106,
+    "share_name": "牧场巨无霸分享",
+    "rewards": null,
+    "global_scene_ids": "2",
+    "share_type": 106
+  },
+  {
+    "share_id": 107,
+    "share_name": "排行榜炫耀",
+    "rewards": null,
+    "global_scene_ids": "2",
+    "share_type": 101
+  },
+  {
+    "share_id": 108,
+    "share_name": "牧歌初启-牧友同行-邀请好友",
+    "rewards": null,
+    "global_scene_ids": "1",
+    "share_type": 101
+  },
+  {
+    "share_id": 109,
+    "share_name": "牧歌初启-牧场人格",
+    "rewards": null,
+    "global_scene_ids": "1",
+    "share_type": 101
+  },
+  {
+    "share_id": 110,
+    "share_name": "牧场闪耀分享",
+    "rewards": null,
+    "global_scene_ids": "2",
+    "share_type": 110
+  },
+  {
+    "share_id": 111,
+    "share_name": "年报分享",
+    "rewards": null,
+    "global_scene_ids": "1",
+    "share_type": 111
+  },
+  {
+    "share_id": 201,
+    "share_name": "餐厅常规分享",
+    "rewards": null,
+    "global_scene_ids": "3",
+    "share_type": 201
+  },
+  {
+    "share_id": 202,
+    "share_name": "餐厅求雇佣分享",
+    "rewards": null,
+    "global_scene_ids": "3",
+    "share_type": 202
+  },
+  {
+    "share_id": 203,
+    "share_name": "餐厅邀请得红包分享",
+    "rewards": null,
+    "global_scene_ids": "3",
+    "share_type": 203
+  },
+  {
+    "share_id": 204,
+    "share_name": "餐厅每日分享",
+    "rewards": "80041:1",
+    "global_scene_ids": "3",
+    "share_type": 201
+  }
+]

@@ -1,0 +1,296 @@
+[
+  {
+    "id": 1,
+    "question_id": 1,
+    "text": "睁眼就开始玩，玩到睡前",
+    "order": 0,
+    "order_text": "A"
+  },
+  {
+    "id": 2,
+    "question_id": 1,
+    "text": "偶尔想起来才上线玩一下",
+    "order": 1,
+    "order_text": "B"
+  },
+  {
+    "id": 3,
+    "question_id": 1,
+    "text": "好友给我发链接了我就点进去玩玩",
+    "order": 2,
+    "order_text": "C"
+  },
+  {
+    "id": 4,
+    "question_id": 1,
+    "text": "有人偷我菜的时候 ",
+    "order": 3,
+    "order_text": "D"
+  },
+  {
+    "id": 5,
+    "question_id": 2,
+    "text": "收自己的菜",
+    "order": 0,
+    "order_text": "A"
+  },
+  {
+    "id": 6,
+    "question_id": 2,
+    "text": "先去偷好友的菜",
+    "order": 1,
+    "order_text": "B"
+  },
+  {
+    "id": 7,
+    "question_id": 2,
+    "text": "领每日任务奖励",
+    "order": 2,
+    "order_text": "C"
+  },
+  {
+    "id": 8,
+    "question_id": 2,
+    "text": "给没熟的菜施肥催熟",
+    "order": 3,
+    "order_text": "D"
+  },
+  {
+    "id": 9,
+    "question_id": 2,
+    "text": "和小狗互动",
+    "order": 4,
+    "order_text": "E"
+  },
+  {
+    "id": 10,
+    "question_id": 3,
+    "text": "当前等级金币收益最高的作物",
+    "order": 0,
+    "order_text": "A"
+  },
+  {
+    "id": 11,
+    "question_id": 3,
+    "text": "当前等级经验收益最高的作物",
+    "order": 1,
+    "order_text": "B"
+  },
+  {
+    "id": 12,
+    "question_id": 3,
+    "text": "活动限定作物",
+    "order": 2,
+    "order_text": "C"
+  },
+  {
+    "id": 13,
+    "question_id": 3,
+    "text": "仓库里有啥种啥",
+    "order": 3,
+    "order_text": "D"
+  },
+  {
+    "id": 14,
+    "question_id": 3,
+    "text": "感兴趣的植物",
+    "order": 4,
+    "order_text": "E"
+  },
+  {
+    "id": 15,
+    "question_id": 4,
+    "text": "笑一笑算了",
+    "order": 0,
+    "order_text": "A"
+  },
+  {
+    "id": 16,
+    "question_id": 4,
+    "text": "迅速删除农场好友",
+    "order": 1,
+    "order_text": "B"
+  },
+  {
+    "id": 17,
+    "question_id": 4,
+    "text": "记在心里，一定要偷回来",
+    "order": 2,
+    "order_text": "C"
+  },
+  {
+    "id": 18,
+    "question_id": 4,
+    "text": "截图发给朋友怒斥",
+    "order": 3,
+    "order_text": "D"
+  },
+  {
+    "id": 19,
+    "question_id": 5,
+    "text": "从来不点",
+    "order": 0,
+    "order_text": "A"
+  },
+  {
+    "id": 20,
+    "question_id": 5,
+    "text": "看心情点",
+    "order": 1,
+    "order_text": "B"
+  },
+  {
+    "id": 21,
+    "question_id": 5,
+    "text": "回个表情包",
+    "order": 2,
+    "order_text": "C"
+  },
+  {
+    "id": 22,
+    "question_id": 5,
+    "text": "每次都点进去玩两下",
+    "order": 3,
+    "order_text": "D"
+  },
+  {
+    "id": 23,
+    "question_id": 6,
+    "text": "不爱玩",
+    "order": 0,
+    "order_text": "A"
+  },
+  {
+    "id": 24,
+    "question_id": 6,
+    "text": "精心打理标语",
+    "order": 1,
+    "order_text": "B"
+  },
+  {
+    "id": 25,
+    "question_id": 6,
+    "text": "这是什么",
+    "order": 2,
+    "order_text": "C"
+  },
+  {
+    "id": 26,
+    "question_id": 6,
+    "text": "经常和朋友互动",
+    "order": 3,
+    "order_text": "D"
+  },
+  {
+    "id": 27,
+    "question_id": 7,
+    "text": "不会，想起来了才进农场",
+    "order": 0,
+    "order_text": "A"
+  },
+  {
+    "id": 28,
+    "question_id": 7,
+    "text": "会，有个模糊的印象",
+    "order": 1,
+    "order_text": "B"
+  },
+  {
+    "id": 29,
+    "question_id": 7,
+    "text": "会，反复查看确认",
+    "order": 2,
+    "order_text": "C"
+  },
+  {
+    "id": 30,
+    "question_id": 7,
+    "text": "不会，催肥大师不需要记时间",
+    "order": 3,
+    "order_text": "D"
+  },
+  {
+    "id": 31,
+    "question_id": 8,
+    "text": "最新活动款",
+    "order": 0,
+    "order_text": "A"
+  },
+  {
+    "id": 32,
+    "question_id": 8,
+    "text": "混搭喜欢的装扮",
+    "order": 1,
+    "order_text": "B"
+  },
+  {
+    "id": 33,
+    "question_id": 8,
+    "text": "唯爱默认小屋",
+    "order": 2,
+    "order_text": "C"
+  },
+  {
+    "id": 34,
+    "question_id": 8,
+    "text": "必须套装",
+    "order": 3,
+    "order_text": "D"
+  },
+  {
+    "id": 35,
+    "question_id": 9,
+    "text": "不慌，先把菜偷了，到5%再充",
+    "order": 0,
+    "order_text": "A"
+  },
+  {
+    "id": 36,
+    "question_id": 9,
+    "text": "立刻充电",
+    "order": 1,
+    "order_text": "B"
+  },
+  {
+    "id": 37,
+    "question_id": 9,
+    "text": "开启省电模式",
+    "order": 2,
+    "order_text": "C"
+  },
+  {
+    "id": 38,
+    "question_id": 9,
+    "text": "不会让手机电量低于20%",
+    "order": 3,
+    "order_text": "D"
+  },
+  {
+    "id": 39,
+    "question_id": 10,
+    "text": "算好时间卡点收菜，一秒不差",
+    "order": 0,
+    "order_text": "A"
+  },
+  {
+    "id": 40,
+    "question_id": 10,
+    "text": "拜访好友时正好偷走好友刚成熟的菜",
+    "order": 1,
+    "order_text": "B"
+  },
+  {
+    "id": 41,
+    "question_id": 10,
+    "text": "精心装扮自己的农场",
+    "order": 2,
+    "order_text": "C"
+  },
+  {
+    "id": 42,
+    "question_id": 10,
+    "text": "什么都不干，挂机听背景音",
+    "order": 3,
+    "order_text": "D"
+  }
+]

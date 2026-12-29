@@ -1,0 +1,14 @@
+[
+  {
+    "avatar_id": 1,
+    "activity_id": 2026010101,
+    "avatar_name": "男生",
+    "avatar_img": "gui/texture/activity/annualReport/bigImg/img_annualReport_m10/spriteFrame"
+  },
+  {
+    "avatar_id": 2,
+    "activity_id": 2026010101,
+    "avatar_name": "女生",
+    "avatar_img": "gui/texture/activity/annualReport/bigImg/img_annualReport_f10/spriteFrame"
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1001,
+    "preset_name": "缤纷奶茶小屋",
+    "skin_id": 201012,
+    "default_part_ids": "210001;210002;210003;210004;210005;210006;210007",
+    "icon_asset": "gui/texture/skinDetail/img_skin_house_11/spriteFrame",
+    "owner_skin_id": 201012
+  },
+  {
+    "id": 1002,
+    "preset_name": "蜜熊奶茶小屋",
+    "skin_id": null,
+    "default_part_ids": "210041;210042;210043;210044;210045;210046;210047",
+    "icon_asset": "gui/texture/skinDetail/img_skin_house_12/spriteFrame",
+    "owner_skin_id": 201012
+  }
+]

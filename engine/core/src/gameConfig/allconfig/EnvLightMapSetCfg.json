@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "light_map_asset": "light2d/lightTexture/pingdeng_night_light/texture",
+    "control_mode": 1,
+    "param": "Scene/LightMapNode/staticLightNode",
+    "ambientColor": {
+      "x": 0.384313725490196,
+      "y": 0.447058823529412,
+      "z": 0.709803921568627
+    },
+    "order": 1
+  },
+  {
+    "id": 2,
+    "light_map_asset": "light2d/lightTexture/xiari_night_light/texture",
+    "control_mode": 1,
+    "param": "Scene/LightMapNode/staticLightNode",
+    "ambientColor": {
+      "x": 0.392156862745098,
+      "y": 0.423529411764706,
+      "z": 0.698039215686274
+    },
+    "order": 2
+  },
+  {
+    "id": 3,
+    "light_map_asset": "light2d/lightTexture/xiari_night_light/texture",
+    "control_mode": 1,
+    "param": "Scene/LightMapNode/staticLightNode",
+    "ambientColor": {
+      "x": 0.392156862745098,
+      "y": 0.423529411764706,
+      "z": 0.698039215686274
+    },
+    "order": 3
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "category_id": 1,
+    "category_type": 1,
+    "category_name": "稀有作物",
+    "sort_id": 1
+  },
+  {
+    "category_id": 2,
+    "category_type": 2,
+    "category_name": "装扮收集",
+    "sort_id": 2
+  }
+]

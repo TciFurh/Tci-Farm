@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "unlock_level": 1,
+    "relation_type": 1,
+    "privilege_reward": null
+  },
+  {
+    "id": 2,
+    "unlock_level": 2,
+    "relation_type": 1,
+    "privilege_reward": null
+  },
+  {
+    "id": 3,
+    "unlock_level": 3,
+    "relation_type": 1,
+    "privilege_reward": null
+  },
+  {
+    "id": 4,
+    "unlock_level": 4,
+    "relation_type": 1,
+    "privilege_reward": "1;2"
+  },
+  {
+    "id": 5,
+    "unlock_level": 1,
+    "relation_type": 2,
+    "privilege_reward": null
+  },
+  {
+    "id": 6,
+    "unlock_level": 2,
+    "relation_type": 2,
+    "privilege_reward": null
+  },
+  {
+    "id": 7,
+    "unlock_level": 3,
+    "relation_type": 2,
+    "privilege_reward": null
+  },
+  {
+    "id": 8,
+    "unlock_level": 4,
+    "relation_type": 2,
+    "privilege_reward": "1;2"
+  },
+  {
+    "id": 9,
+    "unlock_level": 1,
+    "relation_type": 3,
+    "privilege_reward": null
+  },
+  {
+    "id": 10,
+    "unlock_level": 2,
+    "relation_type": 3,
+    "privilege_reward": null
+  },
+  {
+    "id": 11,
+    "unlock_level": 3,
+    "relation_type": 3,
+    "privilege_reward": null
+  },
+  {
+    "id": 12,
+    "unlock_level": 4,
+    "relation_type": 3,
+    "privilege_reward": "1;2"
+  },
+  {
+    "id": 13,
+    "unlock_level": 1,
+    "relation_type": 4,
+    "privilege_reward": null
+  },
+  {
+    "id": 14,
+    "unlock_level": 2,
+    "relation_type": 4,
+    "privilege_reward": null
+  },
+  {
+    "id": 15,
+    "unlock_level": 3,
+    "relation_type": 4,
+    "privilege_reward": null
+  },
+  {
+    "id": 16,
+    "unlock_level": 4,
+    "relation_type": 4,
+    "privilege_reward": "1;2"
+  }
+]

@@ -1,0 +1,9 @@
+[
+  {
+    "id": 10001,
+    "is_enabled": 1,
+    "farm_owner_min_level": 10,
+    "template_content": " 系统版本更新订阅",
+    "template_key": "SYS_MSG_TYPE_WHATS_NEW"
+  }
+]

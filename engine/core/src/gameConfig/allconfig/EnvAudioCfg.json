@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "desc": "原始默认的，不要改变这个ID",
+    "bg_mode": 4,
+    "audio_mode": null,
+    "owner_audio_id": null,
+    "other_audio_id": null,
+    "bg_volume": {
+      "duration": 1.5,
+      "target": 0.7
+    },
+    "dayNight_ambient_id": 6001,
+    "weather_ambient_id": 0
+  },
+  {
+    "id": 2,
+    "desc": "夜晚播放",
+    "bg_mode": 4,
+    "audio_mode": null,
+    "owner_audio_id": null,
+    "other_audio_id": null,
+    "bg_volume": {
+      "duration": 1.5,
+      "target": 0.4
+    },
+    "dayNight_ambient_id": 50101001,
+    "weather_ambient_id": 0
+  }
+]

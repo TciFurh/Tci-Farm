@@ -1,0 +1,542 @@
+[
+  {
+    "value_id": 1,
+    "key": "register_at",
+    "name": "注册日期",
+    "value_type": "INT",
+    "fallback_value": null,
+    "required": true,
+    "format_type": "date"
+  },
+  {
+    "value_id": 2,
+    "key": "friend_count",
+    "name": "好友数",
+    "value_type": "INT",
+    "fallback_value": "0",
+    "required": false,
+    "format_type": null
+  },
+  {
+    "value_id": 3,
+    "key": "total_login_days",
+    "name": "累计登录天数",
+    "value_type": "INT",
+    "fallback_value": "0",
+    "required": true,
+    "format_type": null
+  },
+  {
+    "value_id": 4,
+    "key": "steal_times",
+    "name": "偷菜次数",
+    "value_type": "INT",
+    "fallback_value": "0",
+    "required": false,
+    "format_type": null
+  },
+  {
+    "value_id": 5,
+    "key": "stolen_times",
+    "name": "被偷次数",
+    "value_type": "INT",
+    "fallback_value": "0",
+    "required": false,
+    "format_type": null
+  },
+  {
+    "value_id": 6,
+    "key": "help_times",
+    "name": "助力次数",
+    "value_type": "INT",
+    "fallback_value": "0",
+    "required": false,
+    "format_type": "unit"
+  },
+  {
+    "value_id": 7,
+    "key": "mischief_times",
+    "name": "使坏次数",
+    "value_type": "INT",
+    "fallback_value": "0",
+    "required": false,
+    "format_type": "unit"
+  },
+  {
+    "value_id": 8,
+    "key": "mutant_times",
+    "name": "变异次数",
+    "value_type": "INT",
+    "fallback_value": "0",
+    "required": false,
+    "format_type": null
+  },
+  {
+    "value_id": 9,
+    "key": "harvest_times",
+    "name": "收获次数",
+    "value_type": "INT",
+    "fallback_value": "0",
+    "required": false,
+    "format_type": null
+  },
+  {
+    "value_id": 10,
+    "key": "harvest_value",
+    "name": "收获价值",
+    "value_type": "INT",
+    "fallback_value": "0",
+    "required": false,
+    "format_type": "unit"
+  },
+  {
+    "value_id": 11,
+    "key": "gold_production",
+    "name": "金币产量",
+    "value_type": "INT",
+    "fallback_value": "0",
+    "required": true,
+    "format_type": "unit"
+  },
+  {
+    "value_id": 12,
+    "key": "steal_value",
+    "name": "偷菜价值",
+    "value_type": "INT",
+    "fallback_value": "0",
+    "required": true,
+    "format_type": "unit"
+  },
+  {
+    "value_id": 13,
+    "key": "distinct_thieves",
+    "name": "被多少人偷过",
+    "value_type": "INT",
+    "fallback_value": "0",
+    "required": true,
+    "format_type": null
+  },
+  {
+    "value_id": 14,
+    "key": "stolen_value",
+    "name": "被偷价值",
+    "value_type": "INT",
+    "fallback_value": "0",
+    "required": true,
+    "format_type": "unit"
+  },
+  {
+    "value_id": 15,
+    "key": "protect_success_times",
+    "name": "小狗咬退次数",
+    "value_type": "INT",
+    "fallback_value": "0",
+    "required": true,
+    "format_type": null
+  },
+  {
+    "value_id": 16,
+    "key": "protect_success_value",
+    "name": "挽回价值",
+    "value_type": "INT",
+    "fallback_value": "0",
+    "required": true,
+    "format_type": "unit"
+  },
+  {
+    "value_id": 17,
+    "key": "last_time1",
+    "name": "夜间最后在线",
+    "value_type": "STRING",
+    "fallback_value": null,
+    "required": false,
+    "format_type": "time"
+  },
+  {
+    "value_id": 18,
+    "key": "last_time2",
+    "name": "白天最后在线",
+    "value_type": "STRING",
+    "fallback_value": null,
+    "required": false,
+    "format_type": "time"
+  },
+  {
+    "value_id": 19,
+    "key": "full_attendance",
+    "name": "是否全勤",
+    "value_type": "BOOL",
+    "fallback_value": "0",
+    "required": false,
+    "format_type": null
+  },
+  {
+    "value_id": 20,
+    "key": "top_crop_name",
+    "name": "收获最多作物",
+    "value_type": "STRING",
+    "fallback_value": "未知作物",
+    "required": true,
+    "format_type": null
+  },
+  {
+    "value_id": 21,
+    "key": "top_crop_harvest_times",
+    "name": "TOP1作物收获次数",
+    "value_type": "INT",
+    "fallback_value": "0",
+    "required": true,
+    "format_type": null
+  },
+  {
+    "value_id": 22,
+    "key": "top_crop_harvest_value",
+    "name": "TOP1作物收获价值",
+    "value_type": "INT",
+    "fallback_value": "0",
+    "required": true,
+    "format_type": null
+  },
+  {
+    "value_id": 23,
+    "key": "mutant_crop_name",
+    "name": "变异最多作物",
+    "value_type": "STRING",
+    "fallback_value": "未知变异",
+    "required": false,
+    "format_type": null
+  },
+  {
+    "value_id": 24,
+    "key": "mutant_effect_count",
+    "name": "变异效果数",
+    "value_type": "INT",
+    "fallback_value": "0",
+    "required": false,
+    "format_type": null
+  },
+  {
+    "value_id": 25,
+    "key": "latest_harvest_date",
+    "name": "最晚收菜日期",
+    "value_type": "STRING",
+    "fallback_value": null,
+    "required": true,
+    "format_type": "date"
+  },
+  {
+    "value_id": 26,
+    "key": "latest_harvest_time",
+    "name": "最晚收菜时刻",
+    "value_type": "STRING",
+    "fallback_value": null,
+    "required": true,
+    "format_type": "time"
+  },
+  {
+    "value_id": 27,
+    "key": "night_active_ratio",
+    "name": "夜间活跃占比",
+    "value_type": "FLOAT",
+    "fallback_value": "0",
+    "required": false,
+    "format_type": null
+  },
+  {
+    "value_id": 28,
+    "key": "current_wealth",
+    "name": "当前总财富",
+    "value_type": "INT",
+    "fallback_value": "0",
+    "required": false,
+    "format_type": null
+  },
+  {
+    "value_id": 29,
+    "key": "stolen_value_share_of_wealth",
+    "name": "被偷价值占财富比",
+    "value_type": "FLOAT",
+    "fallback_value": "0",
+    "required": false,
+    "format_type": "round2"
+  },
+  {
+    "value_id": 30,
+    "key": "top_friend_name",
+    "name": "最常往来好友昵称",
+    "value_type": "STRING",
+    "fallback_value": null,
+    "required": true,
+    "format_type": "friendName"
+  },
+  {
+    "value_id": 31,
+    "key": "top_friend_avatar_url",
+    "name": "最常往来好友头像URL",
+    "value_type": "STRING",
+    "fallback_value": null,
+    "required": true,
+    "format_type": "avatar"
+  },
+  {
+    "value_id": 32,
+    "key": "mutual_steal_count",
+    "name": "互摘次数",
+    "value_type": "INT",
+    "fallback_value": "0",
+    "required": true,
+    "format_type": null
+  },
+  {
+    "value_id": 33,
+    "key": "mutual_help_count",
+    "name": "互助次数",
+    "value_type": "INT",
+    "fallback_value": "0",
+    "required": true,
+    "format_type": null
+  },
+  {
+    "value_id": 34,
+    "key": "level",
+    "name": "农场等级",
+    "value_type": "INT",
+    "fallback_value": "1",
+    "required": true,
+    "format_type": null
+  },
+  {
+    "value_id": 35,
+    "key": "season_item_total",
+    "name": "赛季物品总数",
+    "value_type": "INT",
+    "fallback_value": "0",
+    "required": true,
+    "format_type": null
+  },
+  {
+    "value_id": 36,
+    "key": "avatar_frame_count",
+    "name": "头像框数",
+    "value_type": "INT",
+    "fallback_value": "0",
+    "required": true,
+    "format_type": null
+  },
+  {
+    "value_id": 37,
+    "key": "nameplate_count",
+    "name": "铭牌数",
+    "value_type": "INT",
+    "fallback_value": "0",
+    "required": true,
+    "format_type": null
+  },
+  {
+    "value_id": 38,
+    "key": "bonsai_count",
+    "name": "盆栽数",
+    "value_type": "INT",
+    "fallback_value": "0",
+    "required": true,
+    "format_type": null
+  },
+  {
+    "value_id": 39,
+    "key": "steal_value_percent",
+    "name": "偷菜价值全服分位",
+    "value_type": "FLOAT",
+    "fallback_value": "0",
+    "required": true,
+    "format_type": null
+  },
+  {
+    "value_id": 40,
+    "key": "annual_keyword",
+    "name": "年度关键词",
+    "value_type": "STRING",
+    "fallback_value": "农场常客",
+    "required": true,
+    "format_type": null
+  },
+  {
+    "value_id": 41,
+    "key": "night_login_days",
+    "name": "night_login_days",
+    "value_type": "INT",
+    "fallback_value": "0",
+    "required": false,
+    "format_type": null
+  },
+  {
+    "value_id": 42,
+    "key": "avg_login_duration_sec",
+    "name": "avg_login_duration_sec",
+    "value_type": "INT",
+    "fallback_value": "0",
+    "required": false,
+    "format_type": null
+  },
+  {
+    "value_id": 43,
+    "key": "online_duration_sec",
+    "name": "online_duration_sec",
+    "value_type": "INT",
+    "fallback_value": "0",
+    "required": false,
+    "format_type": null
+  },
+  {
+    "value_id": 44,
+    "key": "mutant_stack_count",
+    "name": "mutant_stack_count",
+    "value_type": "INT",
+    "fallback_value": "0",
+    "required": false,
+    "format_type": null
+  },
+  {
+    "value_id": 45,
+    "key": "share_topic_1",
+    "name": "分享话题1",
+    "value_type": "STRING",
+    "fallback_value": "#我的2026长在这块地里#",
+    "required": true,
+    "format_type": null
+  },
+  {
+    "value_id": 46,
+    "key": "share_topic_2",
+    "name": "分享话题2",
+    "value_type": "STRING",
+    "fallback_value": "#菜是我种的谁收的不好说#",
+    "required": true,
+    "format_type": null
+  },
+  {
+    "value_id": 47,
+    "key": "share_topic_3",
+    "name": "分享话题3",
+    "value_type": "STRING",
+    "fallback_value": "#说好晚安怎么又在菜地碰见了#",
+    "required": true,
+    "format_type": null
+  },
+  {
+    "value_id": 48,
+    "key": "share_topic_4",
+    "name": "分享话题4",
+    "value_type": "STRING",
+    "fallback_value": "#要是这株变异我能吹到明年#",
+    "required": true,
+    "format_type": null
+  },
+  {
+    "value_id": 49,
+    "key": "share_topic_5",
+    "name": "分享话题5",
+    "value_type": "STRING",
+    "fallback_value": "#想摘我家菜先问问我家狗#",
+    "required": true,
+    "format_type": null
+  },
+  {
+    "value_id": 50,
+    "key": "share_topic_6",
+    "name": "分享话题6",
+    "value_type": "STRING",
+    "fallback_value": "#明年的第一颗种子你想种什么#",
+    "required": true,
+    "format_type": null
+  },
+  {
+    "value_id": 51,
+    "key": "share_topic_7",
+    "name": "分享话题7",
+    "value_type": "STRING",
+    "fallback_value": "#新年不立大目标先多开一块地#",
+    "required": true,
+    "format_type": null
+  },
+  {
+    "value_id": 52,
+    "key": "share_topic_8",
+    "name": "分享话题8",
+    "value_type": "STRING",
+    "fallback_value": "#明年第一块地种啥听评论区的#",
+    "required": true,
+    "format_type": null
+  },
+  {
+    "value_id": 53,
+    "key": "share_topic_9",
+    "name": "分享话题9",
+    "value_type": "STRING",
+    "fallback_value": "#大过年的留根葱呗#",
+    "required": true,
+    "format_type": null
+  },
+  {
+    "value_id": 54,
+    "key": "share_topic_10",
+    "name": "分享话题10",
+    "value_type": "STRING",
+    "fallback_value": "#明年换你种我来偷#",
+    "required": true,
+    "format_type": null
+  },
+  {
+    "value_id": 55,
+    "key": "share_topic",
+    "name": "分享话题(10选N)",
+    "value_type": "STRING",
+    "fallback_value": "#我的2026长在这块地里#",
+    "required": true,
+    "format_type": null
+  },
+  {
+    "value_id": 56,
+    "key": "topic_pick_count",
+    "name": "分享话题选取数量",
+    "value_type": "INT",
+    "fallback_value": "2",
+    "required": true,
+    "format_type": null
+  },
+  {
+    "value_id": 57,
+    "key": "mutant_top_plant_id",
+    "name": "变异次数最多植物ID",
+    "value_type": "STRING",
+    "fallback_value": "0",
+    "required": true,
+    "format_type": null
+  },
+  {
+    "value_id": 58,
+    "key": "mutant_top_plant_name",
+    "name": "变异次数最多植物名称",
+    "value_type": "STRING",
+    "fallback_value": "0",
+    "required": true,
+    "format_type": null
+  },
+  {
+    "value_id": 59,
+    "key": "mutant_top_plant_times",
+    "name": "变异次数最多",
+    "value_type": "STRING",
+    "fallback_value": "0",
+    "required": true,
+    "format_type": null
+  },
+  {
+    "value_id": 60,
+    "key": "latest_harvest_datetime",
+    "name": "最晚收菜时间",
+    "value_type": null,
+    "fallback_value": null,
+    "required": null,
+    "format_type": "time"
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "activity_id": 2026111702,
+    "tier_id": 1,
+    "need_total": 2000000
+  },
+  {
+    "activity_id": 2026111702,
+    "tier_id": 2,
+    "need_total": 5000000
+  },
+  {
+    "activity_id": 2026111702,
+    "tier_id": 3,
+    "need_total": 10000000
+  },
+  {
+    "activity_id": 2026111702,
+    "tier_id": 4,
+    "need_total": 20000000
+  },
+  {
+    "activity_id": 2026111702,
+    "tier_id": 5,
+    "need_total": 30000000
+  },
+  {
+    "activity_id": 2026111702,
+    "tier_id": 6,
+    "need_total": 50000000
+  },
+  {
+    "activity_id": 2026111702,
+    "tier_id": 7,
+    "need_total": 100000000
+  },
+  {
+    "activity_id": 2026111702,
+    "tier_id": 8,
+    "need_total": 200000000
+  },
+  {
+    "activity_id": 2026111702,
+    "tier_id": 9,
+    "need_total": 300000000
+  },
+  {
+    "activity_id": 2026111702,
+    "tier_id": 10,
+    "need_total": 500000000
+  }
+]

@@ -1,0 +1,143 @@
+[
+  {
+    "activity_id": 2026110101,
+    "level": 1,
+    "revenue_required": 0,
+    "base_popularity": 40,
+    "advanced_price_percent": 0,
+    "employee_slot_count": 1,
+    "recipe_ids_string": "1;2;9"
+  },
+  {
+    "activity_id": 2026110101,
+    "level": 2,
+    "revenue_required": 14000,
+    "base_popularity": 45,
+    "advanced_price_percent": 0,
+    "employee_slot_count": 1,
+    "recipe_ids_string": "1;2;9",
+    "shop_item_string": "装饰部件",
+    "rewards": "29005:2;1042:2;80011:10"
+  },
+  {
+    "activity_id": 2026110101,
+    "level": 3,
+    "revenue_required": 33000,
+    "base_popularity": 50,
+    "advanced_price_percent": 0,
+    "employee_slot_count": 2,
+    "recipe_ids_string": "1;2;3;9",
+    "shop_item_string": null,
+    "rewards": "29005:2;1042:2;80011:10"
+  },
+  {
+    "activity_id": 2026110101,
+    "level": 4,
+    "revenue_required": 53000,
+    "base_popularity": 55,
+    "advanced_price_percent": 500,
+    "employee_slot_count": 2,
+    "recipe_ids_string": "1;2;3;9",
+    "shop_item_string": "门部件",
+    "rewards": "29005:2;1042:2;80011:10"
+  },
+  {
+    "activity_id": 2026110101,
+    "level": 5,
+    "revenue_required": 75000,
+    "base_popularity": 60,
+    "advanced_price_percent": 1000,
+    "employee_slot_count": 2,
+    "recipe_ids_string": "1;2;3;4;9",
+    "shop_item_string": null,
+    "rewards": "29005:2;1042:2;80011:10"
+  },
+  {
+    "activity_id": 2026110101,
+    "level": 6,
+    "revenue_required": 102000,
+    "base_popularity": 65,
+    "advanced_price_percent": 1500,
+    "employee_slot_count": 2,
+    "recipe_ids_string": "1;2;3;4;9",
+    "shop_item_string": "窗户部件",
+    "rewards": "29005:2;1042:2;80011:10"
+  },
+  {
+    "activity_id": 2026110101,
+    "level": 7,
+    "revenue_required": 157000,
+    "base_popularity": 70,
+    "advanced_price_percent": 2000,
+    "employee_slot_count": 2,
+    "recipe_ids_string": "1;2;3;4;5;9",
+    "shop_item_string": null,
+    "rewards": "29005:2;1042:2;80011:10"
+  },
+  {
+    "activity_id": 2026110101,
+    "level": 8,
+    "revenue_required": 222000,
+    "base_popularity": 75,
+    "advanced_price_percent": 2000,
+    "employee_slot_count": 2,
+    "recipe_ids_string": "1;2;3;4;5;9",
+    "shop_item_string": "墙壁部件",
+    "rewards": "29005:2;1042:2;80011:10"
+  },
+  {
+    "activity_id": 2026110101,
+    "level": 9,
+    "revenue_required": 291000,
+    "base_popularity": 80,
+    "advanced_price_percent": 2500,
+    "employee_slot_count": 2,
+    "recipe_ids_string": "1;2;3;4;5;6;9",
+    "shop_item_string": null,
+    "rewards": "29005:2;1042:2;80011:10"
+  },
+  {
+    "activity_id": 2026110101,
+    "level": 10,
+    "revenue_required": 372000,
+    "base_popularity": 85,
+    "advanced_price_percent": 3000,
+    "employee_slot_count": 2,
+    "recipe_ids_string": "1;2;3;4;5;6;9",
+    "shop_item_string": "地板部件",
+    "rewards": "29005:3;1042:2;80011:10"
+  },
+  {
+    "activity_id": 2026110101,
+    "level": 11,
+    "revenue_required": 457000,
+    "base_popularity": 90,
+    "advanced_price_percent": 3000,
+    "employee_slot_count": 2,
+    "recipe_ids_string": "1;2;3;4;5;6;7;9",
+    "shop_item_string": null,
+    "rewards": "29005:3;1042:2;80011:10"
+  },
+  {
+    "activity_id": 2026110101,
+    "level": 12,
+    "revenue_required": 560000,
+    "base_popularity": 95,
+    "advanced_price_percent": 3500,
+    "employee_slot_count": 2,
+    "recipe_ids_string": "1;2;3;4;5;6;7;9",
+    "shop_item_string": "屋顶部件",
+    "rewards": "29005:5;1042:2;80011:10"
+  },
+  {
+    "activity_id": 2026110101,
+    "level": 13,
+    "revenue_required": 694000,
+    "base_popularity": 100,
+    "advanced_price_percent": 4000,
+    "employee_slot_count": 2,
+    "recipe_ids_string": "1;2;3;4;5;6;7;8;9",
+    "shop_item_string": null,
+    "rewards": "29005:5;1042:2;80011:10"
+  }
+]

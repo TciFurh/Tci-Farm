@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "type_name": "寻宝类",
+    "bg_path": "gui/texture/common/img_pet_rarity2/spriteFrame"
+  },
+  {
+    "id": 2,
+    "type_name": "宝藏类",
+    "bg_path": "gui/texture/common/img_pet_rarity3/spriteFrame"
+  },
+  {
+    "id": 3,
+    "type_name": "防守类",
+    "bg_path": "gui/texture/common/img_pet_rarity4/spriteFrame"
+  },
+  {
+    "id": 4,
+    "type_name": "进攻类",
+    "bg_path": "gui/texture/common/img_pet_rarity5/spriteFrame"
+  },
+  {
+    "id": 5,
+    "type_name": "整蛊类",
+    "bg_path": "gui/texture/common/img_pet_rarity2/spriteFrame"
+  }
+]

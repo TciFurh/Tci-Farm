@@ -1,0 +1,18 @@
+[
+  {
+    "skin_id": 204006,
+    "seed_id": null,
+    "progress": "6;12;18;24;30",
+    "base_point": 1,
+    "mutant_point": "1:3;2:3;3:2;4:2",
+    "index": 1
+  },
+  {
+    "skin_id": 204007,
+    "seed_id": null,
+    "progress": "12;24;36;48;60",
+    "base_point": 1,
+    "mutant_point": "1:3;2:3;3:2;4:2",
+    "index": 2
+  }
+]

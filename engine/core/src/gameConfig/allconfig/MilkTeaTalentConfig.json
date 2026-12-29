@@ -1,0 +1,34 @@
+[
+  {
+    "activity_id": 2026110101,
+    "talent_id": 9001,
+    "talent_name": "金牌销售",
+    "des": "金币收入<color=#d37137>+10%</color>",
+    "effectDesc": "金币收入<color=#d37137>+10%</color>",
+    "talent_type": 1
+  },
+  {
+    "activity_id": 2026110101,
+    "talent_id": 9002,
+    "talent_name": "金牌宣传",
+    "des": "热卖值<color=#d37137>+10%</color>",
+    "effectDesc": "热卖值<color=#d37137>+10%</color>",
+    "talent_type": 2
+  },
+  {
+    "activity_id": 2026110101,
+    "talent_id": 9003,
+    "talent_name": "金牌服务",
+    "des": "每售出<color=#d37137>100杯</color>奶茶，有<color=#d37137>10%</color>概率获得宣传喇叭x1",
+    "effectDesc": "售出奶茶时有概率获得<color=#d37137>宣传喇叭</color>",
+    "talent_type": 3
+  },
+  {
+    "activity_id": 2026110101,
+    "talent_id": 9004,
+    "talent_name": "默默搬砖",
+    "des": "热卖值<color=#d37137>+5%</color>",
+    "effectDesc": "热卖值<color=#d37137>+5%</color>",
+    "talent_type": 4
+  }
+]

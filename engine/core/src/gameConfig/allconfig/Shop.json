@@ -1,0 +1,74 @@
+[
+  {
+    "id": 2,
+    "type": "种子商店",
+    "name": "种子",
+    "order": 1,
+    "tips": null,
+    "shop_show_group": 1
+  },
+  {
+    "id": 3,
+    "type": "宠物商店",
+    "name": "宠物",
+    "order": 3,
+    "tips": null,
+    "shop_show_group": 1
+  },
+  {
+    "id": 4,
+    "type": "装扮商店",
+    "name": "道具",
+    "order": 4,
+    "tips": null,
+    "shop_show_group": 1
+  },
+  {
+    "id": 5,
+    "type": "幼崽商店",
+    "name": "幼崽",
+    "order": 5,
+    "tips": null,
+    "shop_show_group": null
+  },
+  {
+    "id": 6,
+    "type": "饲料商店",
+    "name": "饲料",
+    "order": 6,
+    "tips": null,
+    "shop_show_group": null
+  },
+  {
+    "id": 7,
+    "type": "轮换商店",
+    "name": "仓鼠驿站",
+    "order": 7,
+    "tips": "{\"tips\": {\n  \"title\": \"商店规则\",\n  \"txt\": [\n    \"<b>【商店说明】</b>\", \"勤劳的仓鼠出现在牧场里，会从农场和牧场两头收货，在它这里能交换到牧场或农场的道具。<br/>\",\n    \"<b>【交易方式】</b>\",\"使用松果币购买农场或牧场道具，牧场便便能换取化肥。部分商品有概率出现打折。<br/>\",\n    \"<b>【营业时间】</b>\",\"仓鼠不会全天都在，每天6:00-23:59时段出摊，每次出摊都会换一批新货。其它时间仓鼠会离开进货。<br/>\"\n]}}",
+    "shop_show_group": null
+  },
+  {
+    "id": 8,
+    "type": "稀有种子商店",
+    "name": "稀有",
+    "order": 8,
+    "tips": "{\n  \"tips\": {\n    \"title\": \"稀有商店\",\n    \"txt\": [\n      \"<b>【刷新规则】</b>\",\n      \"稀有商店每周一、周五凌晨刷新，上架 4 件商品。\",\n      \"每次刷新后可手动刷新 2 次：看广告刷新 1 次，钻石刷新 1 次。<br/>\",\n      \"<b>【商店说明】</b>\",\n      \"随机刷出稀有、珍品、天工三种品质的种子。<br/>\",\n      \"<b>【标签说明】</b>\",\n      \"带「荐」标签的种子，其超变图鉴尚未解锁。\"\n    ]\n  }\n}",
+    "shop_show_group": 1
+  },
+  {
+    "id": 9,
+    "type": "家具商店",
+    "name": "家具",
+    "order": 9,
+    "tips": null,
+    "shop_show_group": null
+  },
+  {
+    "id": 10,
+    "type": "家具装扮商店",
+    "name": "家具装扮",
+    "order": 10,
+    "tips": null,
+    "shop_show_group": null
+  }
+]

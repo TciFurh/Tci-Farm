@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "icon_res": "gui/texture/muge/personaShare/img_muge_persona_share_1/spriteFrame",
+    "share_id": 2201
+  },
+  {
+    "id": 2,
+    "icon_res": "gui/texture/muge/personaShare/img_muge_persona_share_2/spriteFrame",
+    "share_id": 2202
+  },
+  {
+    "id": 3,
+    "icon_res": "gui/texture/muge/personaShare/img_muge_persona_share_3/spriteFrame",
+    "share_id": 2203
+  },
+  {
+    "id": 4,
+    "icon_res": "gui/texture/muge/personaShare/img_muge_persona_share_4/spriteFrame",
+    "share_id": 2204
+  },
+  {
+    "id": 5,
+    "icon_res": "gui/texture/muge/personaShare/img_muge_persona_share_5/spriteFrame",
+    "share_id": 2205
+  },
+  {
+    "id": 6,
+    "icon_res": "gui/texture/muge/personaShare/img_muge_persona_share_6/spriteFrame",
+    "share_id": 2206
+  },
+  {
+    "id": 7,
+    "icon_res": "gui/texture/muge/personaShare/img_muge_persona_share_7/spriteFrame",
+    "share_id": 2207
+  },
+  {
+    "id": 8,
+    "icon_res": "gui/texture/muge/personaShare/img_muge_persona_share_8/spriteFrame",
+    "share_id": 2208
+  },
+  {
+    "id": 9,
+    "icon_res": "gui/texture/muge/personaShare/img_muge_persona_share_9/spriteFrame",
+    "share_id": 2209
+  },
+  {
+    "id": 10,
+    "icon_res": "gui/texture/muge/personaShare/img_muge_persona_share_10/spriteFrame",
+    "share_id": 2210
+  }
+]

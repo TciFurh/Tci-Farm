@@ -1,0 +1,10 @@
+[
+  {
+    "activity_id": 2026090101,
+    "free_refresh_daily_limit": 1,
+    "manual_refresh_cost_id": 1002,
+    "manual_refresh_cost_count": 30,
+    "manual_refresh_diamond_cost_count": 30,
+    "manual_refresh_daily_limit": 3
+  }
+]
