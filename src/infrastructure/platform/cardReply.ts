@@ -59,7 +59,11 @@ export async function sendCard(
   fallback: string,
   active = () => true
 ) {
-  const keyboard = buttons(actions);
+  const keyboard = buttons(
+    e.current.name === 'message.create'
+      ? actions.map((row) => row.map(([label, cmd]): Action => [cmd === '/农场登录' ? '私聊登录' : label, cmd]))
+      : actions
+  );
   const send = (format: Format) => {
     if (!active()) return;
     if (keyboard) format.addButtonGroup(keyboard);

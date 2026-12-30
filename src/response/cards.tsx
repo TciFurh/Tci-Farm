@@ -6,7 +6,8 @@ import { pickAccount, accountRef } from '../features/account/service';
 import { getBagData, getFarmData, getOverviewData } from '../features/farm/service';
 import { feedback } from '../infrastructure/platform/feedback';
 import { settingButtons } from '../features/automation/buttons';
-import { configure, choices } from '../features/automation/command';
+import { choices, optionLabel } from '../features/automation/choices';
+import { configure } from '../features/automation/command';
 import { accountButtons, farmButtons, guideButtons, landButtons, pages, type Page } from '../features/farm/presentation/buttons';
 import { Materials, type MaterialPanel } from '../img/views/Materials';
 import { Guide, Accounts, guideSections } from '../img/views/Guide';
@@ -66,13 +67,20 @@ export function panelHandler(key: Page) {
         const ref = accountRef(uid, result.account.id);
         if (result.warning) return feedback(c, result.warning, ['刷新设置', '/农场设置 ' + ref], '账号');
         const { account, panel, group, choice, changed, notice, index } = result;
-        const options = choices(choice);
+        const options = choices(choice, panel);
         const text = panel.groups.flatMap((g) => g.items.map((i) => i.no + '. ' + i.name + ' ' + i.valueText));
         return sendCard(
           c,
           renderCard(<Settings data={panel} {...{ group, changed, notice, index, choice, options }} />),
           settingButtons(ref, panel, group, choice),
-          [account.name, notice, ...text, ...options.map((v, i) => i + 1 + '. ' + v)].filter(Boolean).join('\n')
+          [
+            account.name,
+            notice,
+            ...text,
+            ...options.map((v, i) => (choice === 9 || choice === 21 ? optionLabel(choice, v, i) + ' · ' + v : optionLabel(choice, v, i)))
+          ]
+            .filter(Boolean)
+            .join('\n')
         );
       }
       const { account, rest } = await pickAccount(uid, arg);
@@ -152,6 +160,11 @@ export function showMaterials(c: Context, panel: MaterialPanel) {
         ['安装', '/农场安装素材' + suffix],
         ['更新', '/农场更新素材' + suffix],
         ['修复', '/农场修复素材' + suffix]
+      ],
+      [
+        ['作物道具', '/农场素材 作物道具'],
+        ['超变', '/农场素材 超变'],
+        ['背景', '/农场素材 背景']
       ],
       [['帮助', '/农场帮助']]
     ],

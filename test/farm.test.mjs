@@ -508,6 +508,8 @@ test('读回值不匹配时不宣称设置成功，等待期间失去绑定不�
   state.automation.sell = false;
   const result = await configure('u', '5 开');
   assert.match(result.warning, /未能确认/);
+  engine.call.mock.mockImplementation(async (m, p) => (m === 'settings.save' ? { saved: false } : mockRpc(m, p)));
+  await assert.rejects(configure('u', '5 关'), /未保存/);
   engine.call.mock.mockImplementation(async (m, p) => {
     if (m === 'settings.get') writeFileSync(bindings, JSON.stringify({ users: {} }));
     return mockRpc(m, p);
@@ -524,12 +526,11 @@ test('登录成功展示新农场，启动失败返回可重试文本，私密�
       return { id: '1', name: p.name, started };
     });
     const sent = await run(1, '/农场登录 输码 fake-secret');
-    assert.equal(sent.length, 2);
-    assert.equal(sent[0][0].type, 'Text');
-    assert.equal(sent[1][0].type, started ? 'Image' : 'Text');
-    if (started) assert.equal(click(sent[1], '农田'), '/我的农场 ' + accountRef('u', '1'));
-    else assert.match(sent[1][0].value, /启动失败/);
-    assert.ok(!JSON.stringify(sent[1][1]).includes('fake-secret'));
+    assert.equal(sent.length, 1);
+    assert.equal(sent[0][0].type, started ? 'Image' : 'Text');
+    if (started) assert.equal(click(sent[0], '农田'), '/我的农场 ' + accountRef('u', '1'));
+    else assert.match(sent[0][0].value, /启动失败/);
+    assert.ok(!JSON.stringify(sent[0][1]).includes('fake-secret'));
   }
 });
 test('扫码消息同条携带说明、临时图片和重新扫码按钮，不在按钮中传凭据', async (t) => {
@@ -585,4 +586,75 @@ test('二维码明确拒投才回退并停止轮询，回执不明不重发', as
       assert.equal(click(sent[1], '重新扫码'), '/农场登录 QQ');
     }
   }
+});
+
+test('25 项设置均有入口，数值按钮通过解析且不超 QQ 行数，巡查按当前范围筛选', async () => {
+  const { settingButtons } = await import('../lib/features/automation/buttons.js');
+  const ref = accountRef('u', '1');
+  for (const item of SETTINGS) {
+    const { panel, group } = await configure('u', ref + ' 分类 ' + item.g);
+    const items = layout(settingButtons(ref, panel, group, 0)).flat();
+    if (item.type.includes('bool')) {
+      assert.ok(items.some(([, cmd]) => cmd.startsWith('/农场设置 ' + ref + ' ' + item.no + ' ')));
+      continue;
+    }
+    assert.ok(items.some(([, cmd]) => cmd.endsWith(' 选择 ' + item.no)));
+    const rows = layout(settingButtons(ref, panel, group, item.no));
+    assert.ok(rows.length > 1 && rows.length <= 5);
+    for (const [label, cmd] of rows.slice(0, -1).flat()) {
+      assert.doesNotMatch(label, /选项|undefined/);
+      const value = cmd.split(' ').slice(3).join(' ');
+      parseSetting(item, state, value);
+      if (item.type === 'num') assert.equal(label, value + item.unit);
+    }
+  }
+});
+test('数值按钮在指定账号写入并返回同类设置', async (t) => {
+  const run = routeRunner(t);
+  const cfg = { intervals: { farmMin: 2, farmMax: 10 } };
+  engine.call.mock.mockImplementation(async (m, p) => {
+    if (m === 'settings.get') return cfg;
+    if (m === 'settings.save') {
+      assert.equal(p.accountId, '1');
+      Object.assign(cfg.intervals, p.patch.intervals);
+      return {};
+    }
+    return mockRpc(m, p);
+  });
+  const [page] = await run(6, '/农场设置 1');
+  const [group] = await run(6, click(page, '巡查时间'));
+  const [opts] = await run(6, click(group, '最小间隔'));
+  assert.ok(!JSON.stringify(opts[1]).includes('15秒'));
+  const [result] = await run(6, click(opts, '5秒'));
+  assert.equal(cfg.intervals.farmMin, 5);
+  assert.ok(click(result, '最大间隔'));
+});
+test('概览隐藏危险操作，账号管理绑定原账号，群聊提示私聊登录', async (t) => {
+  const run = routeRunner(t);
+  const [help] = await run(0, '/农场帮助', { name: 'message.create' });
+  assert.equal(click(help, '私聊登录'), '/农场登录');
+  const [card] = await run(3, '/农场概览 1');
+  assert.doesNotMatch(JSON.stringify(card[1]), /解绑|删除/);
+  const cmd = click(card, '账号管理');
+  const [manage] = await run(2, cmd);
+  assert.equal(click(manage, '删除'), '/农场账号 删除 ' + accountRef('u', '1'));
+  assert.ok(click((await run(2, click(manage, '解绑')))[0], '确认解绑'));
+  assert.match((await run(2, cmd, { UserId: 'other' }))[0][0].value, /失效/);
+});
+test('短操作不发进度，长操作仅提示一次，发送异常不影响结果', async () => {
+  const { delayedProgress, clearProgress } = await import('../lib/infrastructure/platform/progress.js');
+  const messages = [];
+  const progress = delayedProgress(async (text) => {
+    messages.push(text);
+    throw Error('模拟拒投');
+  }, 5);
+  await progress.start('短');
+  await progress.stop();
+  const disposed = delayedProgress(async (text) => messages.push(text), 5);
+  await disposed.start('卸载前');
+  clearProgress();
+  await progress.start('长');
+  await new Promise((resolve) => setTimeout(resolve, 25));
+  await progress.stop();
+  assert.deepEqual(messages, ['长']);
 });

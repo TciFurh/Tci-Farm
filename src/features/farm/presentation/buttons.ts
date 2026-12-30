@@ -43,8 +43,7 @@ export function farmButtons(key: Page, ref: string, page = 1, count = 1, offline
   if (key === 'overview')
     rows.push([
       ['设为默认', '/农场账号 默认 ' + ref],
-      ['解绑', '/农场账号 解绑 ' + ref],
-      ['删除', '/农场账号 删除 ' + ref]
+      ['账号管理', '/农场账号 管理 ' + ref]
     ]);
   return rows;
 }

@@ -1,3 +1,4 @@
+import { optionLabel } from '../../features/automation/choices';
 import React from 'react';
 import { Art, Avatar, Bar, GameIcon, Frame, Lock, Ribbon, Sprout } from '../components/Frame';
 import type * as panels from '../../features/farm/presentation/panels';
@@ -180,6 +181,7 @@ export function Settings({
   options?: string[];
   choice?: number;
 }) {
+  const selected = d.groups[0]?.items.find((item) => item.no === choice);
   return (
     <Frame
       kind="settings"
@@ -205,13 +207,18 @@ export function Settings({
       ))}
       {options.length > 0 ? (
         <section>
-          <Ribbon>选择新值</Ribbon>
+          <Ribbon>{selected?.name} · 点击按钮保存</Ribbon>
           {options.map((label, i) => (
             <div className="line option" key={label}>
-              <span>选项 {i + 1}</span>
-              <b>{label}</b>
+              <span>{selected?.type === 'enum' ? optionLabel(choice, label, i) : '选项 ' + (i + 1)}</span>
+              <b>{selected?.type === 'num' ? optionLabel(choice, label, i) : label}</b>
             </div>
           ))}
+          {selected?.type === 'num' && (
+            <small>
+              自定义数值请发送 /农场设置 {index} {choice} 数值
+            </small>
+          )}
           {choice === 10 && <small>单选将替换原范围。多选示例：/农场设置 {index} 10 蓝晶,金</small>}
         </section>
       ) : (
@@ -219,7 +226,7 @@ export function Settings({
           {!group
             ? '点击下方分类，查看或修改设置。'
             : group === '巡查时间'
-              ? '先确认最小值不大于最大值，再输入分钟数。'
+              ? '点击最小间隔或最大间隔，选择秒数。'
               : '按钮显示将执行的操作，点击后直接保存。'}
           <div className="dim">
             {group === '施肥购买'

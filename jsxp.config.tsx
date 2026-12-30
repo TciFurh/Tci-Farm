@@ -1,4 +1,4 @@
-import { STRATEGY_OPTIONS } from './src/features/automation/settings';
+import { choices } from './src/features/automation/choices';
 import React from 'react';
 import { defineConfig } from 'jsxp';
 import { Materials } from './src/img/views/Materials';
@@ -106,8 +106,11 @@ export default defineConfig({
     '/settings': { component: <Settings data={demo} /> },
     '/automation': { component: <Settings data={category('自动化')} group="自动化" /> },
     '/updated': { component: <Settings data={category('自动化', false)} group="自动化" notice="已更新 · 自动卖果实：关" changed={5} /> },
+    '/intervals': { component: <Settings data={category('巡查时间')} group="巡查时间" /> },
+    '/minimum': { component: <Settings data={category('巡查时间')} group="巡查时间" choice={24} options={choices(24, demo)} /> },
+    '/maximum': { component: <Settings data={category('巡查时间')} group="巡查时间" choice={25} options={choices(25, demo)} /> },
     '/strategy': {
-      component: <Settings data={category('种植策略')} group="种植策略" choice={21} options={STRATEGY_OPTIONS.map((o) => o.label)} />
+      component: <Settings data={category('种植策略')} group="种植策略" choice={21} options={choices(21, demo)} />
     }
   }
 });

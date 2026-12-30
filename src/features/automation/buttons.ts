@@ -1,4 +1,4 @@
-import { categories, choices } from './command';
+import { categories, choices, optionLabel } from './choices';
 import type { Rows, Action } from '../farm/presentation/buttons';
 import type { settings } from '../farm/presentation/panels';
 const short: Record<number, string> = {
@@ -14,7 +14,16 @@ const short: Record<number, string> = {
   13: '填充',
   14: '购有机',
   17: '购无机',
-  22: '随机'
+  22: '随机',
+  11: '成熟秒数',
+  15: '有机数量',
+  16: '有机阈值',
+  18: '无机数量',
+  19: '无机阈值',
+  20: '检测间隔',
+  23: '种植延迟',
+  24: '最小间隔',
+  25: '最大间隔'
 };
 export function settingButtons(ref: string, panel: ReturnType<typeof settings>, group: string, choice: number): Rows {
   const base = '/农场设置 ' + ref;
@@ -34,13 +43,13 @@ export function settingButtons(ref: string, panel: ReturnType<typeof settings>, 
     ];
   const actions: Action[] = [];
   if (choice) {
-    choices(choice).forEach((label, i) => actions.push(['选项' + (i + 1), base + ' ' + choice + ' ' + label]));
+    choices(choice, panel).forEach((value, i) => actions.push([optionLabel(choice, value, i), base + ' ' + choice + ' ' + value]));
   } else {
     for (const item of panel.groups[0].items) {
       if (item.isBool) {
         const next = item.on ? '关' : '开';
         actions.push([next + short[item.no], base + ' ' + item.no + ' ' + next]);
-      } else if (choices(item.no).length) actions.push([item.name, base + ' 选择 ' + item.no]);
+      } else if (choices(item.no).length) actions.push([short[item.no] || item.name, base + ' 选择 ' + item.no]);
     }
   }
   const rows: Rows = [];

@@ -1,3 +1,4 @@
+import { delayedProgress } from '../../infrastructure/platform/progress';
 import { askConfirmation, takeConfirmation } from '../../infrastructure/platform/confirm';
 import { feedback } from '../../infrastructure/platform/feedback';
 import { ctx, sendText, textOf } from '../../infrastructure/platform/message';
@@ -33,17 +34,22 @@ export default async () => {
       return sendText(c.message, err.message);
     }
   }
+  const progress = delayedProgress((text) => sendText(c.message, text));
   if (op === '安装' || op === '修复' || op === '更新')
-    await sendText(c.message, '正在' + op + '素材：' + selected.map((k) => labels[k]).join('、') + '，请稍候。');
+    await progress.start('正在' + op + '素材：' + selected.map((k) => labels[k]).join('、') + '，请稍候。');
   const packs: MaterialPanel['packs'] = [];
-  for (const key of selected) {
-    try {
-      const detail = op === '安装' || op === '修复' || op === '更新' || op === '检查' || op === '卸载' ? await manage(key, op) : '';
-      packs.push(await status(key, detail));
-    } catch (err) {
-      const reason = err instanceof Error && !('code' in err) ? err.message : '请检查存储空间和目录权限';
-      packs.push(describePack(key, '异常', reason));
+  try {
+    for (const key of selected) {
+      try {
+        const detail = op === '安装' || op === '修复' || op === '更新' || op === '检查' || op === '卸载' ? await manage(key, op) : '';
+        packs.push(await status(key, detail));
+      } catch (err) {
+        const reason = err instanceof Error && !('code' in err) ? err.message : '请检查存储空间和目录权限';
+        packs.push(describePack(key, '异常', reason));
+      }
     }
+  } finally {
+    await progress.stop();
   }
   return showMaterials(c, { title: op ? op + '结果' : '素材包状态', packs });
 };

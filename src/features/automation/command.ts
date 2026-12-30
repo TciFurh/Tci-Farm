@@ -1,14 +1,11 @@
 import { userAccounts, pickAccount } from '../account/service';
-import { resolveTarget, SETTINGS, LAND_TYPES, findSetting } from './settings';
+import { resolveTarget, findSetting } from './settings';
 import { applySetting } from './service';
 import { getSettingsData } from '../farm/service';
 import { settings } from '../farm/presentation/panels';
 
-export const categories = [...new Set(SETTINGS.map((i) => i.g))];
-export function choices(no: number) {
-  if (no === 10) return ['全部', ...LAND_TYPES.map((o) => o.label)];
-  return SETTINGS.find((s) => s.no === no)?.options?.map((o) => o.label) ?? [];
-}
+import { categories, choices } from './choices';
+export { categories, choices } from './choices';
 async function target(uid: string, arg: string) {
   if (arg.startsWith('~')) return pickAccount(uid, arg);
   const data = await userAccounts(uid);

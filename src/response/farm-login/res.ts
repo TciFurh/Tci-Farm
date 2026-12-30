@@ -1,3 +1,4 @@
+import { delayedProgress } from '../../infrastructure/platform/progress';
 import { sendLoginQr } from '@src/infrastructure/platform/cardReply';
 import { feedback } from '@src/infrastructure/platform/feedback';
 import { showGuide, showOverview } from '../cards';
@@ -15,11 +16,16 @@ export default async () => {
   const arg = argsOf(e, '农场登录');
   if (!arg) return showGuide(c, 'login');
   const retry = /^(微信|wx|wechat)$/i.test(arg) ? '微信扫码' : 'QQ扫码';
+  const progress = delayedProgress((value) => sendText(message, value));
   try {
     await login(uid, arg, {
-      progress: (value) => sendText(message, value),
-      text: (value) => feedback(c, value, retry, '登录'),
+      progress: progress.start,
+      text: async (value) => {
+        await progress.stop();
+        return feedback(c, value, retry, '登录');
+      },
       result: async (account, notice, active) => {
+        await progress.stop();
         if (!active()) return;
         if (!account.started) return feedback(c, '账号已保存，但启动失败。请重新登录并检查在线状态。', retry, '账号');
         const bound = () => active() && getBindings(uid).accounts.includes(String(account.id));
@@ -29,6 +35,9 @@ export default async () => {
       image: (data, caption, active) => sendLoginQr(c, data, caption, active, retry === '微信扫码' ? '/农场登录 微信' : '/农场登录 QQ')
     });
   } catch (err) {
+    await progress.stop();
     await feedback(c, '【操作失败】' + err.message, '登录', '账号');
+  } finally {
+    await progress.stop();
   }
 };

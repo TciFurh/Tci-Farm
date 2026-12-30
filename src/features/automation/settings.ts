@@ -144,8 +144,8 @@ export const SETTINGS: Setting[] = [
   N(23, '种植策略', '种植延迟', 'plantDelaySeconds', 0, 60, '秒'),
 
   // ---------- 巡查时间 ----------
-  N(24, '巡查时间', '农场巡查最小', 'intervals.farmMin', 1, 360, '分钟', { alias: ['巡查最小'] }),
-  N(25, '巡查时间', '农场巡查最大', 'intervals.farmMax', 1, 360, '分钟', { alias: ['巡查最大'] })
+  N(24, '巡查时间', '农场巡查最小', 'intervals.farmMin', 1, 360, '秒', { alias: ['巡查最小'] }),
+  N(25, '巡查时间', '农场巡查最大', 'intervals.farmMax', 1, 360, '秒', { alias: ['巡查最大'] })
 ];
 
 export function findSetting(nameOrNo) {
@@ -222,9 +222,9 @@ export function parseSetting(item: Setting, cur: Settings, valueStr: string) {
     const min = Number(cur.intervals?.farmMin) || 0;
     const max = Number(cur.intervals?.farmMax) || 0;
     if (item.no === 24 && value > max)
-      throw new Error(`「农场巡查最小」不能大于最大巡查（当前 ${max} 分钟），请先调大：/农场设置 25 ${value}`);
+      throw new Error(`「农场巡查最小」不能大于最大巡查（当前 ${max} 秒），请先调大：/农场设置 25 ${value}`);
     if (item.no === 25 && value < min)
-      throw new Error(`「农场巡查最大」不能小于最小巡查（当前 ${min} 分钟），请先调小：/农场设置 24 ${value}`);
+      throw new Error(`「农场巡查最大」不能小于最小巡查（当前 ${min} 秒），请先调小：/农场设置 24 ${value}`);
   }
 
   return value;

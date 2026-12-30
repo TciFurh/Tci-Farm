@@ -37,7 +37,7 @@ export interface Results {
   'data.bag': { items?: (Record<string, unknown> & { category?: string })[] };
   'game.levelProgress': { current: number; needed: number };
   'settings.get': Settings;
-  'settings.save': unknown;
+  'settings.save': { saved: boolean };
 }
 type Reply = { type: string; id: string; ok: boolean; error?: string; result: unknown };
 type Completion = (error: Error | null, result?: unknown) => void;

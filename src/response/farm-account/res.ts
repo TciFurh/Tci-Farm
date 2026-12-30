@@ -1,3 +1,5 @@
+import { pickAccount, accountRef } from '../../features/account/service';
+import { sendCard } from '../../infrastructure/platform/cardReply';
 import { showAccounts } from '../cards';
 import { ctx, argsOf, uidOf, sendText } from '@src/infrastructure/platform/message';
 import { account } from '@src/features/account/command';
@@ -8,6 +10,27 @@ export default async () => {
     uid = uidOf(c.e),
     arg = argsOf(c.e, '农场账号');
   try {
+    const manage = /^管理\s+(~[a-f0-9]{16}|\d{1,2})$/.exec(arg);
+    if (manage) {
+      const { account: selected } = await pickAccount(uid, manage[1]);
+      const ref = accountRef(uid, selected.id);
+      return sendCard(
+        c,
+        false,
+        [
+          [
+            ['返回概览', '/农场概览 ' + ref],
+            ['账号列表', '/农场账号']
+          ],
+          [['设为默认', '/农场账号 默认 ' + ref]],
+          [
+            ['解绑', '/农场账号 解绑 ' + ref],
+            ['删除', '/农场账号 删除 ' + ref]
+          ]
+        ],
+        '账号管理 · ' + selected.name + ' (#' + selected.id + ')\n解绑仅解除你的绑定。删除会停止挂机并移除所有关联绑定。'
+      );
+    }
     const confirmed = takeConfirmation(c, arg);
     if (confirmed === '取消') return feedback(c, '已取消，账号未变更。', '账号');
     if (confirmed?.op === '卸载') return;

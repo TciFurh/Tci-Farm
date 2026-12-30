@@ -250,6 +250,8 @@ export function settings(account: Account, s: Results['settings.get']) {
   return {
     account: { name: account.name, uin: account.uin || account.wxid || '', platform: account.platform === 'wx' ? '微信' : 'QQ' },
     time: `${pad(now.getMonth() + 1)}/${pad(now.getDate())} ${pad(now.getHours())}:${pad(now.getMinutes())}`,
+    farmMin: s.intervals?.farmMin,
+    farmMax: s.intervals?.farmMax,
     total: SETTINGS.length,
     groups
   };

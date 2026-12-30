@@ -91,7 +91,7 @@ test('真实素材路由仅允许主人操作，卸载需要明确目标', async
   t.mock.method(transport, 'message', () => ({ send: async ({ format }) => sent.push(format.value) }));
   async function run(MessageText, IsMaster) {
     await handle({ name: 'private.message.create', Platform: 'test', UserId: 'u', MessageText, IsMaster }, () => assert.fail(MessageText));
-    if (IsMaster && MessageText.startsWith('/农场安装素材')) assert.match(sent.shift()[0].value, /正在安装/);
+    if (sent.length === 2 && IsMaster && MessageText.startsWith('/农场安装素材')) assert.match(sent.shift()[0].value, /正在安装/);
     assert.equal(sent.length, 1);
     return sent.pop();
   }
@@ -101,7 +101,10 @@ test('真实素材路由仅允许主人操作，卸载需要明确目标', async
   assert.equal(reply[0].type, 'Image');
   assert.equal(reply.length, 2);
   assert.equal(reply[1].type, 'BT.group');
-  const install = await run('/农场安装素材 超变', true);
+  const buttons = reply[1].value.flatMap((row) => row.value);
+  for (const key of ['作物道具', '超变', '背景']) assert.equal(buttons.find((b) => b.value === key).options.data, '/农场素材 ' + key);
+  const scoped = await run('/农场素材 超变', true);
+  const install = await run(scoped[1].value.flatMap((row) => row.value).find((b) => b.value === '安装').options.data, true);
   assert.equal(install[0].type, 'Image');
   assert.ok(install[1].value.flatMap((row) => row.value).some((b) => b.options.data === '/农场检查素材 超变'));
   for (const cmd of ['/农场检查素材 超变', '/农场缺失素材']) {
