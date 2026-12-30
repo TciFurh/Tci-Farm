@@ -6,6 +6,7 @@ export async function applySetting(uid: string, accountId: Account['id'], nameOr
   const item = findSetting(nameOrNo);
   if (!item) throw new Error(`没有「${nameOrNo}」这项，发 /农场设置 看编号`);
   const cur = await call('settings.get', { accountId });
+  const before = item.get(cur) == null ? '' : formatValue(item, cur);
   const value = parseSetting(item, cur, valueStr);
   const patch = item.patch(value);
   if (!getBindings(uid).accounts.includes(String(accountId))) throw Error('该绑定已失效，请重新选择农场');
@@ -19,5 +20,5 @@ export async function applySetting(uid: string, accountId: Account['id'], nameOr
     (Array.isArray(value) && Array.isArray(actual)
       ? value.length === actual.length && value.every((v) => actual.includes(v))
       : actual === value);
-  return { latest, group: item.g, no: item.no, name: item.name, confirmed, valueText: latest ? formatValue(item, latest) : '' };
+  return { before, latest, group: item.g, no: item.no, name: item.name, confirmed, valueText: latest ? formatValue(item, latest) : '' };
 }

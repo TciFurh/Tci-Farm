@@ -15,3 +15,17 @@ export function feedback(c: ReturnType<typeof ctx>, text: string, ...actions: (k
   const row = actions.map((a): Action => (typeof a === 'string' ? [a, entries[a]] : a));
   return sendCard(c, false, [row], text);
 }
+
+// 不把底层异常、路径或登录凭据带回会话。
+export function publicError(error: unknown, fallback = '暂时无法完成操作，请稍后重试。') {
+  const text = error instanceof Error ? error.message : String(error ?? '');
+  if (
+    !/[一-龥]/.test(text) ||
+    text.length > 220 ||
+    /https?:|(?:^|\s)at |[a-z]:\\|\/(?:Users|home|var|tmp|srv|opt|etc|root|app)\/|[a-z0-9_-]{24,}|(?:token|cookie|code|password)\s*[=:]/i.test(
+      text
+    )
+  )
+    return fallback;
+  return text;
+}

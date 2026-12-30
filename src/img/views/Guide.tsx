@@ -48,30 +48,14 @@ export function Guide({ kind, master = false }: { kind: keyof typeof guides; mas
     </Frame>
   );
 }
-export type AccountList = { notice?: string; mine: Account[]; defaultId: string; offset: number; total: number };
-export function Accounts({ notice, mine, defaultId, offset, total }: AccountList) {
+export type AccountList = { mine: Account[]; defaultId: string; offset: number; total: number };
+export function Accounts({ mine, defaultId, offset, total }: AccountList) {
   return (
-    <Frame kind="account" notice={notice} title="我的账号" subtitle={'已绑定 ' + total + ' 个农场'}>
+    <Frame kind="account" title="我的账号" subtitle={'已绑定 ' + total + ' 个农场'}>
       {mine.length === 0 ? (
         <section>还没有绑定农场，点击登录开始经营。</section>
       ) : (
-        mine.map((a, i) => (
-          <section key={a.id} className={'namecard style' + ((offset + i) % 3)}>
-            <img className="vista" src={valley() || undefined} alt="" />
-            <span className="index">{offset + i + 1}</span>
-            <Avatar src={img(a.avatar || a.status?.avatarUrl)} name={a.name} level={a.status?.level ? String(a.status.level) : undefined} />
-            <div className="identity">
-              <strong>{a.name}</strong>
-              <div className="dim">
-                {a.platform === 'wx' ? '微信' : 'QQ'}　{a.status?.nickname || ''}
-              </div>
-            </div>
-            <div className="flags">
-              {String(a.id) === defaultId && <span className="default">默认</span>}
-              <b className={a.running ? 'live' : 'offline'}>{a.running ? '在线' : '离线'}</b>
-            </div>
-          </section>
-        ))
+        mine.map((a, i) => <Identity key={a.id} {...{ a, defaultId, i, offset }} />)
       )}
       <section className="manual">
         <Ribbon>账号管理</Ribbon>
@@ -88,6 +72,44 @@ export function Accounts({ notice, mine, defaultId, offset, total }: AccountList
           <span>删除账号并停止挂机</span>
         </div>
         <p className="dim">将 2 换成上方的农场序号。</p>
+      </section>
+    </Frame>
+  );
+}
+
+function Identity({ a, defaultId, i, offset }: { a: Account; defaultId: string; i: number; offset: number }) {
+  return (
+    <section className={'namecard style' + ((offset + i) % 3)}>
+      <img className="vista" src={valley() || undefined} alt="" />
+      <span className="index">{offset + i + 1}</span>
+      <Avatar src={img(a.avatar || a.status?.avatarUrl)} name={a.name} level={a.status?.level ? String(a.status.level) : undefined} />
+      <div className="identity">
+        <strong>{a.name}</strong>
+        <div className="dim">
+          {a.platform === 'wx' ? '微信' : 'QQ'}　{a.status?.nickname || ''}
+        </div>
+      </div>
+      <div className="flags">
+        {String(a.id) === defaultId && <span className="default">默认</span>}
+        <b className={a.running ? 'live' : 'offline'}>{a.running ? '在线' : '离线'}</b>
+      </div>
+    </section>
+  );
+}
+export function AccountDetail({ a, index, defaultId }: { a: Account; index: number; defaultId: string }) {
+  return (
+    <Frame kind="account" title="账号管理" subtitle={'农场编号 #' + a.id}>
+      <Identity a={a} defaultId={defaultId} i={index - 1} offset={0} />
+      <section>
+        <Ribbon>经营信息</Ribbon>
+        <div className="line">
+          <span>默认农场</span>
+          <b>{defaultId === String(a.id) ? '是' : '否'}</b>
+        </div>
+        <div className="line">
+          <span>挂机状态</span>
+          <b>{a.running ? '运行中' : '未运行'}</b>
+        </div>
       </section>
     </Frame>
   );

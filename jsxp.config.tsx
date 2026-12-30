@@ -3,7 +3,7 @@ import React from 'react';
 import { defineConfig } from 'jsxp';
 import { Materials } from './src/img/views/Materials';
 import { describePack } from './src/infrastructure/materials/manage';
-import { Guide, Accounts } from './src/img/views/Guide';
+import { Guide, Accounts, AccountDetail } from './src/img/views/Guide';
 import { Bag, Overview, Land, Settings } from './src/img/views/Farm';
 import * as panel from './src/features/farm/presentation/panels';
 const a = { id: '1', name: '青禾庄园', running: true, status: { level: 25, nickname: '小禾' }, uin: '100001', platform: 'qq' };
@@ -105,10 +105,8 @@ export default defineConfig({
     },
     '/settings': { component: <Settings data={demo} /> },
     '/automation': { component: <Settings data={category('自动化')} group="自动化" /> },
-    '/updated': { component: <Settings data={category('自动化', false)} group="自动化" notice="已更新 · 自动卖果实：关" changed={5} /> },
+    '/manage': { component: <AccountDetail a={a} defaultId="1" index={1} /> },
     '/intervals': { component: <Settings data={category('巡查时间')} group="巡查时间" /> },
-    '/minimum': { component: <Settings data={category('巡查时间')} group="巡查时间" choice={24} options={choices(24, demo)} /> },
-    '/maximum': { component: <Settings data={category('巡查时间')} group="巡查时间" choice={25} options={choices(25, demo)} /> },
     '/strategy': {
       component: <Settings data={category('种植策略')} group="种植策略" choice={21} options={choices(21, demo)} />
     }

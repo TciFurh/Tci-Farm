@@ -7,6 +7,7 @@ export async function getOverviewData(account: Account) {
     call('data.lands', { accountId: id }).catch(() => null)
   ]);
 
+  if (!st?.status && !lands?.lands?.length) throw Error('暂时无法读取农场数据，请检查账号状态。');
   const p = st?.status || {};
   const progress = await call('game.levelProgress', { level: Number(p.level) || 1, exp: Number(p.exp) || 0 }).catch(() => null);
   return view.overview(account, st, lands, progress);

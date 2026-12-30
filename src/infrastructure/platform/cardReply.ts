@@ -57,7 +57,8 @@ export async function sendCard(
   rendered: Promise<Buffer> | false,
   actions: Rows,
   fallback: string,
-  active = () => true
+  active = () => true,
+  caption = ''
 ) {
   const keyboard = buttons(
     e.current.name === 'message.create'
@@ -77,12 +78,14 @@ export async function sendCard(
     }));
   if (image && image.length) {
     // 普通卡片将图片和键盘一起交给适配器。私密二维码走 sendLoginQr。
-    const results = await send(Format.create().addImage(image));
+    const format = Format.create();
+    if (caption) format.addText(caption);
+    const results = await send(format.addImage(image));
     const result = results?.length === 1 ? results[0] : undefined;
     if (!result || result.code === ResultCode.Ok) return;
     if (!rejectedBeforeDelivery(result)) return;
   }
-  return send(Format.create().addText(fallback));
+  return send(Format.create().addText([caption, fallback].filter(Boolean).join('\n')));
 }
 
 // Login codes stay out of the shared renderer, preview routes and persistent media library.

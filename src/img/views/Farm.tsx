@@ -3,11 +3,11 @@ import React from 'react';
 import { Art, Avatar, Bar, GameIcon, Frame, Lock, Ribbon, Sprout } from '../components/Frame';
 import type * as panels from '../../features/farm/presentation/panels';
 type Panel<K extends keyof typeof panels> = ReturnType<(typeof panels)[K]>;
-export function Overview({ data: d, notice }: { data: Panel<'overview'>; notice?: string }) {
+export function Overview({ data: d }: { data: Panel<'overview'> }) {
   const a = d.account;
   const work = Object.values(d.today).map((count, i) => ({ count, label: ['收获', '务农', '播种', '施肥', '任务'][i] }));
   return (
-    <Frame kind="overview" notice={notice} title="农场概览" subtitle={[a.platform, a.uin].filter(Boolean).join('　')}>
+    <Frame kind="overview" title="农场概览" subtitle={[a.platform, a.uin].filter(Boolean).join('　')}>
       <div className="profile">
         <Avatar src={a.avatar} name={a.name} level={String(a.level)} />
         <div className="owner">
@@ -167,16 +167,12 @@ export function Bag({ data: d, page = 1, pages = 1 }: { data: Panel<'bag'>; page
 export function Settings({
   data: d,
   group = '',
-  changed = 0,
-  notice = '',
   index = 1,
   options = [],
   choice = 0
 }: {
   data: Panel<'settings'>;
   group?: string;
-  changed?: number;
-  notice?: string;
   index?: number;
   options?: string[];
   choice?: number;
@@ -186,7 +182,7 @@ export function Settings({
     <Frame
       kind="settings"
       title={group || '农场设置'}
-      notice={notice}
+
       subtitle={index + ' 号 · ' + d.account.name + '　·　' + d.time}
       tag="按编号或名称修改"
     >
@@ -194,7 +190,7 @@ export function Settings({
         <section key={g.name}>
           <Ribbon>{group ? '当前设置' : g.name}</Ribbon>
           {g.items.map((i) => (
-            <div className={'line option' + (i.no === changed || i.no === choice ? ' highlighted' : '')} key={i.no}>
+            <div className={'line option' + (i.no === choice ? ' highlighted' : '')} key={i.no}>
               <span className="num">{String(i.no).padStart(2, '0')}</span>
               <div className="flex-1">
                 {i.name}
@@ -211,14 +207,9 @@ export function Settings({
           {options.map((label, i) => (
             <div className="line option" key={label}>
               <span>{selected?.type === 'enum' ? optionLabel(choice, label, i) : '选项 ' + (i + 1)}</span>
-              <b>{selected?.type === 'num' ? optionLabel(choice, label, i) : label}</b>
+              <b>{label}</b>
             </div>
           ))}
-          {selected?.type === 'num' && (
-            <small>
-              自定义数值请发送 /农场设置 {index} {choice} 数值
-            </small>
-          )}
           {choice === 10 && <small>单选将替换原范围。多选示例：/农场设置 {index} 10 蓝晶,金</small>}
         </section>
       ) : (

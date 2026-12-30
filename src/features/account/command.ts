@@ -7,9 +7,9 @@ export async function account(uid: string, arg: string, confirmed?: { op: '删�
     if (!acc || acc.name !== confirmed.name) throw Error('账号已变更，请重新打开账号列表');
     if (confirmed.op === '删除') await removeAccount(acc.id);
     else unbindUser(uid, acc.id);
-    const current = await userAccounts(uid).catch(() => null);
+
     const notice = '已' + confirmed.op + '「' + acc.name + '」' + (confirmed.op === '删除' ? '，已停止挂机' : '，引擎仍保留账号');
-    return { data: current, notice, page: 1 };
+    return { notice };
   }
   const match = /^(默认|解绑|删除)\s*(\d{1,2}|~[a-f0-9]{16})$/.exec(arg);
   if (match) {

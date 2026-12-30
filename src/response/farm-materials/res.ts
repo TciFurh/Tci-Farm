@@ -1,6 +1,6 @@
 import { delayedProgress } from '../../infrastructure/platform/progress';
 import { askConfirmation, takeConfirmation } from '../../infrastructure/platform/confirm';
-import { feedback } from '../../infrastructure/platform/feedback';
+import { feedback, publicError } from '../../infrastructure/platform/feedback';
 import { ctx, sendText, textOf } from '../../infrastructure/platform/message';
 import { showMaterials } from '../cards';
 import type { MaterialPanel } from '../../img/views/Materials';
@@ -17,7 +17,7 @@ export default async () => {
   try {
     confirmed = op === '卸载' && target ? takeConfirmation(c, target, true) : undefined;
   } catch (err) {
-    return feedback(c, err.message, '素材');
+    return feedback(c, publicError(err), '素材');
   }
   if (confirmed === '取消') return feedback(c, '已取消，素材未变更。', '素材');
   const selected = confirmed?.op === '卸载' ? confirmed.keys : keys.filter((k) => !target || target === '全部' || target === labels[k]);
@@ -31,7 +31,7 @@ export default async () => {
         '即将卸载「' + selected.map((k) => labels[k]).join('、') + '」的额外素材包，恢复使用内置图片。'
       );
     } catch (err) {
-      return sendText(c.message, err.message);
+      return sendText(c.message, publicError(err));
     }
   }
   const progress = delayedProgress((text) => sendText(c.message, text));
@@ -44,12 +44,12 @@ export default async () => {
         const detail = op === '安装' || op === '修复' || op === '更新' || op === '检查' || op === '卸载' ? await manage(key, op) : '';
         packs.push(await status(key, detail));
       } catch (err) {
-        const reason = err instanceof Error && !('code' in err) ? err.message : '请检查存储空间和目录权限';
+        const reason = err instanceof Error && !('code' in err) ? publicError(err) : '请检查存储空间和目录权限';
         packs.push(describePack(key, '异常', reason));
       }
     }
   } finally {
     await progress.stop();
   }
-  return showMaterials(c, { title: op ? op + '结果' : '素材包状态', packs });
+  return showMaterials(c, { title: op ? op + '结果' : '素材包状态', packs }, op);
 };

@@ -105,8 +105,11 @@ test('真实素材路由仅允许主人操作，卸载需要明确目标', async
   for (const key of ['作物道具', '超变', '背景']) assert.equal(buttons.find((b) => b.value === key).options.data, '/农场素材 ' + key);
   const scoped = await run('/农场素材 超变', true);
   const install = await run(scoped[1].value.flatMap((row) => row.value).find((b) => b.value === '安装').options.data, true);
-  assert.equal(install[0].type, 'Image');
-  assert.ok(install[1].value.flatMap((row) => row.value).some((b) => b.options.data === '/农场检查素材 超变'));
+  assert.deepEqual(
+    install.map((p) => p.type),
+    ['Text', 'Image', 'BT.group']
+  );
+  assert.ok(install[2].value.flatMap((row) => row.value).some((b) => b.options.data === '/农场检查素材 超变'));
   for (const cmd of ['/农场检查素材 超变', '/农场缺失素材']) {
     assert.deepEqual(
       (await run(cmd, true)).map((x) => x.type),
@@ -121,7 +124,7 @@ test('真实素材路由仅允许主人操作，卸载需要明确目标', async
   const yes = prompt[1].value[0].value[0].options.data;
   assert.match((await run(yes, false))[0].value, /仅机器人主人/);
   assert.ok(existsSync(activeFile('mutant')));
-  assert.equal((await run(yes, true))[0].type, 'Image');
+  assert.equal((await run(yes, true))[0].type, 'Text');
   assert.match((await run(yes, true))[0].value, /失效/);
   assert.ok(!existsSync(activeFile('mutant')));
 });

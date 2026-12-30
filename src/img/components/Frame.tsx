@@ -56,15 +56,13 @@ export function Frame({
   title,
   subtitle,
   children,
-  tag,
-  notice
+  tag
 }: {
   kind: Kind;
   title: string;
   subtitle: string;
   children: React.ReactNode;
   tag?: string;
-  notice?: string;
 }) {
   return (
     <html lang="zh-CN">
@@ -100,10 +98,7 @@ export function Frame({
             <div className="subtitle">
               <span>{subtitle}</span>
             </div>
-            <article>
-              {notice && <section className="result-banner">{notice}</section>}
-              {children}
-            </article>
+            <article>{children}</article>
             <footer>
               <span>✦　/农场帮助</span>
               <span>{tag || 'Tci-Farm'}</span>

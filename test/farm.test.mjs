@@ -127,12 +127,12 @@ test('ALemonJS 注册八组群聊和私聊路由，仅接受半角斜杠前缀�
       () => assert.fail('未匹配 ' + cmd)
     );
     assert.equal(sent.length, 1, cmd);
-    for (const row of sent[0][1]?.value ?? []) {
+    for (const row of sent[0].at(-1)?.value ?? []) {
       for (const button of row.value) assert.match(button.options.data, /^\/(?:农场|我的农场)/);
     }
     assert.deepEqual(
       sent[0].map((x) => x.type),
-      ['Image', 'BT.group'],
+      i === 2 ? ['Text', 'BT.group'] : i === 3 ? ['Text', 'Image', 'BT.group'] : ['Image', 'BT.group'],
       cmd
     );
   }
@@ -197,7 +197,7 @@ test('25 个设置项逐项解析，指定账号修改并回读，校验巡查�
     const patch = item.patch(parseSetting(item, state, String(value)));
     assert.ok(Object.keys(patch).length);
   }
-  assert.match((await configure('u', '1 5 关')).notice, /自动卖果实：关/);
+  assert.match((await configure('u', '1 5 关')).notice, /自动卖果实\n开 → 关/);
   assert.deepEqual(calls.find(([m]) => m === 'settings.save')[1], { accountId: '1', patch: { automation: { sell: false } } });
   await assert.rejects(configure('u', '24 70'), /不能大于/);
   await assert.rejects(configure('u', '11 10'), /30~3600/);
@@ -432,7 +432,10 @@ function routeRunner(t) {
   };
 }
 function click(parts, label) {
-  const button = parts[1].value.flatMap((r) => r.value).find((b) => b.value === label);
+  const button = parts
+    .at(-1)
+    .value.flatMap((r) => r.value)
+    .find((b) => b.value === label);
   assert.ok(button, label);
   return button.options.data;
 }
@@ -448,7 +451,7 @@ test('删除确认绑定发起人、会话与账号，重排后只删除原目�
   const [result] = await run(2, confirm);
   assert.deepEqual(
     result.map((p) => p.type),
-    ['Image', 'BT.group']
+    ['Text', 'BT.group']
   );
   assert.match((await run(2, confirm))[0][0].value, /失效/);
   assert.deepEqual(
@@ -496,7 +499,7 @@ test('五类设置及三种选择面板在键盘限制内，旧按钮始终提�
   );
   for (let i = 0; i < 2; i++) {
     const [result] = await run(6, off);
-    assert.equal(result[0].type, 'Image');
+    assert.equal(result[0].type, 'Text');
     assert.equal(click(result, '开卖果'), '/农场设置 ' + ref + ' 5 开');
   }
   assert.ok(calls.filter(([m]) => m === 'settings.save').every(([, p]) => p.accountId === '2' && p.patch.automation.sell === false));
@@ -527,10 +530,13 @@ test('登录成功展示新农场，启动失败返回可重试文本，私密�
     });
     const sent = await run(1, '/农场登录 输码 fake-secret');
     assert.equal(sent.length, 1);
-    assert.equal(sent[0][0].type, started ? 'Image' : 'Text');
+    assert.deepEqual(
+      sent[0].map((p) => p.type),
+      started ? ['Text', 'Image', 'BT.group'] : ['Text', 'BT.group']
+    );
     if (started) assert.equal(click(sent[0], '农田'), '/我的农场 ' + accountRef('u', '1'));
     else assert.match(sent[0][0].value, /启动失败/);
-    assert.ok(!JSON.stringify(sent[0][1]).includes('fake-secret'));
+    assert.ok(!JSON.stringify(sent[0].at(-1)).includes('fake-secret'));
   }
 });
 test('扫码消息同条携带说明、临时图片和重新扫码按钮，不在按钮中传凭据', async (t) => {
@@ -624,6 +630,7 @@ test('数值按钮在指定账号写入并返回同类设置', async (t) => {
   const [page] = await run(6, '/农场设置 1');
   const [group] = await run(6, click(page, '巡查时间'));
   const [opts] = await run(6, click(group, '最小间隔'));
+  assert.equal(opts[0].type, 'Text');
   assert.ok(!JSON.stringify(opts[1]).includes('15秒'));
   const [result] = await run(6, click(opts, '5秒'));
   assert.equal(cfg.intervals.farmMin, 5);
@@ -637,6 +644,7 @@ test('概览隐藏危险操作，账号管理绑定原账号，群聊提示私�
   assert.doesNotMatch(JSON.stringify(card[1]), /解绑|删除/);
   const cmd = click(card, '账号管理');
   const [manage] = await run(2, cmd);
+  assert.equal(manage[0].type, 'Image');
   assert.equal(click(manage, '删除'), '/农场账号 删除 ' + accountRef('u', '1'));
   assert.ok(click((await run(2, click(manage, '解绑')))[0], '确认解绑'));
   assert.match((await run(2, cmd, { UserId: 'other' }))[0][0].value, /失效/);
@@ -657,4 +665,71 @@ test('短操作不发进度，长操作仅提示一次，发送异常不影响�
   await new Promise((resolve) => setTimeout(resolve, 25));
   await progress.stop();
   assert.deepEqual(messages, ['长']);
+});
+
+test('空背包、空筛选、无绑定只发文本和按钮，保留账号目标', async (t) => {
+  const run = routeRunner(t);
+  engine.call.mock.mockImplementation(async (m, p) => (m === 'data.bag' ? { items: [] } : mockRpc(m, p)));
+  for (const [index, cmd] of [
+    [5, '/农场背包 1'],
+    [4, '/我的农场 1 可收获']
+  ]) {
+    const [reply] = await run(index, cmd);
+    assert.deepEqual(
+      reply.map((p) => p.type),
+      ['Text', 'BT.group']
+    );
+    assert.ok(click(reply, '刷新').includes(accountRef('u', '1')));
+  }
+  const [empty] = await run(2, '/农场账号', { UserId: 'unbound' });
+  assert.equal(empty[0].type, 'Text');
+  assert.equal(click(empty, '登录'), '/农场登录');
+});
+test('图文同发，正常消息不发回退正文，明确拒投仅补一次说明', async () => {
+  const sent = [];
+  const c = {
+    e: { current: { name: 'message.create' } },
+    message: {
+      send: async ({ format }) => {
+        sent.push(format.value);
+        return [{ code: 5000, media: { stage: 'prepare' } }];
+      }
+    }
+  };
+  await sendCard(c, Promise.resolve(Buffer.from('demo')), [[['刷新', '/农场概览']]], '等级 25', undefined, '登录成功');
+  assert.equal(sent.length, 2);
+  assert.deepEqual(
+    sent[0].map((p) => p.type),
+    ['Text', 'Image', 'BT.group']
+  );
+  assert.equal(sent[0][0].value, '登录成功');
+  assert.equal(sent[1][0].value, '登录成功\n等级 25');
+});
+test('在线概览无正文，离线仅提示恢复方式，读取失败不展示伪造的零资产', async (t) => {
+  const run = routeRunner(t);
+  const [offline] = await run(3, '/农场概览 1');
+  assert.deepEqual(
+    offline.map((p) => p.type),
+    ['Text', 'Image', 'BT.group']
+  );
+  assert.match(offline[0].value, /续码/);
+  assert.doesNotMatch(offline[0].value, /金币|等级|离线/);
+  engine.call.mock.mockImplementation(async (m, p) =>
+    m === 'data.status' ? { status: { level: 9 }, connection: { connected: true } } : mockRpc(m, p)
+  );
+  const [online] = await run(3, '/农场概览 1');
+  assert.deepEqual(
+    online.map((p) => p.type),
+    ['Image', 'BT.group']
+  );
+  engine.call.mock.mockImplementation(async (m, p) => {
+    if (m.startsWith('data.')) throw Error('读取 /Users/test/token 失败');
+    return mockRpc(m, p);
+  });
+  const [err] = await run(3, '/农场概览 1');
+  assert.deepEqual(
+    err.map((p) => p.type),
+    ['Text', 'BT.group']
+  );
+  assert.doesNotMatch(err[0].value, /Users|金币/);
 });

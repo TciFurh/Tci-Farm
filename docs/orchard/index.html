@@ -19,12 +19,12 @@ img{width:100%;display:block;border-radius:15px;box-shadow:0 6px 26px #13342f14}
 #keys>div{display:flex;gap:6px;margin-top:6px}
 #keys button{flex:1;background:#e1e9e9}
 #keys>div:first-child button{background:#287aed;color:white}
-output{display:block;margin-top:12px;text-align:center;font-size:14px;color:#43675e}
+[hidden]{display:none!important}#bubble{white-space:pre-line;background:white;border-radius:14px;padding:18px;font-weight:550}output{display:block;margin-top:12px;text-align:center;font-size:14px;color:#43675e}
 @media(max-width:680px){main{display:block;max-width:490px;padding:15px}aside{position:static}nav{display:flex;gap:5px;flex-wrap:wrap;margin-bottom:14px}nav button{padding:5px 10px}p{margin-bottom:10px}}
 </style>
 <main>
 <aside><h1>农场手记</h1><p>含主人视图 · 演示数据 · 模拟快捷按钮<br>不会发消息或启动登录</p><nav></nav></aside>
-<div><img id="card" alt=""><div id="keys"></div><output aria-live="polite"></output></div>
+<div><img id="card" alt=""><div id="bubble" hidden></div><div id="keys"></div><output aria-live="polite"></output></div>
 </main>
 <script>
 const pages={overview:'概览',land:'农田',bag:'背包',settings:'设置',account:'账号',help:'帮助',login:'登录',owner:'主人帮助',materials:'素材管理'}
@@ -45,9 +45,20 @@ const demos={
  maximum:[['5秒','10秒'],['25秒','30秒'],['60秒','120秒'],['360秒'],['返回','全部设置']],
  strategy:[['最高等级','最高经验'],['普肥经验','最高净利'],['普肥净利','优先种子'],['背包优先'],['返回','全部设置']]
 }
+const bubble=document.querySelector('#bubble')
+function message(text){
+ card.hidden=!!text
+ bubble.hidden=!text
+ bubble.textContent=text||''
+}
+const messages={
+ updated:'青禾庄园 · 自动卖果实\n开 → 关',
+ minimum:'青禾庄园 · 农场巡查最小\n当前值：5 秒\n农场巡查最大：10 秒\n可设范围：1–10秒\n自定义：/农场设置 1 24 数值',
+ maximum:'青禾庄园 · 农场巡查最大\n当前值：10 秒\n农场巡查最小：5 秒\n可设范围：5–360秒\n自定义：/农场设置 1 25 数值'
+}
 function show(key,view=key==='settings'?'settings-overview':key){
  for(const b of nav.children)b.setAttribute('aria-current',String(b.textContent===pages[key]))
- card.src=view+'.png';card.alt=pages[key]+'卡片';keys.replaceChildren();statusLine.textContent=''
+ message(messages[view]);if(!card.hidden)card.src=view+'.png';card.alt=pages[key]+'卡片';keys.replaceChildren();statusLine.textContent=''
  const actions=key==='land'?['刷新',...Object.keys(views).filter(label=>views[label]!==view)]:['刷新']
  const rows=demos[view]|| (farm.includes(key)?[actions,farm.filter(k=>k!==key),['account','help']]:
  key==='owner'?[farm.slice(0,3),['settings','account','login'],['materials']]:
@@ -57,7 +68,7 @@ function show(key,view=key==='settings'?'settings-overview':key){
  if(key==='overview')rows.push(['设为默认','账号管理'])
  function handleAction(k){
  if(k==='账号管理'){
-   statusLine.textContent='账号管理 · 青禾庄园。解绑仅解除你的绑定，删除会停止挂机并移除所有绑定。'
+   card.src='manage.png';card.alt='账号管理';statusLine.textContent=''
    keys.replaceChildren()
    for(const group of [['返回概览','账号列表'],['设为默认'],['解绑','删除']]){
      const line=document.createElement('div')
@@ -66,9 +77,9 @@ function show(key,view=key==='settings'?'settings-overview':key){
    }
  } else if(['解绑','删除'].includes(k)){
    keys.replaceChildren()
-   statusLine.textContent='即将'+k+'「青禾庄园」。这是本地模拟，不会修改真实账号。'
+   message('即将'+k+'「青禾庄园」。'+(k==='删除'?'将停止挂机并移除关联绑定。':'仅解除你的绑定。')+'\n本地演示不会修改真实账号。')
    const line=document.createElement('div')
-   line.append(button('确认'+k,()=>{show('account');statusLine.textContent='模拟确认完成，演示账号保持不变'}),button('取消',()=>show('overview')))
+   line.append(button('确认'+k,()=>{show('account');message('模拟完成：已'+k+'「青禾庄园」');keys.firstElementChild.remove()}),button('取消',()=>show('overview')))
    keys.append(line)
  }
  else if(k==='返回概览')show('overview')
@@ -76,9 +87,10 @@ function show(key,view=key==='settings'?'settings-overview':key){
  else if(k==='巡查时间'||(k==='返回'&&['minimum','maximum'].includes(view)))show('settings','intervals')
  else if(k==='最小间隔')show('settings','minimum')
  else if(k==='最大间隔')show('settings','maximum')
- else if(k.endsWith('秒'))statusLine.textContent='模拟选择'+(view==='minimum'?'最小':'最大')+'间隔 '+k+'，预览数据保持不变。'
- else if(k==='设为默认'){show('account');statusLine.textContent='青禾庄园是默认账号'}
- else if(k==='自动化'||k==='开卖果')show('settings','automation')
+ else if(k.endsWith('秒')){show('settings','intervals');message('青禾庄园 · 农场巡查'+(view==='minimum'?'最小':'最大')+'\n当前值：'+k)}
+ else if(k==='设为默认'){show('account');message('已将「青禾庄园」设为默认农场');keys.replaceChildren(button('农场概览',()=>show('overview')),button('账号列表',()=>show('account')))}
+ else if(k==='开卖果'){show('settings','automation');message('青禾庄园 · 自动卖果实\n关 → 开')}
+ else if(k==='自动化'||(key==='settings'&&k==='刷新'&&view==='updated'))show('settings','automation')
  else if(k==='关卖果')show('settings','updated')
  else if(k==='种植策略')show('settings','strategy')
  else if(k==='全部设置'||k==='返回')show('settings')

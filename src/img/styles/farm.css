@@ -963,12 +963,6 @@ strong {
 .pack-guide p {
   margin-top: 5px;
 }
-.result-banner {
-  background: linear-gradient(#f8ffcf, #d8f28d);
-  color: #416114;
-  text-align: center;
-  font-size: 25px;
-}
 .option.highlighted {
   background: #ffdf84;
   box-shadow: 0 0 0 5px #ffdf84;

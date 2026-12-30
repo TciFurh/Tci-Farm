@@ -38,7 +38,12 @@ export async function configure(uid: string, arg: string) {
     if (!r.confirmed) return { account, warning: '设置已提交，未能确认「' + account.name + '」的「' + r.name + '」已生效，请刷新核对。' };
     group = r.group;
     changed = r.no;
-    notice = '已更新 · ' + r.name + '：' + r.valueText;
+    notice =
+      account.name +
+      ' · ' +
+      r.name +
+      '\n' +
+      (r.before && r.before !== r.valueText ? r.before + ' → ' + r.valueText : '当前值：' + r.valueText);
     panel = settings(account, r.latest);
   }
   if (group) panel.groups = panel.groups.filter((g) => g.name === group);

@@ -50,8 +50,8 @@ async function loginCode(uid: string, message: Reply, code: string) {
     if (signal.aborted) return;
     bindUser(uid, r.id);
     return message.result(r, 'QQ 登录成功', () => !signal.aborted);
-  } catch (err) {
-    return message.text(`【登录失败】${err.message}`);
+  } catch {
+    return message.text('登录失败，请重新扫码或使用新的登录码。');
   }
 }
 
@@ -69,11 +69,7 @@ async function loginQQ(uid: string, message: Reply) {
     return finishQq(uid, message, start.taskId, signal);
   }
 
-  const delivered = await message.image(
-    start.qrBase64,
-    '\n请用手机 QQ 扫码登录（180 秒内有效），登录后自动取码并退出临时登录，不会顶掉机器人',
-    () => !signal.aborted
-  );
+  const delivered = await message.image(start.qrBase64, '\n请用手机 QQ 扫码授权。180 秒内有效，请勿转发。', () => !signal.aborted);
   if (delivered === false) return;
 
   for (let i = 0; i < 90; i++) {
@@ -173,11 +169,7 @@ async function loginWx(uid: string, message: Reply) {
     return message.text(`【二维码生成失败】${wxError(err.message)}`);
   }
   if (signal.aborted) return;
-  const delivered = await message.image(
-    start.qrBase64,
-    '\n微信扫码登录农场，扫完后自动建号并开始挂机（2 分钟内有效）',
-    () => !signal.aborted
-  );
+  const delivered = await message.image(start.qrBase64, '\n请用微信扫码授权。2 分钟内有效，请勿转发。', () => !signal.aborted);
   if (delivered === false) return;
 
   // 扫码结果在后台轮询，完成后主动发回结果

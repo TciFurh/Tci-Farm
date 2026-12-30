@@ -1,6 +1,6 @@
 import { delayedProgress } from '../../infrastructure/platform/progress';
 import { sendLoginQr } from '@src/infrastructure/platform/cardReply';
-import { feedback } from '@src/infrastructure/platform/feedback';
+import { feedback, publicError } from '@src/infrastructure/platform/feedback';
 import { showGuide, showOverview } from '../cards';
 import { ctx, argsOf, uidOf, sendText } from '@src/infrastructure/platform/message';
 import { login } from '@src/features/login/command';
@@ -22,7 +22,7 @@ export default async () => {
       progress: progress.start,
       text: async (value) => {
         await progress.stop();
-        return feedback(c, value, retry, '登录');
+        return feedback(c, publicError(value, '登录未完成，请重新扫码。'), retry, '登录');
       },
       result: async (account, notice, active) => {
         await progress.stop();
@@ -36,7 +36,7 @@ export default async () => {
     });
   } catch (err) {
     await progress.stop();
-    await feedback(c, '【操作失败】' + err.message, '登录', '账号');
+    await feedback(c, '【操作失败】' + publicError(err), '登录', '账号');
   } finally {
     await progress.stop();
   }

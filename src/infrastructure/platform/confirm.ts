@@ -46,7 +46,7 @@ export function askConfirmation(c: Context, target: Target, warning: string) {
         ['取消', base + ' 取消 ' + token]
       ]
     ],
-    warning + '\n60 秒内点击确认，超时自动取消。没有按钮时发送：\n' + yes
+    warning + '\n60 秒内确认，超时自动取消。' + (c.e.current.Platform === 'qq-bot' ? '' : '\n没有按钮时发送：\n' + yes)
   );
 }
 export function takeConfirmation(c: Context, arg: string, materials = false) {
