@@ -132,7 +132,7 @@ test('ALemonJS 注册八组群聊和私聊路由，仅接受半角斜杠前缀�
     }
     assert.deepEqual(
       sent[0].map((x) => x.type),
-      i === 2 ? ['Text', 'BT.group'] : i === 3 ? ['Text', 'Image', 'BT.group'] : ['Image', 'BT.group'],
+      i === 2 ? ['Text', 'BT.group'] : i === 3 ? ['Image', 'Text', 'BT.group'] : ['Image', 'BT.group'],
       cmd
     );
   }
@@ -532,7 +532,7 @@ test('登录成功展示新农场，启动失败返回可重试文本，私密�
     assert.equal(sent.length, 1);
     assert.deepEqual(
       sent[0].map((p) => p.type),
-      started ? ['Text', 'Image', 'BT.group'] : ['Text', 'BT.group']
+      started ? ['Image', 'Text', 'BT.group'] : ['Text', 'BT.group']
     );
     if (started) assert.equal(click(sent[0], '农田'), '/我的农场 ' + accountRef('u', '1'));
     else assert.match(sent[0][0].value, /启动失败/);
@@ -548,7 +548,7 @@ test('扫码消息同条携带说明、临时图片和重新扫码按钮，不�
   assert.equal(sent.length, 1);
   assert.deepEqual(
     sent[0].map((p) => p.type),
-    ['Text', 'Image', 'BT.group']
+    ['Image', 'Text', 'BT.group']
   );
   assert.equal(sent[0][2].value[0].value[0].options.data, '/农场登录 微信');
 });
@@ -700,9 +700,9 @@ test('图文同发，正常消息不发回退正文，明确拒投仅补一次�
   assert.equal(sent.length, 2);
   assert.deepEqual(
     sent[0].map((p) => p.type),
-    ['Text', 'Image', 'BT.group']
+    ['Image', 'Text', 'BT.group']
   );
-  assert.equal(sent[0][0].value, '登录成功');
+  assert.equal(sent[0][1].value, '登录成功');
   assert.equal(sent[1][0].value, '登录成功\n等级 25');
 });
 test('在线概览无正文，离线仅提示恢复方式，读取失败不展示伪造的零资产', async (t) => {
@@ -710,10 +710,10 @@ test('在线概览无正文，离线仅提示恢复方式，读取失败不展�
   const [offline] = await run(3, '/农场概览 1');
   assert.deepEqual(
     offline.map((p) => p.type),
-    ['Text', 'Image', 'BT.group']
+    ['Image', 'Text', 'BT.group']
   );
-  assert.match(offline[0].value, /续码/);
-  assert.doesNotMatch(offline[0].value, /金币|等级|离线/);
+  assert.match(offline[1].value, /续码/);
+  assert.doesNotMatch(offline[1].value, /金币|等级|离线/);
   engine.call.mock.mockImplementation(async (m, p) =>
     m === 'data.status' ? { status: { level: 9 }, connection: { connected: true } } : mockRpc(m, p)
   );
@@ -732,4 +732,37 @@ test('在线概览无正文，离线仅提示恢复方式，读取失败不展�
     ['Text', 'BT.group']
   );
   assert.doesNotMatch(err[0].value, /Users|金币/);
+});
+
+test('普通卡片与二维码明确组合拒收保留原图、正文和指令', async (t) => {
+  const { sendLoginQr } = await import('../lib/infrastructure/platform/cardReply.js');
+  t.mock.method(delivery, 'uploadQr', async () => Buffer.from('qr'));
+  for (const qr of [false, true]) {
+    const calls = [];
+    const ctx = {
+      e: { current: { Platform: 'qq-bot', MessageId: 'source' } },
+      message: {
+        send: async ({ format, replyId }) => {
+          assert.equal(replyId, 'source');
+          calls.push(format.value);
+          return calls.length === 1
+            ? [{ code: 4000, media: { reason: 'MESSAGE_COMBINATION_UNSUPPORTED', rejectedBeforeDelivery: true } }]
+            : [{ code: ResultCode.Ok }];
+        }
+      }
+    };
+    if (qr) await sendLoginQr(ctx, 'private', '说明', () => true, '/农场登录');
+    else await sendCard(ctx, Promise.resolve(Buffer.from('card')), [[['刷新', '/农场概览']]], '备用', undefined, '说明');
+    assert.equal(calls.length, 2);
+    assert.deepEqual(
+      calls[0].map((p) => p.type),
+      ['Image', 'Text', 'BT.group']
+    );
+    assert.deepEqual(
+      calls[1].map((p) => p.type),
+      ['Image', 'Text']
+    );
+    assert.equal(calls[1][0].value, calls[0][0].value);
+    assert.equal(calls[1][1].value, '说明\n' + (qr ? '/农场登录' : '/农场概览'));
+  }
 });

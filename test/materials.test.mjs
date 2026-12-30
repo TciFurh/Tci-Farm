@@ -146,7 +146,7 @@ integration('真实素材路由仅允许主人操作，卸载需要明确目标'
   const install = await run(scoped[1].value.flatMap((row) => row.value).find((b) => b.value === '安装').options.data, true);
   assert.deepEqual(
     install.map((p) => p.type),
-    ['Text', 'Image', 'BT.group']
+    ['Image', 'Text', 'BT.group']
   );
   assert.ok(install[2].value.flatMap((row) => row.value).some((b) => b.options.data === '/农场检查素材 超变'));
   for (const cmd of ['/农场检查素材 超变', '/农场缺失素材']) {

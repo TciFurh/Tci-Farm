@@ -78,12 +78,26 @@ export async function sendCard(
     }));
   if (image && image.length) {
     // 普通卡片将图片和键盘一起交给适配器。私密二维码走 sendLoginQr。
-    const format = Format.create();
+    const format = Format.create().addImage(image);
     if (caption) format.addText(caption);
-    const results = await send(format.addImage(image));
+    const results = await send(format);
     const result = results?.length === 1 ? results[0] : undefined;
     if (!result || result.code === ResultCode.Ok) return;
     if (!rejectedBeforeDelivery(result)) return;
+    if (
+      keyboard &&
+      ['MESSAGE_COMBINATION_UNSUPPORTED', 'MEDIA_QUOTA_EXCEEDED', 'MEDIA_USAGE_UNSUPPORTED'].includes(result.media?.reason ?? '')
+    ) {
+      if (!active()) return;
+      const hint = layout(actions)
+        .flat()
+        .map(([, command]) => command)
+        .join('\n');
+      const plain = Format.create().addImage(image).addText([caption, hint].filter(Boolean).join('\n'));
+      const retry = await message.send({ format: plain, replyId: e.current.MessageId });
+      const receipt = retry?.length === 1 ? retry[0] : undefined;
+      if (!receipt || receipt.code === ResultCode.Ok || !rejectedBeforeDelivery(receipt)) return;
+    }
   }
   return send(Format.create().addText([caption, fallback].filter(Boolean).join('\n')));
 }
@@ -93,12 +107,27 @@ export async function sendLoginQr({ e, message }: Context, data: string, caption
   if (!active()) return false;
   const image = e.current.Platform === 'qq-bot' ? await delivery.uploadQr(e, data).catch(() => null) : Buffer.from(data, 'base64');
   if (!active()) return false;
-  const format = Format.create().addText(image ? caption : '二维码上传失败，请重新扫码。');
+  const format = Format.create();
   if (image) format.addImage(image);
+  format.addText(image ? caption : '二维码上传失败，请重新扫码。');
   if (retry) format.addButtonGroup(buttons([[['重新扫码', retry]]]));
   const results = await message.send({ format, replyId: e.current.MessageId });
   if (!image || !active()) return false;
-  const result = results?.length === 1 ? results[0] : undefined;
+  let result = results?.length === 1 ? results[0] : undefined;
+  if (
+    retry &&
+    result &&
+    result.code !== ResultCode.Ok &&
+    rejectedBeforeDelivery(result) &&
+    ['MESSAGE_COMBINATION_UNSUPPORTED', 'MEDIA_QUOTA_EXCEEDED', 'MEDIA_USAGE_UNSUPPORTED'].includes(result.media?.reason ?? '')
+  ) {
+    const plain = Format.create()
+      .addImage(image)
+      .addText(caption + '\n' + retry);
+    const receipts = await message.send({ format: plain, replyId: e.current.MessageId });
+    if (!active()) return false;
+    result = receipts?.length === 1 ? receipts[0] : undefined;
+  }
   if (result && result.code !== ResultCode.Ok && rejectedBeforeDelivery(result)) {
     const fallback = Format.create().addText('二维码发送失败，请重新扫码。');
     if (retry) fallback.addButtonGroup(buttons([[['重新扫码', retry]]]));
