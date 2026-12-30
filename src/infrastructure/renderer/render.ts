@@ -1,3 +1,4 @@
+import { refreshMaterials } from '../materials/manage';
 import { Picture } from 'jsxp';
 import type { ReactNode } from 'react';
 let picture: Picture | undefined;
@@ -9,6 +10,7 @@ export function activateRender() {
 export function renderCard(component: ReactNode) {
   const task = running.then(async () => {
     if (closed) throw new Error('渲染服务已关闭');
+    await refreshMaterials();
     picture ??= new Picture({ executablePath: process.env.TCI_BROWSER || undefined }, 'playwright');
     const buffer = await picture.screenshot(
       { component },

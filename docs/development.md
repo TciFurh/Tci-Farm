@@ -49,7 +49,14 @@ resources/                素材清单、背景及保留的旧版 HTML 模板
 test/                     Node 回归测试
 ```
 
-## 绑定存储
+## 静态资源与存储
+
+- 随源码发布的 JSON、样式和图片用 LvyJS 的 `import` 引入。`lvy.config.ts` 按清单生成 `virtual:tci-farm-previews`，相同 SHA-256 的预览图共用一条图片导入。构建前用 `npm run materials:check` 校验源文件，打包后从 `lib/assets` 取图。
+- 插件可变文件通过 `src/infrastructure/storage/files.ts` 取得 `@alemonjs/db` 的 FileStore。绑定和素材使用相同的插件名与目录标识。素材加载先异步校验文件，React 只读取内存快照。
+- `src/infrastructure/storage/legacy.ts` 是插件中唯一使用原生文件接口的兼容模块，只负责迁移原目录、读取旧离线包和外置原图库。独立引擎及登录组件沿用各自的运行目录，开发脚本与测试在宿主插件之外执行。
+- 进程内的会话、确认、互斥及渲染缓存无需持久化。目前没有 Redis、SQL 或对象存储业务。以后按实际存储类型选用 `@alemonjs/db` 对应接口，避免在插件中自行建立客户端。
+
+### 绑定存储
 
 `src/infrastructure/storage/bindings.ts` 使用 `createFileStore('tci-farm')`。同一宿主进程中，指向同一文件的模块实例共用串行队列。不要跨进程并发写同一文件。写入时先生成同目录临时文件再重命名。卸载会拒绝新请求，等待队列结束，重命名期间取消的普通修改会先恢复原快照。删除引擎账号前先持久化 `pendingRemoval`，恢复时只核对该目标。所有调用方都要等待操作完成。绑定权限在设置保存和登录结果发送前再次核对。详见[升级和迁移](setup.md#升级和迁移)。
 

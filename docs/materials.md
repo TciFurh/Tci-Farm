@@ -9,7 +9,7 @@
 | 指令 | 用途 |
 |---|---|
 | `/农场素材` | 显示各包状态、ID 数、去重后的图片数和版本摘要 |
-| `/农场检查素材` | 检查受管包和预览图，报告异常数量 |
+| `/农场检查素材` | 检查受管包和内置预览图索引，报告异常数量 |
 | `/农场缺失素材` | 查看本进程中未命中的图片 ID 和次数，最多显示 20 项 |
 | `/农场安装素材 作物道具` | 安装指定包，校验完成后自动生效 |
 | `/农场更新素材` | 按当前插件清单更新已安装的包 |
@@ -45,9 +45,13 @@
 git clone --depth 1 https://github.com/ningmengchongshui/Tci-Farm-assets.git
 ```
 
-插件在 `TCI_FARM_DATA` 下的 `materials/` 保存受管包。未设置时使用插件目录的 `data/materials/`。安装时依次尝试以下来源。
+高清包由 FileStore 管理，与 `bindings.json` 同级的 `materials/` 是当前素材目录。默认位置为宿主的 `data/files/tci-farm/materials/`。配置 `db.filesDir` 或 `TCI_FARM_DATA` 时，详见[数据目录](setup.md#升级和迁移)。
 
-1. 由维护者导出的离线文件，放入 `materials/bundles/`，保持原文件名。
+首次加载时，插件检查旧的 `TCI_FARM_DATA/materials/`（未配置时为插件的 `data/materials/`）。识别到受管包后，若目标不存在则复制到 FileStore 并回读核对，已有目标优先。旧包在原目录改名为 `<包名>.pack.migrated-<随机标识>`。卸载后不会重新导入归档。旧目录中无法识别的文件保留原样。
+
+安装时依次尝试以下来源。
+
+1. 由维护者导出的离线文件，放入 `materials/bundles/`，保持原文件名。先读取 FileStore，兼容旧目录的同名离线包。
 2. 环境变量 `TCI_FARM_MIRRORS` 中逗号分隔的 HTTPS 目录地址，按顺序最多尝试三个。默认不配置镜像。
 3. 独立原图库。默认读取插件旁的 `Tci-Farm-assets`，可将 `TCI_FARM_ASSET_ROOT` 设为原图库的绝对路径。共 6 个包，全部安装约 48.7 MiB。生长阶段、皮肤和旧图为可选扩展。旧图包补充独有的历史原图，重复图片复用其他包。要完整还原所有旧路径，请安装全部包。
 

@@ -1,6 +1,6 @@
 import { test, after } from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtempSync, rmSync, writeFileSync, readFileSync, existsSync, readdirSync } from 'node:fs';
+import { mkdirSync, mkdtempSync, rmSync, writeFileSync, readFileSync, existsSync, readdirSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
@@ -8,15 +8,31 @@ import { execFileSync } from 'node:child_process';
 
 const dir = mkdtempSync(join(tmpdir(), 'tci-materials-'));
 process.env.TCI_FARM_DATA = dir;
+process.env.CFG_PATH = join(dir, 'alemon.config.yaml');
+writeFileSync(process.env.CFG_PATH, 'db:\n  filesDir: ' + JSON.stringify(join(dir, 'files')) + '\n');
+const { getConfig } = await import('alemonjs');
 delete process.env.TCI_FARM_MIRRORS;
-const { previews, activeFile, bundleName, catalog, directory, keys, material, missingReport, sha, header } =
-  await import('../lib/infrastructure/materials/catalog.js');
-const { manage, status } = await import('../lib/infrastructure/materials/manage.js');
+const {
+  previews,
+  activeFile: fileKey,
+  bundleName,
+  catalog,
+  directory: storeDir,
+  keys,
+  material,
+  missingReport,
+  sha,
+  header
+} = await import('../lib/infrastructure/materials/catalog.js');
+const directory = join(dir, 'files/tci-farm', storeDir);
+const activeFile = (key) => join(dir, 'files/tci-farm', fileKey(key));
+const { manage, status, refreshMaterials } = await import('../lib/infrastructure/materials/manage.js');
 const { img } = await import('../lib/infrastructure/engine/assets.js');
 const { default: plugin } = await import('../lib/index.js');
 const { transport } = await import('../lib/infrastructure/platform/message.js');
 after(async () => {
   await plugin.callback.onDispose();
+  getConfig().dispose();
   rmSync(dir, { recursive: true, force: true });
 });
 const bundles = join(directory, 'bundles');
@@ -222,4 +238,52 @@ test('引擎扫描到的每个物品 ID 均可离线取图', async (t) => {
     assert.equal(sha(readFileSync(img(url))), previews.items[id].hash, id);
   }
   t.diagnostic('离线引擎路径 ' + Object.keys(previews.items).length);
+});
+
+test('内置预览由 LvyJS 导入，插件运行时代码仅旧版兼容模块可以使用原生文件接口', () => {
+  for (const key of ['items', 'scene', 'mutant']) {
+    const id = Object.keys(previews[key])[0];
+    const file = material(key, id);
+    assert.ok(file.replaceAll('\\', '/').includes('/lib/assets/'));
+    assert.equal(sha(readFileSync(file)), previews[key][id].hash);
+  }
+  for (const path of readdirSync('src', { recursive: true })) {
+    if (!/\.tsx?$/.test(path) || path.replaceAll('\\', '/') === 'infrastructure/storage/legacy.ts') continue;
+    assert.doesNotMatch(readFileSync(join('src', path), 'utf8'), /['"](?:node:)?fs(?:\/promises)?['"]/, path);
+  }
+});
+
+integration('旧受管包导入 FileStore，原包归档，卸载重载不复活，旧离线包仍可安装', async () => {
+  const old = join(dir, 'materials');
+  const name = bundleName('scene');
+  const data = readFileSync(join(bundles, name));
+  const original = Buffer.concat([header('scene'), data]);
+  mkdirSync(join(old, 'bundles'), { recursive: true });
+  writeFileSync(join(old, 'scene.pack'), original);
+  writeFileSync(join(old, 'items.pack'), 'not managed');
+  await refreshMaterials();
+  assert.equal(readFileSync(join(old, 'items.pack'), 'utf8'), 'not managed');
+  assert.ok(readFileSync(activeFile('scene')).equals(original));
+  assert.equal(existsSync(join(old, 'scene.pack')), false);
+  assert.ok(readdirSync(old).some((n) => n.startsWith('scene.pack.migrated-')));
+  assert.match(material('scene', 'valley'), /^data:image/);
+  await manage('scene', '卸载');
+  await refreshMaterials();
+  assert.equal((await status('scene')).state, '内置');
+  assert.equal(existsSync(activeFile('scene')), false);
+  writeFileSync(join(old, 'bundles', name), data);
+  rmSync(join(bundles, name));
+  assert.match(await manage('scene', '安装'), /离线包/);
+  assert.ok(readFileSync(activeFile('scene')).equals(original));
+  await manage('scene', '卸载');
+});
+
+test('旧目录非受管文件不会写入 FileStore，非清单本地路径不作为图片', async () => {
+  const old = join(dir, 'materials');
+  mkdirSync(old, { recursive: true });
+  writeFileSync(join(old, 'mutant.pack'), 'user content');
+  await refreshMaterials();
+  assert.equal(existsSync(activeFile('mutant')), false);
+  assert.equal(readFileSync(join(old, 'mutant.pack'), 'utf8'), 'user content');
+  assert.equal(img('/game-config/collections/unlisted.png'), '');
 });

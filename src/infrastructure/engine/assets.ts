@@ -1,5 +1,4 @@
 import path from 'node:path';
-import { existsSync, realpathSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { engineRoot } from '@src/app/config';
 import { material } from '../materials/catalog';
@@ -24,10 +23,7 @@ export function img(value: unknown): string {
     const optional = /^(plant_images|seed_images_named\/skinDetail|seed_images_named)\/(.+)\.png$/.exec(relative);
     if (optional)
       return material(optional[1] === 'plant_images' ? 'plants' : optional[1] === 'seed_images_named' ? 'legacy' : 'skins', optional[2]);
-    const file = path.join(root, relative);
-    if (!/\.(png|jpe?g|webp|gif)$/i.test(file) || !existsSync(file)) return '';
-    const resolved = realpathSync(file);
-    return resolved.startsWith(realpathSync(root) + path.sep) ? resolved : '';
+    return '';
   } catch {
     return '';
   }

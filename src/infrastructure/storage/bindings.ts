@@ -1,9 +1,6 @@
-import { createFileStore } from '@alemonjs/db';
-import { getConfigValue } from 'alemonjs';
-import { createHash, randomUUID } from 'node:crypto';
-import { readFile, rename, lstat } from 'node:fs/promises';
-import path from 'node:path';
-import { dataRoot } from '@src/app/config';
+import { randomUUID } from 'node:crypto';
+import { openFiles, scope, type Store } from './files';
+import { migrateBindings } from './legacy';
 import { call } from '../engine/client';
 
 interface Bindings {
@@ -11,10 +8,7 @@ interface Bindings {
   pendingRemoval?: string;
 }
 
-const scope = process.env.TCI_FARM_DATA ? createHash('sha256').update(dataRoot).digest('hex').slice(0, 16) + '/' : '';
 const file = scope + 'bindings.json';
-const legacy = path.join(dataRoot, 'bindings.json');
-type Store = ReturnType<typeof createFileStore>;
 
 // 热重载期间两个模块可同时存在。按 FileStore 实际目标串行化，不共享宿主配置对象。
 const symbol = Symbol.for('tci-farm.bindingQueues.v1');
@@ -22,12 +16,6 @@ const queues: Map<string, Promise<void>> = (globalThis[symbol] ??= new Map());
 let session = new AbortController();
 let storage: { store: Store; target: string };
 let draining = Promise.resolve();
-
-function open() {
-  const config = getConfigValue();
-  const db = config?.db || config?.['@alemonjs/db'];
-  return { store: createFileStore('tci-farm'), target: path.resolve(db?.filesDir || 'data/files', 'tci-farm', file) };
-}
 
 export function activateBindings() {
   if (session.signal.aborted) session = new AbortController();
@@ -82,18 +70,10 @@ async function read(store: Store): Promise<Bindings> {
   }
 
   // 也处理旧版本已导入、原文件仍在的情况。归档失败时阻止修改，下次重试。
-  const info = await lstat(legacy).catch((err) => {
-    if (err.code !== 'ENOENT') throw err;
-    return null;
+  await migrateBindings(!!data, async (raw) => {
+    data = parse(raw);
+    await write(store, data);
   });
-  if (info) {
-    if (!info.isFile()) throw Error('旧绑定文件不是普通文件，请检查数据目录');
-    if (!data) {
-      data = parse(await readFile(legacy, 'utf8'));
-      await write(store, data);
-    }
-    await rename(legacy, legacy + '.migrated-' + randomUUID());
-  }
   if (!data) return { users: Object.create(null) };
 
   // 只核对有删除意图的账号。中断后不重放删除请求，查询失败则保留记录。
@@ -110,7 +90,7 @@ async function read(store: Store): Promise<Bindings> {
 async function access<T>(run: (data: Bindings, store: Store, signal: AbortSignal) => T | Promise<T>, external?: AbortSignal): Promise<T> {
   const signal = external ? AbortSignal.any([session.signal, external]) : session.signal;
   signal.throwIfAborted();
-  const { target, store } = (storage ??= open());
+  const { target, store } = (storage ??= openFiles(file));
   const operation = (queues.get(target) ?? Promise.resolve()).then(async () => {
     signal.throwIfAborted();
     const data = await read(store);

@@ -44,7 +44,7 @@
 
 | 变量 | 怎么填 |
 |---|---|
-| `TCI_FARM_DATA` | 引擎、素材和旧绑定文件的根目录。建议指定安装目录外的持久化绝对路径，默认使用插件根目录的 `data/` |
+| `TCI_FARM_DATA` | 引擎、旧素材和旧绑定文件的根目录。建议指定安装目录外的持久化绝对路径，默认使用插件根目录的 `data/` |
 | `TCI_BROWSER` | Chrome 或 Edge 可执行文件的绝对路径，不是所在文件夹 |
 | `TCI_NAPCAT_DIR` | NapCat 运行时根目录。兼容旧变量 `TCI_NAPCAT_ADD_DIR` |
 | `TCI_FARM_MIRRORS` | 可选，逗号分隔的 HTTPS 素材目录，详见[素材管理](materials.md) |
@@ -61,12 +61,12 @@
 
 ## 升级和迁移
 
-账号绑定和默认农场使用 `@alemonjs/db` 的本地 FileStore，无需配置 Redis 或 SQL 服务。引擎账号和素材继续使用原目录。请先停机备份两处数据，勿将文件公开。
+账号绑定、默认农场和可选高清包使用 `@alemonjs/db` 的本地 FileStore，无需配置 Redis 或 SQL 服务。独立引擎账号继续使用原目录。请先停机备份两处数据，勿将文件公开。
 
 | 数据 | 位置 |
 |---|---|
-| 引擎账号、已装素材、旧绑定 | `TCI_FARM_DATA` 下的 `engine/`、`materials/`、`bindings.json` |
-| 当前绑定 | 宿主工作目录下的 `data/files/tci-farm/bindings.json`。设置了 `TCI_FARM_DATA` 时，文件位于 `tci-farm/<目录标识>/bindings.json` |
+| 引擎账号、旧素材、旧绑定 | `TCI_FARM_DATA` 下的 `engine/`、`materials/`、`bindings.json` |
+| 当前绑定与高清包 | 宿主工作目录下的 `data/files/tci-farm/` 中的 `bindings.json` 和 `materials/`。设置了 `TCI_FARM_DATA` 时，两者位于 `tci-farm/<目录标识>/` 下 |
 
 宿主可通过 `alemon.config.yaml` 中的 `db.filesDir` 替换 `data/files`。容器部署请持久挂载两个目录。目录标识取 `TCI_FARM_DATA` 解析后的绝对路径的 SHA-256 前 16 位十六进制字符，用于隔离不同引擎的账号。一个绑定文件只供一个机器人进程写入。
 
