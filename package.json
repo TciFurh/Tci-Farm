@@ -1,6 +1,6 @@
 {
   "name": "tci-farm",
-  "version": "0.0.9",
+  "version": "0.0.10",
   "description": "QQ 农场助手",
   "type": "module",
   "main": "./lib/index.js",
@@ -40,6 +40,7 @@
     "materials:bundle": "node scripts/materials/build.mjs --bundle"
   },
   "dependencies": {
+    "@alemonjs/db": "^0.0.24",
     "jsxp": "^1.4.0",
     "react": "^19.2.5",
     "react-dom": "^19.2.5"
@@ -52,5 +53,5 @@
     "qq-farm"
   ],
   "license": "MIT",
-  "gitHead": "2b1ffbaa63601b80391f677e12c9c632e2f1138a"
+  "gitHead": "f78539d1127afbda2f0ea7b5a579cc4275bed083"
 }
