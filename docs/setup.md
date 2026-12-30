@@ -21,7 +21,7 @@
 1. 在开发目录取得 ALemonJS 版本并构建。
 
    ```bash
-   git clone --branch main --single-branch https://github.com/TciFurh/Tci-Farm.git
+   git clone --depth 1 --branch main --single-branch https://github.com/TciFurh/Tci-Farm.git
    cd Tci-Farm
    npm ci
    npm run build

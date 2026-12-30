@@ -1,13 +1,13 @@
 # 自动化设置
 
-[返回首页](../README.md) · [查看设置卡示例](orchard/settings-overview.png)
+[返回首页](../README.md) · [查看设置卡示例](https://raw.githubusercontent.com/ningmengchongshui/Tci-Farm-assets/c38160bc98b9b3e8d8527b98f42aac71b7184ba0/docs/orchard/settings-overview.png)
 
 ## 用按钮调整
 
-- [自动化](orchard/automation.png)提供 8 个开关。点击「关卖果」将关闭自动卖果实，再次点击同一旧按钮仍然是关闭。文字回执会显示农场名和修改前后的值，点击「刷新」查看当前配置图。
-- 「施肥」可以选择施肥策略和范围。「种植策略」可打开[策略名称对照表](orchard/strategy.png)。选项按钮会直接保存，选择单一土地会替换原范围。同时选多种土地请用下方文字指令。
+- [自动化](https://raw.githubusercontent.com/ningmengchongshui/Tci-Farm-assets/c38160bc98b9b3e8d8527b98f42aac71b7184ba0/docs/orchard/automation.png)提供 8 个开关。点击「关卖果」将关闭自动卖果实，再次点击同一旧按钮仍然是关闭。文字回执会显示农场名和修改前后的值，点击「刷新」查看当前配置图。
+- 「施肥」可以选择施肥策略和范围。「种植策略」可打开[策略名称对照表](https://raw.githubusercontent.com/ningmengchongshui/Tci-Farm-assets/c38160bc98b9b3e8d8527b98f42aac71b7184ba0/docs/orchard/strategy.png)。选项按钮会直接保存，选择单一土地会替换原范围。同时选多种土地请用下方文字指令。
 - 「施肥购买」可以开关有机或无机化肥自动购买。点击「有机数量」「无机阈值」等按钮可选择常用值。
-- 打开[巡查时间](orchard/intervals.png)，选择「最小间隔」或「最大间隔」。只显示满足当前上下限的常用值。
+- 打开[巡查时间](https://raw.githubusercontent.com/ningmengchongshui/Tci-Farm-assets/c38160bc98b9b3e8d8527b98f42aac71b7184ba0/docs/orchard/intervals.png)，选择「最小间隔」或「最大间隔」。只显示满足当前上下限的常用值。
 - 点击带单位的数值会直接保存。需要其他数值时，按文字提示输入指令，例如 `/农场设置 2 24 7` 将第 2 个农场的最小间隔设为 7 秒。
 - 使用「全部设置」回到当前农场的总览。账号解除绑定后，旧卡片不能再操作该农场。
 

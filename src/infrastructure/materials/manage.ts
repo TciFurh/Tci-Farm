@@ -1,7 +1,7 @@
 import { randomUUID } from 'node:crypto';
 import { join } from 'node:path';
 import { lstat, mkdir, open, readFile, rename, unlink, writeFile } from 'node:fs/promises';
-import { activeFile, bundleName, catalog, directory, header, installed, labels, sha, validBundle, type Key } from './catalog';
+import { builtin, previews, activeFile, bundleName, catalog, directory, header, installed, labels, validBundle, type Key } from './catalog';
 import { root } from '../../app/config';
 
 async function ownership(key: Key) {
@@ -9,7 +9,7 @@ async function ownership(key: Key) {
   const info = await lstat(path).catch((err) => {
     if (err.code !== 'ENOENT') throw err;
   });
-  if (!info) return '内置';
+  if (!info) return previews[key] ? '内置' : '未安装';
   if (!info.isFile()) throw Error('目标不是受管文件');
   const fd = await open(path, 'r');
   try {
@@ -39,26 +39,17 @@ export function describePack(key: Key, state: string, detail = '') {
 export async function status(key: Key, detail = '') {
   return describePack(key, await ownership(key), detail);
 }
-async function fromBuiltin(key: Key, checkAll = false) {
+const library = process.env.TCI_FARM_ASSET_ROOT || join(root, '../Tci-Farm-assets');
+async function fromLibrary(key: Key) {
   const pack = catalog[key],
     parts: Buffer[] = [];
-  let bad = 0;
   for (const blob of pack.blobs) {
-    let part: Buffer | undefined;
-    for (const id of blob.ids) {
-      const path = join(root, pack.dir, id + '.png');
-      const stat = await lstat(path).catch(() => null);
-      const data = stat?.isFile() && stat.size === blob.size ? await readFile(path).catch(() => null) : null;
-      if (!data || sha(data) !== blob.hash) {
-        bad++;
-        continue;
-      }
-      part = data;
-      if (!checkAll) break;
-    }
-    if (part) parts.push(part);
+    const file = join(library, pack.dir, blob.ids[0] + '.png');
+    const info = await lstat(file);
+    if (!info.isFile() || info.size !== blob.size) throw Error('原图不匹配');
+    parts.push(await readFile(file));
   }
-  return { bad, bytes: Buffer.concat(parts) };
+  return Buffer.concat(parts);
 }
 async function remote(url: URL, key: Key) {
   const res = await fetch(url, { redirect: 'error', signal: AbortSignal.timeout(30000) });
@@ -95,9 +86,9 @@ async function source(key: Key) {
       /* 继续尝试其他来源 */
     }
   }
-  const { bytes } = await fromBuiltin(key);
-  if (!validBundle(key, bytes)) throw Error('找不到校验通过的素材，请补充离线包或镜像');
-  return { bytes, origin: '内置' };
+  const bytes = await fromLibrary(key).catch(() => null);
+  if (bytes && validBundle(key, bytes)) return { bytes, origin: '独立图库' };
+  throw Error('找不到校验通过的原图，请配置素材库、离线包或镜像');
 }
 const busy = new Set<Key>();
 export async function manage(key: Key, op: '安装' | '更新' | '修复' | '卸载' | '检查') {
@@ -105,17 +96,20 @@ export async function manage(key: Key, op: '安装' | '更新' | '修复' | '卸
   busy.add(key);
   try {
     const state = await ownership(key);
+    const absent = state === '内置' || state === '未安装';
     if (op === '检查') {
-      const { bad } = await fromBuiltin(key, true);
-      return bad ? '内置异常 ' + bad + ' 项' : '内置图片校验通过';
+      if (!absent) return state === '已安装' ? '高清包校验通过' : '高清包' + state + '，请修复';
+      if (!previews[key]) return '可选包未安装';
+      const bad = Object.keys(previews[key]).filter((id) => !builtin(key, id)).length;
+      return bad ? '预览图异常 ' + bad + ' 项' : '预览图校验通过';
     }
     if (op === '卸载') {
-      if (state === '内置') return '仅有内置素材';
+      if (absent) return '未安装高清包';
       await unlink(activeFile(key));
       installed(key);
-      return '已切换至内置素材';
+      return previews[key] ? '已切换至预览图' : '已卸载';
     }
-    if (op === '更新' && state === '内置') return '未安装，已跳过';
+    if (op === '更新' && absent) return '未安装，已跳过';
     if (state === '已安装' && op !== '修复') return '已是当前版本';
     const { bytes, origin } = await source(key);
     await mkdir(directory, { recursive: true });

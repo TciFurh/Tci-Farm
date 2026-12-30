@@ -219,6 +219,11 @@ export function showMaterials(c: Context, panel: MaterialPanel, op = '') {
         ['超变', '/农场素材 超变'],
         ['背景', '/农场素材 背景']
       ],
+      [
+        ['生长阶段', '/农场素材 生长阶段'],
+        ['皮肤', '/农场素材 皮肤'],
+        ['旧图', '/农场素材 旧图']
+      ],
       [['帮助', '/农场帮助']]
     ],
     '农场素材 · ' + view.title + '\n' + text,

@@ -27,6 +27,12 @@ img{width:100%;display:block;border-radius:15px;box-shadow:0 6px 26px #13342f14}
 <div><img id="card" alt=""><div id="bubble" hidden></div><div id="keys"></div><output aria-live="polite"></output></div>
 </main>
 <script>
+const remote='https://raw.githubusercontent.com/ningmengchongshui/Tci-Farm-assets/c38160bc98b9b3e8d8527b98f42aac71b7184ba0/docs/orchard/'
+function preview(name){
+ const local=location.protocol==='file:'
+ card.onerror=local?()=>{card.onerror=null;card.src=remote+name+'.png'}:null
+ card.src=(local?'../../../Tci-Farm-assets/docs/orchard/':remote)+name+'.png'
+}
 const pages={overview:'概览',land:'农田',bag:'背包',settings:'设置',account:'账号',help:'帮助',login:'登录',owner:'主人帮助',materials:'素材管理'}
 const farm=['overview','land','bag','settings']
 const nav=document.querySelector('nav'),card=document.querySelector('#card'),keys=document.querySelector('#keys'),statusLine=document.querySelector('output')
@@ -58,17 +64,17 @@ const messages={
 }
 function show(key,view=key==='settings'?'settings-overview':key){
  for(const b of nav.children)b.setAttribute('aria-current',String(b.textContent===pages[key]))
- message(messages[view]);if(!card.hidden)card.src=view+'.png';card.alt=pages[key]+'卡片';keys.replaceChildren();statusLine.textContent=''
+ message(messages[view]);if(!card.hidden)preview(view);card.alt=pages[key]+'卡片';keys.replaceChildren();statusLine.textContent=''
  const actions=key==='land'?['刷新',...Object.keys(views).filter(label=>views[label]!==view)]:['刷新']
  const rows=demos[view]|| (farm.includes(key)?[actions,farm.filter(k=>k!==key),['account','help']]:
  key==='owner'?[farm.slice(0,3),['settings','account','login'],['materials']]:
- key==='materials'?[['状态','检查','缺图'],['安装','更新','修复'],['作物道具','超变','背景'],['帮助']]:
+ key==='materials'?[['状态','检查','缺图'],['安装','更新','修复'],['作物道具','超变','背景'],['生长阶段','皮肤','旧图'],['帮助']]:
  key==='help'?[farm.slice(0,3),['settings','account','login']]:
  key==='login'?[['QQ扫码','微信扫码'],['续码','account','help']]:[['在线1','离线2'],['login','help']])
  if(key==='overview')rows.push(['设为默认','账号管理'])
  function handleAction(k){
  if(k==='账号管理'){
-   card.src='manage.png';card.alt='账号管理';statusLine.textContent=''
+   preview('manage');card.alt='账号管理';statusLine.textContent=''
    keys.replaceChildren()
    for(const group of [['返回概览','账号列表'],['设为默认'],['解绑','删除']]){
      const line=document.createElement('div')
@@ -97,7 +103,7 @@ function show(key,view=key==='settings'?'settings-overview':key){
  else if(key==='settings'&&!pages[k])statusLine.textContent='演示仅模拟自动卖果实开关。其他设置请在机器人中操作。'
  else if(key==='materials'){
    if(k==='帮助')show('owner')
-   else if(['作物道具','超变','背景'].includes(k))statusLine.textContent='单包预览指令 /农场素材 '+k
+   else if(['作物道具','超变','背景','生长阶段','皮肤','旧图'].includes(k))statusLine.textContent='单包预览指令 /农场素材 '+k
    else statusLine.textContent='预览不会操作素材。机器人主人可发送 /农场'+({状态:'',缺图:'缺失'}[k]??k)+'素材'
  }
  else if(views[k])show('land',views[k])

@@ -22,13 +22,13 @@ export default async () => {
   if (confirmed === '取消') return feedback(c, '已取消，素材未变更。', '素材');
   const selected = confirmed?.op === '卸载' ? confirmed.keys : keys.filter((k) => !target || target === '全部' || target === labels[k]);
   if (!selected.length || (op === '卸载' && !target))
-    return feedback(c, '请指定 作物道具、超变、背景 或 全部。例如 /农场卸载素材 超变', '素材');
+    return feedback(c, '请指定 作物道具、超变、背景、生长阶段、皮肤、旧图 或 全部。例如 /农场卸载素材 超变', '素材');
   if (op === '卸载' && !confirmed) {
     try {
       return askConfirmation(
         c,
         { op: '卸载', keys: selected },
-        '即将卸载「' + selected.map((k) => labels[k]).join('、') + '」的额外素材包，恢复使用内置图片。'
+        '即将卸载「' + selected.map((k) => labels[k]).join('、') + '」的额外素材包，基础预览图仍可使用。'
       );
     } catch (err) {
       return sendText(c.message, publicError(err));

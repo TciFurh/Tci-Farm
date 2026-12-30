@@ -1,6 +1,7 @@
 import { test, after } from 'node:test';
 import assert from 'node:assert/strict';
 import { mkdtempSync, rmSync, writeFileSync, readFileSync, existsSync, readdirSync } from 'node:fs';
+import { pathToFileURL } from 'node:url';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
 import { execFileSync } from 'node:child_process';
@@ -8,7 +9,7 @@ import { execFileSync } from 'node:child_process';
 const dir = mkdtempSync(join(tmpdir(), 'tci-materials-'));
 process.env.TCI_FARM_DATA = dir;
 delete process.env.TCI_FARM_MIRRORS;
-const { activeFile, bundleName, catalog, directory, keys, material, missingReport, sha, header } =
+const { previews, activeFile, bundleName, catalog, directory, keys, material, missingReport, sha, header } =
   await import('../lib/infrastructure/materials/catalog.js');
 const { manage, status } = await import('../lib/infrastructure/materials/manage.js');
 const { img } = await import('../lib/infrastructure/engine/assets.js');
@@ -19,14 +20,25 @@ after(async () => {
   rmSync(dir, { recursive: true, force: true });
 });
 const bundles = join(directory, 'bundles');
-test('从内置库按内容去重，安装前后每个 ID 仍映射到原图', async () => {
+const source = process.env.TCI_FARM_ASSET_ROOT || '../Tci-Farm-assets';
+const full = existsSync(join(source, 'resources/valley.png'));
+const integration = full ? test : test.skip;
+test('基础版不下载素材，预览文件哈希与索引一致', async () => {
+  for (const key of keys) {
+    if (!previews[key]) {
+      assert.equal((await status(key)).state, '未安装');
+      continue;
+    }
+    assert.match(await manage(key, '检查'), /预览图校验通过/);
+    for (const [id, entry] of Object.entries(previews[key])) assert.equal(sha(readFileSync(material(key, id))), entry.hash);
+  }
+  assert.equal(existsSync(directory), false);
+  if (!full) await assert.rejects(manage('items', '安装'), /原图/);
+});
+integration('从独立图库按内容去重，安装后每个 ID 均映射到原图', async () => {
   assert.equal(existsSync(directory), false);
   execFileSync(process.execPath, ['scripts/materials/build.mjs', '--bundle', bundles]);
   for (const key of keys) {
-    assert.match(await manage(key, '检查'), /内置图片校验通过/);
-    for (const blob of catalog[key].blobs) {
-      for (const id of blob.ids) assert.equal(sha(readFileSync(material(key, id))), blob.hash);
-    }
     assert.match(await manage(key, '安装'), /离线包/);
     for (const blob of catalog[key].blobs) {
       for (const id of blob.ids) {
@@ -35,18 +47,44 @@ test('从内置库按内容去重，安装前后每个 ID 仍映射到原图', a
         assert.equal(sha(Buffer.from(uri.split(',')[1], 'base64')), blob.hash);
       }
     }
+    assert.match(await manage(key, '检查'), /高清包校验通过/);
+    if (key === 'plants' || key === 'skins') {
+      const { ids, hash } = catalog[key].blobs[0];
+      const url = '/game-config/' + (key === 'plants' ? 'plant_images/' : 'seed_images_named/skinDetail/') + ids[0] + '.png';
+      assert.equal(sha(Buffer.from(img(url).split(',')[1], 'base64')), hash);
+    }
     assert.match(await manage(key, '更新'), /当前版本/);
     await manage(key, '卸载');
     assert.ok(!existsSync(activeFile(key)));
   }
 });
-test('坏包回退、修复、跨版本更新和非受管文件保护', async () => {
+integration('所有原图路径（包括中文旧名）及文件 URL 都能读取原始内容', async (t) => {
+  for (const key of keys) await manage(key, '安装');
+  try {
+    const base = 'engine/core/src/gameConfig';
+    const names = readdirSync(join(source, base), { recursive: true })
+      .map((s) => s.replaceAll('\\', '/'))
+      .filter((s) => s.endsWith('.png'));
+    for (const name of names) {
+      const expected = sha(readFileSync(join(source, base, name)));
+      for (const url of ['/game-config/' + name, pathToFileURL(join(base, name)).href]) {
+        const uri = img(url);
+        assert.ok(uri.startsWith('data:image/png;base64,'), name);
+        assert.equal(sha(Buffer.from(uri.split(',')[1], 'base64')), expected, name);
+      }
+    }
+    t.diagnostic('原图全路径 ' + names.length);
+  } finally {
+    for (const key of keys) await manage(key, '卸载');
+  }
+});
+integration('坏包回退、修复、跨版本更新和非受管文件保护', async () => {
   const file = activeFile('mutant');
   const from = join(bundles, bundleName('mutant'));
   const original = readFileSync(from);
   const bad = Buffer.alloc(original.length);
   writeFileSync(from, bad);
-  assert.match(await manage('mutant', '安装'), /内置/);
+  assert.match(await manage('mutant', '安装'), /独立图库/);
   writeFileSync(file, Buffer.concat([header('mutant'), bad]));
   assert.match((await status('mutant')).state, /损坏/);
   assert.ok(existsSync(material('mutant', '1')));
@@ -61,7 +99,7 @@ test('坏包回退、修复、跨版本更新和非受管文件保护', async ()
   assert.equal(readFileSync(file, 'utf8'), 'other');
   rmSync(file);
 });
-test('按包互斥，HTTPS 镜像摘要失败时顺序回退，缺图记录不包含用户 URL', async (t) => {
+integration('按包互斥，HTTPS 镜像摘要失败时顺序回退，缺图记录不包含用户 URL', async (t) => {
   const key = 'mutant';
   const from = join(bundles, bundleName(key));
   const original = readFileSync(from);
@@ -84,7 +122,7 @@ test('按包互斥，HTTPS 镜像摘要失败时顺序回退，缺图记录不�
   assert.equal(missingReport()[0].id, '作物道具:999999999');
   assert.ok(!readdirSync(directory).some((name) => name.startsWith('.install-')));
 });
-test('真实素材路由仅允许主人操作，卸载需要明确目标', async (t) => {
+integration('真实素材路由仅允许主人操作，卸载需要明确目标', async (t) => {
   const routes = plugin.callback.register().response.current.filter((r) => r.selects.length);
   const handle = await routes.at(-1).handler();
   const sent = [];
@@ -102,7 +140,8 @@ test('真实素材路由仅允许主人操作，卸载需要明确目标', async
   assert.equal(reply.length, 2);
   assert.equal(reply[1].type, 'BT.group');
   const buttons = reply[1].value.flatMap((row) => row.value);
-  for (const key of ['作物道具', '超变', '背景']) assert.equal(buttons.find((b) => b.value === key).options.data, '/农场素材 ' + key);
+  for (const key of ['作物道具', '超变', '背景', '生长阶段', '皮肤', '旧图'])
+    assert.equal(buttons.find((b) => b.value === key).options.data, '/农场素材 ' + key);
   const scoped = await run('/农场素材 超变', true);
   const install = await run(scoped[1].value.flatMap((row) => row.value).find((b) => b.value === '安装').options.data, true);
   assert.deepEqual(
@@ -128,7 +167,7 @@ test('真实素材路由仅允许主人操作，卸载需要明确目标', async
   assert.match((await run(yes, true))[0].value, /失效/);
   assert.ok(!existsSync(activeFile('mutant')));
 });
-test('素材来源全部校验失败时保留原有安装文件', async (t) => {
+integration('素材来源全部校验失败时保留原有安装文件', async (t) => {
   const key = 'mutant';
   await manage(key, '安装');
   const before = readFileSync(activeFile(key));
@@ -141,14 +180,14 @@ test('素材来源全部校验失败时保留原有安装文件', async (t) => {
   await assert.rejects(manage(key, '修复'), /校验通过/);
   assert.ok(readFileSync(activeFile(key)).equals(before));
 });
-test('真实 JSXP 帮助卡在安装、卸载前后保持一致', async () => {
+integration('真实 JSXP 卡片切换高清包，卸载后恢复预览图', async () => {
   const { createElement } = await import('react');
   const { Guide } = await import('../lib/img/views/Guide.js');
   const { renderCard } = await import('../lib/infrastructure/renderer/render.js');
   const render = async () => sha(await renderCard(createElement(Guide, { kind: 'help' })));
   const original = await render();
   for (const key of ['scene', 'items']) await manage(key, '安装');
-  assert.equal(await render(), original);
+  assert.notEqual(await render(), original);
   for (const key of ['scene', 'items']) await manage(key, '卸载');
   assert.equal(await render(), original);
 });
@@ -173,4 +212,14 @@ test('主人帮助图和快捷入口同时出现，普通玩家和登录指南�
     assert.equal(guideSections('help', IsMaster).flat(2).includes('/农场素材'), IsMaster);
   }
   assert.ok(!guideSections('login', true).flat(2).includes('/农场素材'));
+});
+
+test('引擎扫描到的每个物品 ID 均可离线取图', async (t) => {
+  const { default: config } = await import('../engine/core/dist/config/gameConfig.js');
+  for (const id of Object.keys(previews.items)) {
+    const url = config.getItemImageById(Number(id));
+    assert.ok(url, id);
+    assert.equal(sha(readFileSync(img(url))), previews.items[id].hash, id);
+  }
+  t.diagnostic('离线引擎路径 ' + Object.keys(previews.items).length);
 });

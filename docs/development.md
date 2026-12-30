@@ -54,7 +54,7 @@ test/                     Node 回归测试
 - 基于 [qq-farm-bot](https://github.com/liyangpengs/qq-farm-bot) 的核心抽取，去掉了 Web 面板，只保留协议运行时。
 - 对核心做了两处改动：`start()` 支持 `skipAccountRestore`（启动时不自动拉起历史账号）；移除好友互动与牧场的全部实现（`services/friend`、`services/ranch` 仅保留调度占位），只保留农场能力。
 - 账号数据存放在 `data/engine/`（可用 `TCI_FARM_DATA` 指定数据目录）。
-- 图片资源随插件本体分发（`engine/core/src/gameConfig`），卡片可读取内置图片或已校验的受管包，不启动任何图片服务。
+- 插件只携带轻量预览图与校验清单。原图和文档截图放在独立图库 Tci-Farm-assets。卡片优先读取通过校验的受管包。
 - 登录后由核心的自动化调度器按设置执行，插件只负责展示和改配置。
 
 ## 提交前检查

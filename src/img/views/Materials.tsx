@@ -72,8 +72,8 @@ export function Materials({ title, packs, missing }: MaterialPanel) {
             </section>
           ))}
           <section className="pack-guide">
-            <b>内置图片可直接使用</b>
-            <p className="dim">点击「检查」校验完整性。按包操作可发送 /农场修复素材 超变</p>
+            <b>基础预览图可离线使用</b>
+            <p className="dim">点击「检查」校验完整性。原图需安装对应高清包</p>
           </section>
         </>
       )}
