@@ -18,22 +18,22 @@
 
 | 想做的事 | 发送指令 | 看示例 |
 |---|---|---|
-| 查看在线状态、经验、资产和今日操作 | `/农场概览` | [概览](docs/orchard/overview.png) |
-| 查看所有地块、作物和成熟时间 | `/我的农场` | [农田](docs/orchard/land.png) |
-| 只看成熟的作物 | `/我的农场 可收获` | [可收获](docs/orchard/ripe.png) |
-| 找出缺水、有草或有虫的地块 | `/我的农场 待照料` | [待照料](docs/orchard/care.png) |
-| 查看果实、种子、道具和超变物品 | `/农场背包` | [背包](docs/orchard/bag.png) |
-| 查看或修改自动化 | `/农场设置` | [设置](docs/orchard/settings-overview.png) |
-| 查看绑定的农场和默认账号 | `/农场账号` | [账号](docs/orchard/account.png) |
-| 查看登录方式 | `/农场登录` | [登录](docs/orchard/login.png) |
-| 忘了指令，打开快捷入口 | `/农场帮助` | [帮助](docs/orchard/help.png) |
+| 查看在线状态、经验、资产和今日操作 | `/农场概览` | [概览](https://raw.githubusercontent.com/ningmengchongshui/Tci-Farm-assets/c38160bc98b9b3e8d8527b98f42aac71b7184ba0/docs/orchard/overview.png) |
+| 查看所有地块、作物和成熟时间 | `/我的农场` | [农田](https://raw.githubusercontent.com/ningmengchongshui/Tci-Farm-assets/c38160bc98b9b3e8d8527b98f42aac71b7184ba0/docs/orchard/land.png) |
+| 只看成熟的作物 | `/我的农场 可收获` | [可收获](https://raw.githubusercontent.com/ningmengchongshui/Tci-Farm-assets/c38160bc98b9b3e8d8527b98f42aac71b7184ba0/docs/orchard/ripe.png) |
+| 找出缺水、有草或有虫的地块 | `/我的农场 待照料` | [待照料](https://raw.githubusercontent.com/ningmengchongshui/Tci-Farm-assets/c38160bc98b9b3e8d8527b98f42aac71b7184ba0/docs/orchard/care.png) |
+| 查看果实、种子、道具和超变物品 | `/农场背包` | [背包](https://raw.githubusercontent.com/ningmengchongshui/Tci-Farm-assets/c38160bc98b9b3e8d8527b98f42aac71b7184ba0/docs/orchard/bag.png) |
+| 查看或修改自动化 | `/农场设置` | [设置](https://raw.githubusercontent.com/ningmengchongshui/Tci-Farm-assets/c38160bc98b9b3e8d8527b98f42aac71b7184ba0/docs/orchard/settings-overview.png) |
+| 查看绑定的农场和默认账号 | `/农场账号` | [账号](https://raw.githubusercontent.com/ningmengchongshui/Tci-Farm-assets/c38160bc98b9b3e8d8527b98f42aac71b7184ba0/docs/orchard/account.png) |
+| 查看登录方式 | `/农场登录` | [登录](https://raw.githubusercontent.com/ningmengchongshui/Tci-Farm-assets/c38160bc98b9b3e8d8527b98f42aac71b7184ba0/docs/orchard/login.png) |
+| 忘了指令，打开快捷入口 | `/农场帮助` | [帮助](https://raw.githubusercontent.com/ningmengchongshui/Tci-Farm-assets/c38160bc98b9b3e8d8527b98f42aac71b7184ba0/docs/orchard/help.png) |
 
 「可收获」和「待照料」只筛选地块，不会执行农活。点击「刷新」保留当前筛选，点击「全部」回到整片农田。没有快捷按钮时，直接发送表中的指令即可。
 
 <details>
 <summary>展开对比「可收获」和「待照料」两种视图</summary>
 
-<img src="docs/orchard/ripe.png" width="46%" alt="可收获视图，列出已成熟作物"> <img src="docs/orchard/care.png" width="46%" alt="待照料视图，标出缺水、杂草和害虫">
+<img src="https://raw.githubusercontent.com/ningmengchongshui/Tci-Farm-assets/c38160bc98b9b3e8d8527b98f42aac71b7184ba0/docs/orchard/ripe.png" width="46%" alt="可收获视图，列出已成熟作物"> <img src="https://raw.githubusercontent.com/ningmengchongshui/Tci-Farm-assets/c38160bc98b9b3e8d8527b98f42aac71b7184ba0/docs/orchard/care.png" width="46%" alt="待照料视图，标出缺水、杂草和害虫">
 
 </details>
 
@@ -57,7 +57,13 @@
 - `/农场账号 解绑 2` 解除当前用户与该农场的绑定。引擎仍保留账号，解绑不能替代停止挂机。
 - `/农场账号 删除 2` 从机器人引擎删除该账号并停止挂机。删除也会移除该账号关联的所有用户绑定。
 
-农场概览可直接「设为默认」。需要解绑或删除时，点击[账号管理](docs/orchard/manage.png)核对农场，也可发送 `/农场账号 管理 2` 查看第 2 个账号。解绑和删除需要发起人在原会话 **60 秒内** 点击确认，若消息中提供了文字确认指令，也可以复制发送。点击取消、超时或在同一会话发起新的确认后，旧按钮失效。
+农场概览可直接「设为默认」。需要解绑或删除时，点击[账号管理](https://raw.githubusercontent.com/ningmengchongshui/Tci-Farm-assets/c38160bc98b9b3e8d8527b98f42aac71b7184ba0/docs/orchard/manage.png)核对农场，也可发送 `/农场账号 管理 2` 查看第 2 个账号。解绑和删除需要发起人在原会话 **60 秒内** 点击确认，若消息中提供了文字确认指令，也可以复制发送。点击取消、超时或在同一会话发起新的确认后，旧按钮失效。
+
+## 轻量安装与原图
+
+[独立素材库](https://github.com/ningmengchongshui/Tci-Farm-assets) · [下载高清包](https://github.com/ningmengchongshui/Tci-Farm-assets/releases/tag/v1.0.0)
+
+插件自带离线预览图，首次启动无需下载高清资源。需要高清图片时，按[素材管理说明](docs/materials.md)准备图库、离线包或镜像，再由机器人主人发送 `/农场安装素材`。文档截图单独加载。
 
 ## 用按钮修改设置
 

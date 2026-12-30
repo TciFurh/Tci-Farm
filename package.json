@@ -1,6 +1,6 @@
 {
   "name": "tci-farm",
-  "version": "0.0.7",
+  "version": "0.0.8",
   "description": "QQ 农场助手",
   "type": "module",
   "main": "./lib/index.js",
@@ -14,6 +14,11 @@
     "engine/qq-login",
     "engine/vendor",
     "!engine/**/node_modules/**",
+    "!engine/core/src/gameConfig/plant_images/**/*.png",
+    "!engine/core/src/gameConfig/seed_images_named/skinDetail/**/*.png",
+    "!engine/core/src/gameConfig/seed_images_named/*.png",
+    "!engine/core/src/gameConfig/seed_images_named/seed_images/official-image-sync-report.json",
+    "!resources/**/*.pack",
     "engine/runner.cjs",
     "engine/package.json",
     "resources",
@@ -28,6 +33,8 @@
     "test": "npm run materials:check && npm run typecheck && npm run lint && npm run build && node --test test/*.test.mjs",
     "view": "lvy app.ts --jsxp",
     "materials:verify": "npm run build && node --test test/materials.test.mjs",
+    "materials:history": "node scripts/materials/history.mjs",
+    "materials:preview": "node scripts/materials/preview.mjs",
     "materials:build": "node scripts/materials/build.mjs --build",
     "materials:check": "node scripts/materials/build.mjs --check",
     "materials:bundle": "node scripts/materials/build.mjs --bundle"
@@ -45,5 +52,5 @@
     "qq-farm"
   ],
   "license": "MIT",
-  "gitHead": "78e43e382b8c16abcb0537b08d03b187742f606d"
+  "gitHead": "37a075731ac83ebce6804ad293ec1cb0b087a396"
 }
