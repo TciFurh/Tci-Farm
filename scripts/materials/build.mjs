@@ -17,7 +17,8 @@ for (const [key, dir] of Object.entries({ items: source + 'seed_images', mutant:
     key === 'scene'
       ? ['valley.png']
       : readdirSync(join(root, dir))
-          .filter((x) => x.endsWith('.png'))
+          // 卡片按数字 ID 取图，跳过引擎同目录的命名别名和自定义预览图。
+          .filter((x) => /^\d+\.png$/.test(x))
           .sort();
   assert(files.length);
   const unique = new Map();
