@@ -1,4 +1,4 @@
-import { Format, ResultCode, useMedia } from 'alemonjs';
+import { Format, ResultCode, useMedia, type MediaSendResult } from 'alemonjs';
 import type { Rows, Action } from '../../features/farm/presentation/buttons';
 import type { ctx } from './message';
 type Context = ReturnType<typeof ctx>;
@@ -32,13 +32,7 @@ export const delivery = {
     return result.code === ResultCode.Ok ? result.data : null;
   }
 };
-export async function sendCard(
-  { e, message }: Context,
-  rendered: Promise<Buffer> | false,
-  actions: Rows,
-  fallback: string,
-  active = () => true
-) {
+function buttons(actions: Rows) {
   const rows = layout(actions);
   const keyboard = Format.createButtonGroup();
   rows.forEach((row, i) => {
@@ -48,9 +42,27 @@ export async function sendCard(
       keyboard.addButton(label, data, { type: link ? 'link' : 'command', autoEnter: !link, style: i ? 'gray' : 'blue', rawData: {} });
     }
   });
+  return rows.length ? keyboard : undefined;
+}
+function rejectedBeforeDelivery(result: MediaSendResult) {
+  const media = result.media;
+  return (
+    media?.stage === 'prepare' ||
+    (media && 'rejectedBeforeDelivery' in media && media.rejectedBeforeDelivery) ||
+    result.message === '媒体上传失败'
+  );
+}
+export async function sendCard(
+  { e, message }: Context,
+  rendered: Promise<Buffer> | false,
+  actions: Rows,
+  fallback: string,
+  active = () => true
+) {
+  const keyboard = buttons(actions);
   const send = (format: Format) => {
     if (!active()) return;
-    if (rows.length) format.addButtonGroup(keyboard);
+    if (keyboard) format.addButtonGroup(keyboard);
     return message.send({ format, replyId: e.current.MessageId });
   };
   const image =
@@ -64,26 +76,27 @@ export async function sendCard(
     const results = await send(Format.create().addImage(image));
     const result = results?.length === 1 ? results[0] : undefined;
     if (!result || result.code === ResultCode.Ok) return;
-    const media = result.media;
-    if (
-      media?.stage !== 'prepare' &&
-      !(media && 'rejectedBeforeDelivery' in media && media.rejectedBeforeDelivery) &&
-      result.message !== '媒体上传失败'
-    )
-      return;
+    if (!rejectedBeforeDelivery(result)) return;
   }
   return send(Format.create().addText(fallback));
 }
 
 // Login codes stay out of the shared renderer, preview routes and persistent media library.
-export async function sendLoginQr({ e, message }: Context, data: string, caption: string, active: () => boolean) {
+export async function sendLoginQr({ e, message }: Context, data: string, caption: string, active: () => boolean, retry?: string) {
   if (!active()) return false;
   const image = e.current.Platform === 'qq-bot' ? await delivery.uploadQr(e, data).catch(() => null) : Buffer.from(data, 'base64');
   if (!active()) return false;
-  if (!image) {
-    await message.send({ format: Format.create().addText('二维码上传失败，请重新发送登录指令。'), replyId: e.current.MessageId });
+  const format = Format.create().addText(image ? caption : '二维码上传失败，请重新扫码。');
+  if (image) format.addImage(image);
+  if (retry) format.addButtonGroup(buttons([[['重新扫码', retry]]]));
+  const results = await message.send({ format, replyId: e.current.MessageId });
+  if (!image || !active()) return false;
+  const result = results?.length === 1 ? results[0] : undefined;
+  if (result && result.code !== ResultCode.Ok && rejectedBeforeDelivery(result)) {
+    const fallback = Format.create().addText('二维码发送失败，请重新扫码。');
+    if (retry) fallback.addButtonGroup(buttons([[['重新扫码', retry]]]));
+    await message.send({ format: fallback, replyId: e.current.MessageId });
     return false;
   }
-  await message.send({ format: Format.create().addText(caption).addImage(image), replyId: e.current.MessageId });
   return active();
 }

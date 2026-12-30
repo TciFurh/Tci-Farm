@@ -1,35 +1,49 @@
 import { userAccounts, pickAccount } from '../account/service';
-import { resolveTarget } from './settings';
+import { resolveTarget, SETTINGS, LAND_TYPES, findSetting } from './settings';
 import { applySetting } from './service';
 import { getSettingsData } from '../farm/service';
-export async function configure(uid: string, arg: string) {
-  if (arg.startsWith('~')) {
-    const { account, rest } = await pickAccount(uid, arg);
-    if (rest) throw new Error('请重新打开农场设置');
-    return { account, panel: await getSettingsData(account) };
-  }
-  const data = await userAccounts(uid);
-  if (!data.mine.length) throw new Error('你还没有绑定农场\n· QQ：/农场登录 输码 <code>\n· 微信：/农场登录 微信');
-  const tokens = arg.split(/\s+/).filter(Boolean);
-  const { account, rest } = resolveTarget(data.mine, data.defaultId, tokens);
+import { settings } from '../farm/presentation/panels';
 
-  if (!rest) {
-    const panel = await getSettingsData(account);
-    return { panel, account };
+export const categories = [...new Set(SETTINGS.map((i) => i.g))];
+export function choices(no: number) {
+  if (no === 10) return ['全部', ...LAND_TYPES.map((o) => o.label)];
+  return SETTINGS.find((s) => s.no === no)?.options?.map((o) => o.label) ?? [];
+}
+async function target(uid: string, arg: string) {
+  if (arg.startsWith('~')) return pickAccount(uid, arg);
+  const data = await userAccounts(uid);
+  if (!data.mine.length) throw Error('你还没有绑定农场，请私聊机器人发送 /农场登录');
+  const { account, rest } = resolveTarget(data.mine, data.defaultId, arg.split(/\s+/).filter(Boolean));
+  return { account, rest, list: data.mine };
+}
+export async function configure(uid: string, arg: string) {
+  const { account, rest, list } = await target(uid, arg);
+  const index = list.findIndex((a) => String(a.id) === String(account.id)) + 1;
+  let group = '',
+    choice = 0,
+    changed = 0,
+    notice = '';
+  let panel: Awaited<ReturnType<typeof getSettingsData>>;
+  if (!rest || rest.startsWith('分类 ') || rest.startsWith('选择 ')) {
+    if (rest.startsWith('分类 ')) {
+      group = rest.slice(3);
+      if (!categories.includes(group)) throw Error('设置分类已失效，请重新打开设置');
+    } else if (rest) {
+      choice = Number(rest.slice(3));
+      if (!choices(choice).length) throw Error('此设置需要输入数值');
+      group = findSetting(String(choice)).g;
+    }
+    panel = await getSettingsData(account);
+  } else {
+    const [key, ...parts] = rest.split(/\s+/);
+    if (!parts.length) throw Error('请填写设置值，例如 /农场设置 5 关');
+    const r = await applySetting(uid, account.id, key, parts.join(' '));
+    if (!r.confirmed) return { account, warning: '设置已提交，未能确认「' + account.name + '」的「' + r.name + '」已生效，请刷新核对。' };
+    group = r.group;
+    changed = r.no;
+    notice = '已更新 · ' + r.name + '：' + r.valueText;
+    panel = settings(account, r.latest);
   }
-  const parts = rest.split(/\s+/).filter(Boolean);
-  const key = parts[0];
-  const value = parts.slice(1).join(' ');
-  if (!value) {
-    return [
-      '用法：/农场设置 编号 值',
-      '· 开关：/农场设置 5 关',
-      '· 数值：/农场设置 24 45',
-      '· 名称：/农场设置 施肥策略 不施肥',
-      '· 指定农场：/农场设置 2 5 关 / /农场设置 2 施肥策略 不施肥'
-    ].join('\n');
-  }
-  const r = await applySetting(account.id, key, value);
-  if (!r.confirmed) return `【设置已提交】农场「${account.name}」的「${r.name}」未能确认生效，请用 /农场设置 查看。`;
-  return ['【设置成功】', `· 农场：${account.name}`, `· ${r.no}. ${r.name}：${r.valueText}`, '· 已即时生效'].join('\n');
+  if (group) panel.groups = panel.groups.filter((g) => g.name === group);
+  return { account, panel, group, changed, choice, notice, index };
 }

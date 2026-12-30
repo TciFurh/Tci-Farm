@@ -1,10 +1,12 @@
 import React from 'react';
-import { ctx, argsOf, uidOf, sendText } from '../infrastructure/platform/message';
+import { ctx, argsOf, uidOf } from '../infrastructure/platform/message';
 import { sendCard } from '../infrastructure/platform/cardReply';
 import { renderCard } from '../infrastructure/renderer/render';
 import { pickAccount, accountRef } from '../features/account/service';
 import { getBagData, getFarmData, getOverviewData } from '../features/farm/service';
-import { configure } from '../features/automation/command';
+import { feedback } from '../infrastructure/platform/feedback';
+import { settingButtons } from '../features/automation/buttons';
+import { configure, choices } from '../features/automation/command';
 import { accountButtons, farmButtons, guideButtons, landButtons, pages, type Page } from '../features/farm/presentation/buttons';
 import { Materials, type MaterialPanel } from '../img/views/Materials';
 import { Guide, Accounts, guideSections } from '../img/views/Guide';
@@ -19,7 +21,7 @@ export function showGuide(c: Context, kind: 'help' | 'login') {
     .join('\n\n');
   return sendCard(c, renderCard(<Guide kind={kind} master={master} />), guideButtons(kind, master), text);
 }
-export function showAccounts(c: Context, uid: string, all: Account[], defaultId: string, requested: number) {
+export function showAccounts(c: Context, uid: string, all: Account[], defaultId: string, requested: number, notice = '') {
   const count = Math.max(1, Math.ceil(all.length / 6));
   const page = Math.max(1, Math.min(requested, count)),
     offset = (page - 1) * 6;
@@ -31,9 +33,9 @@ export function showAccounts(c: Context, uid: string, all: Account[], defaultId:
     : '你还没有绑定农场，请私聊机器人发送 /农场登录';
   return sendCard(
     c,
-    renderCard(<Accounts {...{ mine, defaultId, offset, total: all.length }} />),
+    renderCard(<Accounts {...{ notice, mine, defaultId, offset, total: all.length }} />),
     accountButtons(uid, mine, offset, page, count),
-    text
+    [notice, text].filter(Boolean).join('\n')
   );
 }
 export function bagPage(data: Awaited<ReturnType<typeof getBagData>>, requested: number) {
@@ -61,14 +63,16 @@ export function panelHandler(key: Page) {
     try {
       if (key === 'settings') {
         const result = await configure(uid, arg);
-        if (typeof result === 'string') return sendText(c.message, result);
-        const { account, panel } = result;
-        const text = panel.groups.flatMap((g) => g.items.map((i) => i.no + '. ' + i.name + ' ' + i.valueText)).join('\n');
+        const ref = accountRef(uid, result.account.id);
+        if (result.warning) return feedback(c, result.warning, ['刷新设置', '/农场设置 ' + ref], '账号');
+        const { account, panel, group, choice, changed, notice, index } = result;
+        const options = choices(choice);
+        const text = panel.groups.flatMap((g) => g.items.map((i) => i.no + '. ' + i.name + ' ' + i.valueText));
         return sendCard(
           c,
-          renderCard(<Settings data={panel} />),
-          farmButtons(key, accountRef(uid, account.id)),
-          account.name + '\n' + text
+          renderCard(<Settings data={panel} {...{ group, changed, notice, index, choice, options }} />),
+          settingButtons(ref, panel, group, choice),
+          [account.name, notice, ...text, ...options.map((v, i) => i + 1 + '. ' + v)].filter(Boolean).join('\n')
         );
       }
       const { account, rest } = await pickAccount(uid, arg);
@@ -85,7 +89,7 @@ export function panelHandler(key: Page) {
       }
       if (key === 'farm') {
         if (rest !== '' && rest !== '待照料' && rest !== '可收获') {
-          return sendText(c.message, '请发送 /我的农场 [序号]，可在末尾加 可收获 或 待照料');
+          return feedback(c, '请发送 /我的农场 [序号]，可在末尾加 可收获 或 待照料', ['全部农田', '/我的农场 ' + ref]);
         }
         const data = await getFarmData(account),
           s = data.summary;
@@ -113,26 +117,16 @@ export function panelHandler(key: Page) {
                 data.nextText
         );
       }
-      const data = await getOverviewData(account);
-      const text =
-        account.name +
-        ' · Lv.' +
-        data.account.level +
-        ' ' +
-        (data.account.connected ? '在线' : '离线') +
-        '\n金币 ' +
-        data.assets.gold +
-        '　点券 ' +
-        data.assets.coupon +
-        '　钻石 ' +
-        data.assets.diamond +
-        '　金豆豆 ' +
-        data.assets.goldBean +
-        '\n今日操作 ' +
-        data.todayTotal;
-      return sendCard(c, renderCard(<Overview data={data} />), farmButtons(key, ref, 1, 1, !data.account.connected), text);
+      return await showOverview(c, uid, account);
     } catch (err) {
-      return sendText(c.message, '【农场】' + err.message);
+      const text = '【农场】' + err.message;
+      if (text.includes('没有绑定')) return feedback(c, text, '登录', '帮助');
+      if (text.includes('失效') || text.includes('只绑定')) return feedback(c, text, '账号', '帮助');
+      if (key === 'settings') {
+        const target = /^(~[a-f0-9]{16})(?:\s|$)/.exec(arg)?.[1];
+        return feedback(c, text, ['设置', '/农场设置' + (target ? ' ' + target : '')], '账号');
+      }
+      return feedback(c, text, ['重试', pages[key][1] + (arg ? ' ' + arg : '')], '账号');
     }
   };
 }
@@ -163,4 +157,36 @@ export function showMaterials(c: Context, panel: MaterialPanel) {
     ],
     '农场素材 · ' + title + '\n' + text
   );
+}
+
+export async function showOverview(c: Context, uid: string, account: Account, notice = '', active = () => true) {
+  const ref = accountRef(uid, account.id);
+  const data = await getOverviewData(account);
+  const text =
+    (notice ? notice + '\n' : '') +
+    account.name +
+    ' · Lv.' +
+    data.account.level +
+    ' ' +
+    (data.account.connected ? '在线' : '离线') +
+    '\n金币 ' +
+    data.assets.gold +
+    '　点券 ' +
+    data.assets.coupon +
+    '　钻石 ' +
+    data.assets.diamond +
+    '　金豆豆 ' +
+    data.assets.goldBean +
+    '\n今日操作 ' +
+    data.todayTotal;
+  const actions = farmButtons('overview', ref, 1, 1, !data.account.connected);
+  if (
+    !data.account.connected &&
+    account.platform !== 'wx' &&
+    c.e.current.name === 'private.message.create' &&
+    /^\d{5,12}$/.test(account.uin || '')
+  ) {
+    actions[2].unshift(['续码', '/农场登录 续码 ' + account.uin]);
+  }
+  return sendCard(c, renderCard(<Overview data={data} notice={notice} />), actions, text, active);
 }

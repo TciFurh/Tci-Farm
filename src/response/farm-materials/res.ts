@@ -1,3 +1,5 @@
+import { askConfirmation, takeConfirmation } from '../../infrastructure/platform/confirm';
+import { feedback } from '../../infrastructure/platform/feedback';
 import { ctx, sendText, textOf } from '../../infrastructure/platform/message';
 import { showMaterials } from '../cards';
 import type { MaterialPanel } from '../../img/views/Materials';
@@ -10,9 +12,29 @@ export default async () => {
   if (!match) return;
   const [, op, target] = match;
   if (op === '缺失') return showMaterials(c, { title: '缺图记录', packs: [], missing: missingReport().slice(0, 20) });
-  const selected = keys.filter((k) => !target || target === '全部' || target === labels[k]);
+  let confirmed;
+  try {
+    confirmed = op === '卸载' && target ? takeConfirmation(c, target, true) : undefined;
+  } catch (err) {
+    return feedback(c, err.message, '素材');
+  }
+  if (confirmed === '取消') return feedback(c, '已取消，素材未变更。', '素材');
+  const selected = confirmed?.op === '卸载' ? confirmed.keys : keys.filter((k) => !target || target === '全部' || target === labels[k]);
   if (!selected.length || (op === '卸载' && !target))
-    return sendText(c.message, '请指定 作物道具、超变、背景 或 全部。例如 /农场卸载素材 超变');
+    return feedback(c, '请指定 作物道具、超变、背景 或 全部。例如 /农场卸载素材 超变', '素材');
+  if (op === '卸载' && !confirmed) {
+    try {
+      return askConfirmation(
+        c,
+        { op: '卸载', keys: selected },
+        '即将卸载「' + selected.map((k) => labels[k]).join('、') + '」的额外素材包，恢复使用内置图片。'
+      );
+    } catch (err) {
+      return sendText(c.message, err.message);
+    }
+  }
+  if (op === '安装' || op === '修复' || op === '更新')
+    await sendText(c.message, '正在' + op + '素材：' + selected.map((k) => labels[k]).join('、') + '，请稍候。');
   const packs: MaterialPanel['packs'] = [];
   for (const key of selected) {
     try {

@@ -39,7 +39,14 @@ export function farmButtons(key: Page, ref: string, page = 1, count = 1, offline
   const links = Object.entries(pages)
     .filter(([k]) => k !== key)
     .map(([, [name, command]]) => [name, command + ' ' + ref] as const);
-  return [[refresh, ...pager(base, page, count)], links, offline ? [login, account, help] : [account, help]];
+  const rows: Rows = [[refresh, ...pager(base, page, count)], links, offline ? [login, account, help] : [account, help]];
+  if (key === 'overview')
+    rows.push([
+      ['设为默认', '/农场账号 默认 ' + ref],
+      ['解绑', '/农场账号 解绑 ' + ref],
+      ['删除', '/农场账号 删除 ' + ref]
+    ]);
+  return rows;
 }
 export function landButtons(ref: string, filters: Record<string, unknown[]>, selected: string): Rows {
   const [, links, nav] = farmButtons('farm', ref);

@@ -1,5 +1,9 @@
+import { randomBytes } from 'node:crypto';
 import { call } from '@src/infrastructure/engine/client';
+import type { Account } from '../../infrastructure/engine/client';
 export interface Reply {
+  result(account: Account & { started: boolean }, notice: string, active: () => boolean): Promise<unknown>;
+  progress(value: string): Promise<unknown>;
   text(value: string): Promise<unknown>;
   image(data: string, caption: string, active: () => boolean): Promise<unknown>;
 }
@@ -33,40 +37,19 @@ export async function login(uid: string, arg: string, message: Reply) {
   if (m) return loginCode(uid, message, m[1]);
   if (/^(?:qq|扫码)(?:\s+.*)?$/i.test(arg)) return withQqSession(message, () => loginQQ(uid, message));
   if (/^(?:续码|快登|renew)(?:\s+.*)?$/i.test(arg)) return withQqSession(message, () => loginRenew(uid, message, arg));
-  if (!arg) {
-    return message.text(
-      [
-        '用法：',
-        '· QQ 扫码（自带取码即退）：/农场登录 QQ',
-        '· QQ 快登续码（不掉线换码）：/农场登录 续码 [QQ号]',
-        '· QQ 手动输码：/农场登录 输码 <code>',
-        '· 微信扫码：/农场登录 微信（扫码后自动建号）',
-        '· 同名账号会自动更新 code 并重启挂机',
-        '· code 有有效期，过期后需要重新输码'
-      ].join('\n')
-    );
-  }
   return message.text('code 太短或格式不对：请发 /农场登录 输码 <完整code>');
 }
 
 async function loginCode(uid: string, message: Reply, code: string) {
   const signal = controller.signal;
-  await message.text('正在登录并启动挂机…（code 有过期时间，过期需重新输码）');
+  await message.progress('正在登录并启动挂机…（code 有过期时间，过期需重新输码）');
   try {
     if (signal.aborted) return;
-    const name = `农场${code.slice(-6)}`;
+    const name = `农场${randomBytes(3).toString('hex')}`;
     const r = await call('login.code', { name, code, platform: 'qq' });
     if (signal.aborted) return;
     bindUser(uid, r.id);
-    return message.text(
-      [
-        '【登录成功】',
-        `· 账号：${r.name}（#${r.id}）`,
-        r.started ? '· 已开始挂机，自动化按设置执行' : '· 账号已保存，但启动失败（code 可能已过期）',
-        '· 注意：code 会过期，掉线后重新 /农场登录 输码 <新code> 即可',
-        '· /农场概览 看状态 · /农场设置 改配置'
-      ].join('\n')
-    );
+    return message.result(r, 'QQ 登录成功', () => !signal.aborted);
   } catch (err) {
     return message.text(`【登录失败】${err.message}`);
   }
@@ -132,20 +115,12 @@ async function finishQq(uid: string, message: Reply, taskId: string, signal: Abo
   }
   if (signal.aborted) return;
   if (!cred.uin) return message.text('【登录失败】未获取到 QQ 号，请重试 /农场登录 QQ');
-  await message.text(`已确认登录：${cred.nickname || cred.uin}（${cred.uin}），正在写入农场账号…`);
+  await message.progress(`已确认登录：${cred.nickname || cred.uin}（${cred.uin}），正在写入农场账号…`);
   try {
     const r = await saveQqAccount(cred.code, cred.uin, cred.nickname, signal);
     if (signal.aborted) return;
     bindUser(uid, r.id);
-    return message.text(
-      [
-        '【登录成功 · 取码即退】',
-        `· 账号：${r.name}（#${r.id}）`,
-        r.started ? '· 已开始挂机，自动化按设置执行' : '· 账号已保存，但启动失败，请重发 /农场登录 续码',
-        '· 临时扫码登录已退出，不会顶掉机器人',
-        '· 掉线可直接发 /农场登录 续码 自动换码'
-      ].join('\n')
-    );
+    return message.result(r, 'QQ 登录成功', () => !signal.aborted);
   } catch (err) {
     return message.text(`【登录失败】${err.message}`);
   }
@@ -160,7 +135,7 @@ async function loginRenew(uid: string, message: Reply, arg: string) {
     return message.text(err.message);
   }
   const uin = qqNumber(target);
-  await message.text(`正在用 QQ ${uin} 快登续码…（临时登录，取码后立即退出）`);
+  await message.progress(`正在用 QQ ${uin} 快登续码…（临时登录，取码后立即退出）`);
   let cred;
   try {
     if (signal.aborted) return;
@@ -178,14 +153,7 @@ async function loginRenew(uid: string, message: Reply, arg: string) {
     const r = await saveQqAccount(cred.code, uin, cred.nickname, signal, current);
     if (signal.aborted) return;
     if (String(r.id) !== String(target.id)) throw new Error('返回账号与续码账号不一致');
-    return message.text(
-      [
-        `【快登续码完成 · ${cred.nickname || r.name}】`,
-        `· 账号：${r.name}（#${r.id}）`,
-        r.started ? '· 已恢复在线，自动化继续执行' : '· 已更新 code，但启动失败，请重新扫码登录',
-        '· 临时登录已退出，不影响其他账号'
-      ].join('\n')
-    );
+    return message.result(r, '快登续码完成', () => !signal.aborted);
   } catch (err) {
     return message.text(`【续码写入失败】${err.message}`);
   }
@@ -232,14 +200,7 @@ async function loginWx(uid: string, message: Reply) {
         const res = await call('login.wxConfirm', { taskId: start.taskId }, 90000);
         if (signal.aborted) return;
         bindUser(uid, res.id);
-        return message.text(
-          [
-            '【微信登录成功】',
-            `· 账号：${res.name}${res.nickname ? `（${res.nickname}）` : ''}（#${res.id}）`,
-            res.started ? '· 已开始挂机' : '· 账号已保存，启动失败请重试 /农场登录 微信',
-            '· /农场概览 看状态'
-          ].join('\n')
-        );
+        return message.result(res, '微信登录成功', () => !signal.aborted);
       } catch (err) {
         return message.text(`【登录确认失败】${wxError(err.message)}`);
       }

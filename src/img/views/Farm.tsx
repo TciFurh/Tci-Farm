@@ -2,11 +2,11 @@ import React from 'react';
 import { Art, Avatar, Bar, GameIcon, Frame, Lock, Ribbon, Sprout } from '../components/Frame';
 import type * as panels from '../../features/farm/presentation/panels';
 type Panel<K extends keyof typeof panels> = ReturnType<(typeof panels)[K]>;
-export function Overview({ data: d }: { data: Panel<'overview'> }) {
+export function Overview({ data: d, notice }: { data: Panel<'overview'>; notice?: string }) {
   const a = d.account;
   const work = Object.values(d.today).map((count, i) => ({ count, label: ['收获', '务农', '播种', '施肥', '任务'][i] }));
   return (
-    <Frame kind="overview" title="农场概览" subtitle={[a.platform, a.uin].filter(Boolean).join('　')}>
+    <Frame kind="overview" notice={notice} title="农场概览" subtitle={[a.platform, a.uin].filter(Boolean).join('　')}>
       <div className="profile">
         <Avatar src={a.avatar} name={a.name} level={String(a.level)} />
         <div className="owner">
@@ -163,14 +163,36 @@ export function Bag({ data: d, page = 1, pages = 1 }: { data: Panel<'bag'>; page
     </Frame>
   );
 }
-export function Settings({ data: d }: { data: Panel<'settings'> }) {
+export function Settings({
+  data: d,
+  group = '',
+  changed = 0,
+  notice = '',
+  index = 1,
+  options = [],
+  choice = 0
+}: {
+  data: Panel<'settings'>;
+  group?: string;
+  changed?: number;
+  notice?: string;
+  index?: number;
+  options?: string[];
+  choice?: number;
+}) {
   return (
-    <Frame kind="settings" title="农场设置" subtitle={d.account.name + '　·　' + d.total + ' 项　' + d.time} tag="按编号或名称修改">
+    <Frame
+      kind="settings"
+      title={group || '农场设置'}
+      notice={notice}
+      subtitle={index + ' 号 · ' + d.account.name + '　·　' + d.time}
+      tag="按编号或名称修改"
+    >
       {d.groups.map((g) => (
         <section key={g.name}>
-          <Ribbon>{g.name}</Ribbon>
+          <Ribbon>{group ? '当前设置' : g.name}</Ribbon>
           {g.items.map((i) => (
-            <div className="line option" key={i.no}>
+            <div className={'line option' + (i.no === changed || i.no === choice ? ' highlighted' : '')} key={i.no}>
               <span className="num">{String(i.no).padStart(2, '0')}</span>
               <div className="flex-1">
                 {i.name}
@@ -181,9 +203,37 @@ export function Settings({ data: d }: { data: Panel<'settings'> }) {
           ))}
         </section>
       ))}
-      <section className="example">
-        修改示例　/农场设置 2 5 关<div className="dim">关闭第 2 个农场的自动卖果实。省略农场序号会修改默认账号。</div>
-      </section>
+      {options.length > 0 ? (
+        <section>
+          <Ribbon>选择新值</Ribbon>
+          {options.map((label, i) => (
+            <div className="line option" key={label}>
+              <span>选项 {i + 1}</span>
+              <b>{label}</b>
+            </div>
+          ))}
+          {choice === 10 && <small>单选将替换原范围。多选示例：/农场设置 {index} 10 蓝晶,金</small>}
+        </section>
+      ) : (
+        <section className="example">
+          {!group
+            ? '点击下方分类，查看或修改设置。'
+            : group === '巡查时间'
+              ? '先确认最小值不大于最大值，再输入分钟数。'
+              : '按钮显示将执行的操作，点击后直接保存。'}
+          <div className="dim">
+            {group === '施肥购买'
+              ? `购买数量示例：/农场设置 ${index} 15 10`
+              : group === '施肥'
+                ? `快成熟秒数示例：/农场设置 ${index} 11 90`
+                : group === '种植策略'
+                  ? `种植延迟示例：/农场设置 ${index} 23 5`
+                  : group === '巡查时间'
+                    ? `最小间隔示例：/农场设置 ${index} 24 5`
+                    : `关闭自动卖果实：/农场设置 ${index} 5 关`}
+          </div>
+        </section>
+      )}
     </Frame>
   );
 }

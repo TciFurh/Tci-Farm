@@ -2,6 +2,7 @@ import { engine } from '@src/infrastructure/engine/client';
 import { activateRender, closeRender } from '@src/infrastructure/renderer/render';
 import { activateLogin, stopLogin } from '@src/features/login/command';
 
+import { clearConfirmations } from '../infrastructure/platform/confirm';
 export const lifecycle = {
   onCreated() {
     activateRender();
@@ -9,6 +10,7 @@ export const lifecycle = {
     activateLogin();
   },
   async onDispose() {
+    clearConfirmations();
     stopLogin();
     await Promise.all([engine.stop(), closeRender()]);
   }

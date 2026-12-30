@@ -48,10 +48,10 @@ export function Guide({ kind, master = false }: { kind: keyof typeof guides; mas
     </Frame>
   );
 }
-export type AccountList = { mine: Account[]; defaultId: string; offset: number; total: number };
-export function Accounts({ mine, defaultId, offset, total }: AccountList) {
+export type AccountList = { notice?: string; mine: Account[]; defaultId: string; offset: number; total: number };
+export function Accounts({ notice, mine, defaultId, offset, total }: AccountList) {
   return (
-    <Frame kind="account" title="我的账号" subtitle={'已绑定 ' + total + ' 个农场'}>
+    <Frame kind="account" notice={notice} title="我的账号" subtitle={'已绑定 ' + total + ' 个农场'}>
       {mine.length === 0 ? (
         <section>还没有绑定农场，点击登录开始经营。</section>
       ) : (

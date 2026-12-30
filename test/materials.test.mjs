@@ -91,6 +91,7 @@ test('真实素材路由仅允许主人操作，卸载需要明确目标', async
   t.mock.method(transport, 'message', () => ({ send: async ({ format }) => sent.push(format.value) }));
   async function run(MessageText, IsMaster) {
     await handle({ name: 'private.message.create', Platform: 'test', UserId: 'u', MessageText, IsMaster }, () => assert.fail(MessageText));
+    if (IsMaster && MessageText.startsWith('/农场安装素材')) assert.match(sent.shift()[0].value, /正在安装/);
     assert.equal(sent.length, 1);
     return sent.pop();
   }
@@ -112,7 +113,13 @@ test('真实素材路由仅允许主人操作，卸载需要明确目标', async
   assert.ok(existsSync(activeFile('mutant')));
   assert.match((await run('/农场卸载素材', true))[0].value, /请指定/);
   assert.ok(existsSync(activeFile('mutant')));
-  assert.equal((await run('/农场卸载素材 超变', true))[0].type, 'Image');
+  const prompt = await run('/农场卸载素材 超变', true);
+  assert.equal(prompt[0].type, 'Text');
+  const yes = prompt[1].value[0].value[0].options.data;
+  assert.match((await run(yes, false))[0].value, /仅机器人主人/);
+  assert.ok(existsSync(activeFile('mutant')));
+  assert.equal((await run(yes, true))[0].type, 'Image');
+  assert.match((await run(yes, true))[0].value, /失效/);
   assert.ok(!existsSync(activeFile('mutant')));
 });
 test('素材来源全部校验失败时保留原有安装文件', async (t) => {

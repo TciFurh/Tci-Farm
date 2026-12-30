@@ -1,3 +1,4 @@
+import { STRATEGY_OPTIONS } from './src/features/automation/settings';
 import React from 'react';
 import { defineConfig } from 'jsxp';
 import { Materials } from './src/img/views/Materials';
@@ -27,6 +28,21 @@ const field = panel.farm(a, {
     mutantEffects: i === 3 ? [{ id: 1, name: '超变' }] : []
   }))
 });
+const demo = panel.settings(a, {
+  automation: { farm: true, sell: true, land_upgrade: true, task: true, fertilizer: 'both', fertilizer_smart_seconds: 90 },
+  plantingStrategy: 'level',
+  plantDelaySeconds: 2,
+  intervals: { farmMin: 5, farmMax: 10 }
+});
+function category(name: string, sell = true) {
+  const groups = demo.groups
+    .filter((g) => g.name === name)
+    .map((g) => ({
+      ...g,
+      items: g.items.map((item) => (item.no === 5 && !sell ? { ...item, on: false, off: true, valueText: '关' } : item))
+    }));
+  return { ...demo, groups };
+}
 export default defineConfig({
   routes: {
     '/owner': { component: <Guide kind="help" master /> },
@@ -87,17 +103,11 @@ export default defineConfig({
         />
       )
     },
-    '/settings': {
-      component: (
-        <Settings
-          data={panel.settings(a, {
-            automation: { farm: true, sell: true, land_upgrade: true, task: true, fertilizer: 'both', fertilizer_smart_seconds: 90 },
-            plantingStrategy: 'level',
-            plantDelaySeconds: 2,
-            intervals: { farmMin: 5, farmMax: 10 }
-          })}
-        />
-      )
+    '/settings': { component: <Settings data={demo} /> },
+    '/automation': { component: <Settings data={category('自动化')} group="自动化" /> },
+    '/updated': { component: <Settings data={category('自动化', false)} group="自动化" notice="已更新 · 自动卖果实：关" changed={5} /> },
+    '/strategy': {
+      component: <Settings data={category('种植策略')} group="种植策略" choice={21} options={STRATEGY_OPTIONS.map((o) => o.label)} />
     }
   }
 });
