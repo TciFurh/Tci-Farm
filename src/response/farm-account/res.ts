@@ -13,7 +13,7 @@ export default async () => {
     const manage = /^管理\s+(~[a-f0-9]{16}|\d{1,2})$/.exec(arg);
     if (manage) {
       const { account: selected, list } = await pickAccount(uid, manage[1]);
-      return showAccountDetail(c, selected, list.indexOf(selected) + 1, getBindings(uid).defaultId, accountRef(uid, selected.id));
+      return showAccountDetail(c, selected, list.indexOf(selected) + 1, (await getBindings(uid)).defaultId, accountRef(uid, selected.id));
     }
     const confirmed = takeConfirmation(c, arg);
     if (confirmed === '取消') return feedback(c, '已取消，账号未变更。', '账号');

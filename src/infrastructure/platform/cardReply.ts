@@ -57,7 +57,7 @@ export async function sendCard(
   rendered: Promise<Buffer> | false,
   actions: Rows,
   fallback: string,
-  active = () => true,
+  active: () => boolean | Promise<boolean> = () => true,
   caption = ''
 ) {
   const keyboard = buttons(
@@ -65,8 +65,8 @@ export async function sendCard(
       ? actions.map((row) => row.map(([label, cmd]): Action => [cmd === '/农场登录' ? '私聊登录' : label, cmd]))
       : actions
   );
-  const send = (format: Format) => {
-    if (!active()) return;
+  const send = async (format: Format) => {
+    if (!(await active())) return;
     if (keyboard) format.addButtonGroup(keyboard);
     return message.send({ format, replyId: e.current.MessageId });
   };
@@ -88,7 +88,7 @@ export async function sendCard(
       keyboard &&
       ['MESSAGE_COMBINATION_UNSUPPORTED', 'MEDIA_QUOTA_EXCEEDED', 'MEDIA_USAGE_UNSUPPORTED'].includes(result.media?.reason ?? '')
     ) {
-      if (!active()) return;
+      if (!(await active())) return;
       const hint = layout(actions)
         .flat()
         .map(([, command]) => command)

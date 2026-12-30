@@ -17,7 +17,7 @@ export async function userAccounts(uid: string) {
   const { accounts } = await call('accounts.list');
   const byId = new Map(accounts.map((a) => [String(a.id), a]));
 
-  const b = bindings.getBindings(uid);
+  const b = await bindings.getBindings(uid);
   const mine = b.accounts.map((id) => byId.get(id)).filter(Boolean);
   return {
     mine,
@@ -52,8 +52,8 @@ export async function pickAccount(uid: string, text) {
   return { account: mine[idx], list: mine, rest };
 }
 
-export function bindUser(uid: string, accountId) {
-  return bindings.bind(uid, accountId);
+export function bindUser(uid: string, accountId, signal?: AbortSignal) {
+  return bindings.bind(uid, accountId, signal);
 }
 
 export function unbindUser(uid: string, accountId) {
@@ -64,7 +64,6 @@ export function setDefaultAccount(uid: string, accountId) {
   return bindings.setDefault(uid, accountId);
 }
 
-export async function removeAccount(id: string | number) {
-  await call('accounts.remove', { id });
-  bindings.removeDeleted(id);
+export function removeAccount(uid: string, id: string | number) {
+  return bindings.deleteAccount(uid, id);
 }

@@ -1,12 +1,14 @@
+import { createHash } from 'node:crypto';
 import { test, after, beforeEach } from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtempSync, rmSync, writeFileSync, readFileSync } from 'node:fs';
+import { mkdirSync, mkdtempSync, rmSync, writeFileSync, readFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 const dir = mkdtempSync(path.join(tmpdir(), 'tci-test-'));
 const cwd = process.cwd();
 process.chdir(dir);
 process.env.TCI_FARM_DATA = dir;
+process.env.CFG_PATH = path.join(dir, 'alemon.config.yaml');
 const { default: plugin } = await import('../lib/index.js');
 const { engine } = await import('../lib/infrastructure/engine/client.js');
 const { qqLogin } = await import('../lib/infrastructure/engine/qq.js');
@@ -21,9 +23,10 @@ const { sendCard, delivery, layout } = await import('../lib/infrastructure/platf
 const { accountRef } = await import('../lib/features/account/service.js');
 const { bagPage } = await import('../lib/response/cards.js');
 const { farmButtons } = await import('../lib/features/farm/presentation/buttons.js');
-const { ResultCode } = await import('alemonjs');
+const { getConfig, ResultCode } = await import('alemonjs');
 const { argsOf, transport } = await import('../lib/infrastructure/platform/message.js');
-const bindings = path.join(dir, 'bindings.json');
+const bindings = path.join(dir, 'data/files/tci-farm', createHash('sha256').update(dir).digest('hex').slice(0, 16), 'bindings.json');
+mkdirSync(path.dirname(bindings), { recursive: true });
 const accounts = [
   { id: '1', name: '甲', uin: '12345' },
   { id: '2', name: '乙', platform: 'wx' },
@@ -89,6 +92,7 @@ beforeEach((t) => {
 });
 after(async () => {
   await plugin.callback.onDispose();
+  getConfig().dispose();
   process.chdir(cwd);
   rmSync(dir, { recursive: true, force: true });
 });
@@ -136,7 +140,7 @@ test('ALemonJS 注册八组群聊和私聊路由，仅接受半角斜杠前缀�
       cmd
     );
   }
-  assert.equal(getBindings('u').defaultId, '1');
+  assert.equal((await getBindings('u')).defaultId, '1');
 });
 test('群内登录只给私聊提示，不回显参数或启动登录', async (t) => {
   const routes = plugin.callback.register().response.current.filter((route) => route.selects.length);
@@ -160,13 +164,13 @@ test('旧绑定可读，默认、切换、解绑和删除不影响其他用户',
   await account('u', '默认 1');
   assert.equal((await pickAccount('u', '')).account.id, '1');
   await account('u', '', (await account('u', '解绑 1')).target);
-  assert.equal(getBindings('u').defaultId, '2');
+  assert.equal((await getBindings('u')).defaultId, '2');
   await account('u', '', (await account('u', '删除 1')).target);
   assert.deepEqual(
     calls.find(([m]) => m === 'accounts.remove'),
     ['accounts.remove', { id: '2' }]
   );
-  assert.deepEqual(getBindings('other').accounts, ['3']);
+  assert.deepEqual((await getBindings('other')).accounts, ['3']);
 });
 test('损坏的绑定文件不会被覆盖', async () => {
   writeFileSync(bindings, '{');
@@ -175,7 +179,7 @@ test('损坏的绑定文件不会被覆盖', async () => {
 });
 test('模拟输码、扫码和续码，拒绝他人的账号', async (t) => {
   await login('u', '输码 123456789', reply);
-  assert.ok(getBindings('u').accounts.includes('4'));
+  assert.ok((await getBindings('u')).accounts.includes('4'));
   t.mock.method(qqLogin, 'quickRenew', async (uin) => ({ uin, code: 'mock' }));
   await login('u', '续码 54321', reply);
   assert.match(events.at(-1), /未绑定/);
@@ -187,7 +191,7 @@ test('模拟输码、扫码和续码，拒绝他人的账号', async (t) => {
   await login('u', 'QQ', reply);
   assert.match(events.at(-1), /登录成功/);
   await login('u', '微信', reply);
-  assert.ok(getBindings('u').accounts.includes('5'));
+  assert.ok((await getBindings('u')).accounts.includes('5'));
 });
 test('25 个设置项逐项解析，指定账号修改并回读，校验巡查范围', async () => {
   assert.equal(SETTINGS.length, 25);
@@ -254,7 +258,7 @@ test('续码等待期间解绑，不再写入引擎或恢复绑定', async (t) =
     return { uin, code: 'fake' };
   });
   await login('u', '续码 12345', reply);
-  assert.deepEqual(getBindings('u').accounts, ['2']);
+  assert.deepEqual((await getBindings('u')).accounts, ['2']);
   assert.ok(!calls.some(([method]) => method === 'login.code'));
 });
 test('卸载并重新加载后丢弃旧扫码结果', async (t) => {
@@ -340,7 +344,7 @@ test('真实路由中点击第二个农场的按钮，账号重排后仍指向�
   assert.equal(calls.filter(([m]) => m === 'settings.get').at(-1)[1].accountId, '2');
   await run(2, '/农场账号 解绑 1');
   const confirm = sent.at(-1)[1].value[0].value[0].options.data;
-  assert.ok(getBindings('u').accounts.includes('2'));
+  assert.ok((await getBindings('u')).accounts.includes('2'));
   await run(2, confirm);
   await run(5, command);
   assert.match(sent.at(-1)[0].value, /失效/);
@@ -458,7 +462,7 @@ test('删除确认绑定发起人、会话与账号，重排后只删除原目�
     calls.filter(([m]) => m === 'accounts.remove'),
     [['accounts.remove', { id: '1' }]]
   );
-  assert.deepEqual(getBindings('u').accounts, ['2']);
+  assert.deepEqual((await getBindings('u')).accounts, ['2']);
 });
 test('取消、超时、账号失效均不执行原操作', async (t) => {
   const run = routeRunner(t);
@@ -469,7 +473,7 @@ test('取消、超时、账号失效均不执行原操作', async (t) => {
   const now = Date.now();
   t.mock.method(Date, 'now', () => now + 61000);
   assert.match((await run(2, click(expired, '确认解绑')))[0][0].value, /失效/);
-  assert.deepEqual(getBindings('u').accounts, ['1', '2']);
+  assert.deepEqual((await getBindings('u')).accounts, ['1', '2']);
   const [removed] = await run(2, '/农场账号 删除 1');
   writeFileSync(bindings, JSON.stringify({ users: { u: { accounts: ['2'], default: '2' } } }));
   assert.match((await run(2, click(removed, '确认删除')))[0][0].value, /变更/);
@@ -539,6 +543,17 @@ test('登录成功展示新农场，启动失败返回可重试文本，私密�
     assert.ok(!JSON.stringify(sent[0].at(-1)).includes('fake-secret'));
   }
 });
+test('引擎保存成功但绑定文件损坏时，私聊仅提供账号入口且不泄露错误或登录码', async (t) => {
+  const run = routeRunner(t);
+  writeFileSync(bindings, '{');
+  const [parts] = await run(1, '/农场登录 输码 fake-secret');
+  assert.match(parts[0].value, /引擎已保存.*绑定保存失败/);
+  assert.equal(click(parts, '账号'), '/农场账号');
+  assert.doesNotMatch(JSON.stringify(parts), /重新扫码|fake-secret|SyntaxError|QQ扫码|微信扫码/);
+  assert.equal(calls.filter(([method]) => method === 'login.code').length, 1);
+  assert.equal(readFileSync(bindings, 'utf8'), '{');
+});
+
 test('扫码消息同条携带说明、临时图片和重新扫码按钮，不在按钮中传凭据', async (t) => {
   const { sendLoginQr } = await import('../lib/infrastructure/platform/cardReply.js');
   const sent = [];
@@ -563,10 +578,10 @@ test('同一用户在不同 Target 或 SpaceId 下无法确认解绑', async (t)
     { ...origin, SpaceId: 't' }
   ]) {
     assert.match((await run(2, yes, other))[0][0].value, /失效/);
-    assert.ok(getBindings('u').accounts.includes('1'));
+    assert.ok((await getBindings('u')).accounts.includes('1'));
   }
   await run(2, yes, origin);
-  assert.ok(!getBindings('u').accounts.includes('1'));
+  assert.ok(!(await getBindings('u')).accounts.includes('1'));
 });
 
 test('二维码明确拒投才回退并停止轮询，回执不明不重发', async () => {

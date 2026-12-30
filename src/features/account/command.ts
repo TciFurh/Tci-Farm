@@ -5,8 +5,8 @@ export async function account(uid: string, arg: string, confirmed?: { op: '删�
   if (confirmed) {
     const acc = data.mine.find((a) => String(a.id) === confirmed.id);
     if (!acc || acc.name !== confirmed.name) throw Error('账号已变更，请重新打开账号列表');
-    if (confirmed.op === '删除') await removeAccount(acc.id);
-    else unbindUser(uid, acc.id);
+    if (confirmed.op === '删除') await removeAccount(uid, acc.id);
+    else await unbindUser(uid, acc.id);
 
     const notice = '已' + confirmed.op + '「' + acc.name + '」' + (confirmed.op === '删除' ? '，已停止挂机' : '，引擎仍保留账号');
     return { notice };
@@ -17,7 +17,7 @@ export async function account(uid: string, arg: string, confirmed?: { op: '删�
     const acc = target.startsWith('~') ? data.mine.find((a) => accountRef(uid, a.id) === target) : data.mine[Number(target) - 1];
     if (!acc) throw Error('找不到该农场，请重新打开账号列表');
     if (match[1] === '默认') {
-      setDefaultAccount(uid, acc.id);
+      await setDefaultAccount(uid, acc.id);
       return {
         data: { ...data, defaultId: String(acc.id) },
         notice: '已将「' + acc.name + '」设为默认农场',

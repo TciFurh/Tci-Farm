@@ -232,10 +232,10 @@ export function showMaterials(c: Context, panel: MaterialPanel, op = '') {
   );
 }
 
-export async function showOverview(c: Context, uid: string, account: Account, notice = '', active = () => true) {
+export async function showOverview(c: Context, uid: string, account: Account, notice = '', active: () => boolean | Promise<boolean> = () => true) {
   const ref = accountRef(uid, account.id);
   const data = await getOverviewData(account).catch(() => null);
-  if (!active()) return;
+  if (!(await active())) return;
   if (!data)
     return feedback(
       c,

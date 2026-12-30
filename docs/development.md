@@ -16,7 +16,7 @@
 建议用 Node.js 22 和 npm。先在仓库根目录运行以下命令。
 
 ```bash
-npm ci
+npm install
 npm test
 ```
 
@@ -48,6 +48,10 @@ engine/                   原版游戏引擎，独立子进程
 resources/                素材清单、背景及保留的旧版 HTML 模板
 test/                     Node 回归测试
 ```
+
+## 绑定存储
+
+`src/infrastructure/storage/bindings.ts` 使用 `createFileStore('tci-farm')`。同一宿主进程中，指向同一文件的模块实例共用串行队列。不要跨进程并发写同一文件。写入时先生成同目录临时文件再重命名。卸载会拒绝新请求，等待队列结束，重命名期间取消的普通修改会先恢复原快照。删除引擎账号前先持久化 `pendingRemoval`，恢复时只核对该目标。所有调用方都要等待操作完成。绑定权限在设置保存和登录结果发送前再次核对。详见[升级和迁移](setup.md#升级和迁移)。
 
 ## 引擎说明
 

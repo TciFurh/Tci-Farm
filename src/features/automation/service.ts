@@ -9,7 +9,7 @@ export async function applySetting(uid: string, accountId: Account['id'], nameOr
   const before = item.get(cur) == null ? '' : formatValue(item, cur);
   const value = parseSetting(item, cur, valueStr);
   const patch = item.patch(value);
-  if (!getBindings(uid).accounts.includes(String(accountId))) throw Error('该绑定已失效，请重新选择农场');
+  if (!(await getBindings(uid)).accounts.includes(String(accountId))) throw Error('该绑定已失效，请重新选择农场');
   const result = await call('settings.save', { accountId, patch });
   if (result?.saved === false) throw Error('引擎未保存「' + item.name + '」，请刷新设置后重试。');
   const latest = await call('settings.get', { accountId }).catch(() => null);
