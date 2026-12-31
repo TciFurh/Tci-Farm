@@ -1,13 +1,10 @@
 {
   "name": "tci-farm",
-  "version": "0.0.11",
+  "version": "0.0.12",
   "description": "QQ 农场助手",
+  "license": "MIT",
   "type": "module",
   "main": "./lib/index.js",
-  "exports": {
-    ".": "./lib/index.js",
-    "./package": "./package.json"
-  },
   "files": [
     "lib",
     "engine/core",
@@ -25,13 +22,17 @@
     "README.md",
     "scripts/install-engine.mjs"
   ],
+  "exports": {
+    ".": "./lib/index.js",
+    "./package": "./package.json"
+  },
   "scripts": {
-    "postinstall": "node scripts/install-engine.mjs",
     "dev": "lvy app.ts",
-    "typecheck": "tsc --noEmit",
-    "lint": "eslint src app.ts",
-    "test": "npm run materials:check && npm run typecheck && npm run lint && npm run build && node --test test/*.test.mjs",
     "view": "lvy app.ts --jsxp",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run materials:check && npm run typecheck && npm run lint && npm run build && node --test test/*.test.mjs",
+    "lint": "eslint src app.ts",
+    "postinstall": "node scripts/install-engine.mjs",
     "materials:verify": "npm run build && node --test test/materials.test.mjs",
     "materials:history": "node scripts/materials/history.mjs",
     "materials:preview": "node scripts/materials/preview.mjs",
@@ -39,8 +40,12 @@
     "materials:check": "node scripts/materials/build.mjs --check",
     "materials:bundle": "node scripts/materials/build.mjs --bundle"
   },
+  "keywords": [
+    "alemonjs",
+    "qq-farm"
+  ],
   "dependencies": {
-    "@alemonjs/db": "^0.0.24",
+    "@alemonjs/db": "^0.0.28",
     "jsxp": "^1.5.1",
     "react": "^19.2.5",
     "react-dom": "^19.2.5"
@@ -48,10 +53,5 @@
   "peerDependencies": {
     "alemonjs": ">=2.1.130"
   },
-  "keywords": [
-    "alemonjs",
-    "qq-farm"
-  ],
-  "license": "MIT",
-  "gitHead": "eb1c3dc0f045551316f8618528f2cb3c9bebc642"
+  "gitHead": "adf7ef8c758a2f23be10730322765c8b7e3b3424"
 }
