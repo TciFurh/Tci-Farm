@@ -11,10 +11,10 @@ export function renderCard(component: ReactNode) {
   const task = running.then(async () => {
     if (closed) throw new Error('渲染服务已关闭');
     await refreshMaterials();
-    picture ??= new Picture({ executablePath: process.env.TCI_BROWSER || undefined }, 'playwright');
+    picture ??= new Picture({ executablePath: process.env.TCI_BROWSER || undefined });
     const buffer = await picture.screenshot(
       { component },
-      { selector: '#farm', screenshot: { type: 'png', encoding: 'base64' }, playwright: { context: { deviceScaleFactor: 1.5 } } }
+      { selector: '#farm', shotium: { scale: 1.5 } }
     );
     if (!Buffer.isBuffer(buffer) || !buffer.length) throw new Error('未生成卡片');
     return buffer;
@@ -30,5 +30,5 @@ export async function closeRender() {
   await running;
   const current = picture;
   picture = undefined;
-  await current?.browser.close();
+  await current?.dispose();
 }
