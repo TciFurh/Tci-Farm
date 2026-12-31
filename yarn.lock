@@ -2,10 +2,10 @@
 # yarn lockfile v1
 
 
-"@alemonjs/db@^0.0.24":
-  version "0.0.24"
-  resolved "https://registry.npmjs.org/@alemonjs/db/-/db-0.0.24.tgz#e10103ee951a72c6d7bb4135e4b3a65c738e26f6"
-  integrity sha512-FbgYNzfWVOMFYDG0uerS5AZn9NWl9jQn56eYzgU2QpY7D9aCZIbWeS52MFbxXe7nt5DGMwoBnAh4qbqQsDYeWQ==
+"@alemonjs/db@^0.0.28":
+  version "0.0.28"
+  resolved "https://registry.npmjs.org/@alemonjs/db/-/db-0.0.28.tgz#de1c981c7473b654536836a52375d19fa01578da"
+  integrity sha512-vA1umUXkeS5k7gw9lzh+wOnNyTCm/Bxdmf1iBiNSkGI0XZ7V2slj3Ti1ehmGD3Rw1bpKUe5c6JjNtql8KXTCGQ==
   dependencies:
     dayjs "^1.11.13"
     fast-xml-parser "5.11.2"
@@ -1079,10 +1079,10 @@ ajv@^6.14.0:
     json-schema-traverse "^0.4.1"
     uri-js "^4.2.2"
 
-alemonjs@^2.1.148:
-  version "2.1.148"
-  resolved "https://registry.npmjs.org/alemonjs/-/alemonjs-2.1.148.tgz"
-  integrity sha512-UMXPpspr9HmiGo8Vy9ljiIuEM2a8PvT/1l6AYFe5tlsgrR2tAGXq2+c71hro5W9qfPmYGghJ1rLEje7Q6Y3lAg==
+alemonjs@^2.1.150:
+  version "2.1.150"
+  resolved "https://registry.npmjs.org/alemonjs/-/alemonjs-2.1.150.tgz#0ac47d9a3480f977e65994a182de77acc18cfda5"
+  integrity sha512-TkLBqR6PBUMrVKa6y6be5gWqBLczBs9uFhPRdwJAG9Zz8O4N1mGuI0SEzqrTJOutJVIQduOu9VGzdt4uqg5gdQ==
   dependencies:
     "@koa/cors" "^5.0.0"
     "@napi-rs/canvas" "0.1.80"

@@ -11,3 +11,10 @@ Thumbs.db
 lib/
 alemon.config.yaml
 .lvy/
+
+# Local development
+.env
+.env.local
+.eslintcache
+.cache/
+coverage/

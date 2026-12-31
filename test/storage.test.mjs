@@ -5,7 +5,7 @@ import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { mkdtempSync, rmSync, writeFileSync, readFileSync, existsSync, readdirSync, mkdirSync } from 'node:fs';
 import { tmpdir } from 'node:os';
-import { join } from 'node:path';
+import { basename, join } from 'node:path';
 
 const cwd = process.cwd();
 const dir = mkdtempSync(join(tmpdir(), 'tci-storage-'));
@@ -317,7 +317,9 @@ test('输码、QQ、微信登录后写盘失败均单独提示，临时故障仅
   let attempts = 0;
   await withRename(
     t,
-    (commit) => {
+    (commit, to) => {
+      // FileStore 也会重命名中间文件，只在提交绑定表时模拟占用。
+      if (basename(to) !== 'bindings.json') return commit();
       if (++attempts === 1) throw Object.assign(Error('busy'), { code: 'EBUSY' });
       return commit();
     },

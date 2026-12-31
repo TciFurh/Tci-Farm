@@ -1,1 +1,10 @@
-module.exports = { plugins: { tailwindcss: {}, cssnano: { preset: 'default' } } };
+module.exports = {
+  plugins: {
+    // tailwindcss
+    tailwindcss: {},
+    // 压缩css
+    cssnano: {
+      preset: 'default'
+    }
+  }
+};
